@@ -7,16 +7,16 @@
 @font-face{font-family:'Space Mono';font-style:normal;font-weight:700;font-display:swap;src:url(https://cdn.jsdelivr.net/fontsource/fonts/space-mono@latest/latin-700-normal.woff2) format('woff2')}
 
 :root{
---ink:#0D0F0A; --ink2:#151810; --ink3:#1E2216;
---paper:#EDE8DC; --paper2:#E0D9C6;
---acid:#CCFF00; --acid-deep:#8FB800;
---signal:#FF4D00; --blue:#3D5BFF; --blue-soft:#7C90FF;
---amber:#FFB300; --ok:#39D98A; --danger:#FF4438;
---mut-d:#A6A496; --mut-l:#5D5B4F;
---line-d:rgba(237,232,220,.16); --line-l:rgba(13,15,10,.20);
+--ink:#141612; --ink2:#1C1F19; --ink3:#252921;
+--paper:#EFECE4; --paper2:#E4DFD3;
+--acid:#A3B86C; --acid-deep:#7A9442;
+--signal:#D96B43; --blue:#4E67C8; --blue-soft:#8599E0;
+--amber:#D99B38; --ok:#4CA87A; --danger:#D65A52;
+--mut-d:#A8A69A; --mut-l:#5F5D52;
+--line-d:rgba(239,236,228,.14); --line-l:rgba(20,22,18,.18);
 --fd:'Syne',sans-serif; --fb:'Space Grotesk',sans-serif; --fm:'Space Mono',monospace;
 --head-h:72px;
---bm-warp:#CCFF00; --bm-weft:#EDE8DC; --bm-thread:#FF4D00;
+--bm-warp:#A3B86C; --bm-weft:#EFECE4; --bm-thread:#D96B43;
 }
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth;overflow-x:hidden}
