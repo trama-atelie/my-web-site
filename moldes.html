@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TRAMA · Moldes — 10 estilos, 8 segmentos, 80 combinações</title>
+<meta name="description" content="Biblioteca de moldes da Trama: dez linguagens visuais de verdade — bruto, ateliê, doce, terminal, jardim, neon, suíço, feira, revista e vidro — vestidas em oito tipos de negócio.">
+<meta name="theme-color" content="#141612">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23141612'/%3E%3Cg fill='%23EFECE4'%3E%3Crect x='8' y='8' width='48' height='10'/%3E%3Crect x='8' y='27' width='48' height='10'/%3E%3Crect x='8' y='46' width='48' height='10'/%3E%3C/g%3E%3Cg fill='%23A3B86C'%3E%3Crect x='8' y='8' width='10' height='19'/%3E%3Crect x='8' y='37' width='10' height='19'/%3E%3Crect x='27' y='18' width='10' height='28'/%3E%3Crect x='46' y='8' width='10' height='19'/%3E%3Crect x='46' y='37' width='10' height='19'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="https://cdn.jsdelivr.net/fontsource/fonts/syne@latest/latin-800-normal.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="https://cdn.jsdelivr.net/fontsource/fonts/space-grotesk@latest/latin-400-normal.woff2">
+<link rel="stylesheet" href="./styles/moldes.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="brandMark" viewBox="0 0 64 64">
+<rect class="bm-weft" x="8" y="8" width="48" height="10"/><rect class="bm-weft" x="8" y="27" width="48" height="10"/><rect class="bm-weft" x="8" y="46" width="48" height="10"/>
+<rect class="bm-warp" x="8" y="8" width="10" height="19"/><rect class="bm-warp" x="8" y="37" width="10" height="19"/>
+<rect class="bm-warp" x="27" y="18" width="10" height="28"/>
+<rect class="bm-warp" x="46" y="8" width="10" height="19"/><rect class="bm-warp" x="46" y="37" width="10" height="19"/>
+<path class="bm-thread" d="M53 32C58 32 60 26 59 18" stroke-width="5" stroke-linecap="round"/><circle class="bm-eye" cx="59" cy="13.4" r="3.4" stroke-width="2.4"/>
+</symbol>
+<symbol id="brandWord" viewBox="0 0 270 48"><path fill="currentColor" d="M0 0H42V10H26V48H16V10H0Z M52 0H62V48H52Z M62 0H84V10H62Z M84 0L94 10V30H84Z M62 20H84V30H62Z M74 30H84L96 48H83Z M120 0H130L118 48H106Z M126 0H136L150 48H138Z M112 28H144V38H112Z M160 0H170V48H160Z M206 0H216V48H206Z M170 0H180L193 30H183Z M196 0H206L193 30H183Z M240 0H250L238 48H226Z M246 0H256L270 48H258Z M232 28H264V38H232Z"/></symbol>
+<symbol id="i-spark" viewBox="0 0 16 16"><path fill="currentColor" d="M8 0l1.7 6.3L16 8l-6.3 1.7L8 16l-1.7-6.3L0 8l6.3-1.7z"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 16 16"><path fill="none" stroke="currentColor" stroke-width="2" d="M2 8h11M9 3.5L13.5 8 9 12.5"/></symbol>
+<symbol id="i-up" viewBox="0 0 16 16"><path fill="none" stroke="currentColor" stroke-width="2" d="M3.5 12.5l9-9M5 3h7.5v7.5"/></symbol>
+<symbol id="i-plus" viewBox="0 0 16 16"><path fill="none" stroke="currentColor" stroke-width="2" d="M8 2v12M2 8h12"/></symbol>
+<symbol id="i-x" viewBox="0 0 16 16"><path fill="none" stroke="currentColor" stroke-width="2" d="M3 3l10 10M13 3L3 13"/></symbol>
+<symbol id="i-search" viewBox="0 0 16 16"><circle cx="7" cy="7" r="4.6" fill="none" stroke="currentColor" stroke-width="1.8"/><path stroke="currentColor" stroke-width="1.8" d="M10.5 10.5L14 14"/></symbol>
+<symbol id="i-desk" viewBox="0 0 16 16"><rect x="1.5" y="2.5" width="13" height="9" fill="none" stroke="currentColor" stroke-width="1.6"/><path stroke="currentColor" stroke-width="1.6" d="M5.5 14h5"/></symbol>
+<symbol id="i-tab" viewBox="0 0 16 16"><rect x="3" y="1.5" width="10" height="13" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+<symbol id="i-mob" viewBox="0 0 16 16"><rect x="5" y="1.5" width="6" height="13" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+<symbol id="i-play" viewBox="0 0 16 16"><path fill="currentColor" d="M4 2.5l9 5.5-9 5.5z"/></symbol>
+<symbol id="i-pause" viewBox="0 0 16 16"><path fill="currentColor" d="M4 2.5h3v11H4zM9 2.5h3v11H9z"/></symbol>
+<symbol id="i-reset" viewBox="0 0 16 16"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M13.5 8a5.5 5.5 0 11-1.6-3.9M13.5 1.5v3h-3"/></symbol>
+<symbol id="i-dice" viewBox="0 0 16 16"><rect x="1.5" y="1.5" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="5.3" cy="5.3" r="1.2" fill="currentColor"/><circle cx="10.7" cy="10.7" r="1.2" fill="currentColor"/><circle cx="10.7" cy="5.3" r="1.2" fill="currentColor"/><circle cx="5.3" cy="10.7" r="1.2" fill="currentColor"/></symbol>
+<symbol id="i-undo" viewBox="0 0 16 16"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M2.5 8h8a3.5 3.5 0 010 7H7M2.5 8l3-3M2.5 8l3 3"/></symbol>
+<symbol id="i-copy" viewBox="0 0 16 16"><rect x="5" y="5" width="9" height="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" d="M11 5V2H2v9h3"/></symbol>
+<symbol id="i-dl" viewBox="0 0 16 16"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M8 2v8M4.5 7L8 10.5 11.5 7M2.5 13.5h11"/></symbol>
+<symbol id="i-chat" viewBox="0 0 16 16"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M2 2h12v9H7l-3.5 3v-3H2z"/></symbol>
+<symbol id="i-save" viewBox="0 0 16 16"><path fill="none" stroke="currentColor" stroke-width="1.7" d="M2.5 2.5h9l2 2v9h-11z"/><path fill="none" stroke="currentColor" stroke-width="1.7" d="M5 2.5v4h5v-4M5 13.5v-4h6v4"/></symbol>
+<symbol id="i-info" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.4" fill="none" stroke="currentColor" stroke-width="1.6"/><path stroke="currentColor" stroke-width="1.8" d="M8 7v4.5"/><circle cx="8" cy="4.6" r="1" fill="currentColor"/></symbol>
+<symbol id="i-scissors" viewBox="0 0 16 16"><circle cx="3.2" cy="4" r="2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="3.2" cy="12" r="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path fill="none" stroke="currentColor" stroke-width="1.6" d="M5 5.2L14.5 12M5 10.8L14.5 4"/></symbol>
+</defs></svg>
+
+<div class="grain" aria-hidden="true"></div>
+
+<header id="siteHeader">
+ <div class="head-in">
+  <a class="logo" href="./index.html" aria-label="Trama Moldes — voltar ao site">
+   <svg class="logo-mark" aria-hidden="true"><use href="#brandMark"/></svg>
+   <svg class="logo-word" viewBox="0 0 270 48" role="img" aria-label="TRAMA"><use href="#brandWord"/></svg>
+   <b class="tag">MOLDES</b>
+  </a>
+  <nav class="desk" aria-label="Navegação principal">
+   <a href="#estilos" data-nav="estilos"><b>01</b>Estilos</a>
+   <a href="#lab" data-nav="lab"><b>02</b>Laboratório</a>
+   <a href="#prova" data-nav="prova"><b>03</b>Prova</a>
+   <a href="#adaptacao" data-nav="adaptacao"><b>04</b>Adaptação</a>
+   <a href="#pedir" data-nav="pedir"><b>05</b>Pedir</a>
+   <a href="./index.html" class="nav-ext">Popular<svg class="ic"><use href="#i-up"/></svg></a>
+  </nav>
+  <button class="btn sm head-cta" type="button" data-open-request>Pedir adaptação<svg class="ic"><use href="#i-arrow"/></svg></button>
+  <button class="burger" id="burgerBtn" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span></button>
+ </div>
+ <div class="tape" aria-hidden="true"><div class="tape-fill" id="tapeFill"></div><span class="tape-pct" id="tapePct">0%</span></div>
+</header>
+
+<div class="mmenu" id="mobileMenu" aria-hidden="true">
+ <a class="big" href="#estilos" style="transition-delay:.05s"><b>01</b>Estilos</a>
+ <a class="big" href="#lab" style="transition-delay:.1s"><b>02</b>Laboratório</a>
+ <a class="big" href="#prova" style="transition-delay:.15s"><b>03</b>Prova</a>
+ <a class="big" href="#adaptacao" style="transition-delay:.2s"><b>04</b>Adaptação</a>
+ <a class="big" href="#pedir" style="transition-delay:.25s"><b>05</b>Pedir</a>
+ <a class="big" href="./index.html" style="transition-delay:.3s"><b>06</b>Popular</a>
+ <div class="mmenu-foot"><svg aria-hidden="true"><use href="#brandMark"/></svg><span>SÃO PAULO — BR</span><span data-clock>--:--:--</span></div>
+</div>
+
+<main>
+<section class="hero" id="topo">
+ <canvas id="heroCanvas" aria-hidden="true"></canvas>
+ <div class="wrap">
+  <div class="hero-top fade-up">
+   <span>Ateliê de software · biblioteca de moldes · v2.0</span>
+   <span><i class="dot"></i>10 linguagens visuais · <span data-clock>--:--:--</span> BRT</span>
+  </div>
+  <h1 class="fade-up d1">Dez estilos.<br><span class="h-outline">Zero cara repetida.</span></h1>
+  <div class="hero-grid">
+   <div class="fade-up d2">
+    <p class="hero-sub">Cada molde aqui tem <b>estrutura, tipografia, forma e decoração próprias</b> — não é o mesmo layout pintado de outra cor. Escolha o estilo que combina com a sua gente, vista no seu negócio e veja o preço acompanhar. <b class="hi">Mesmo conteúdo, dez roupas diferentes.</b></p>
+    <div class="hero-ctas">
+     <a class="btn" href="#estilos">Ver os 10 estilos<svg class="ic"><use href="#i-arrow"/></svg></a>
+     <a class="btn ghost" href="#lab">Abrir o laboratório<svg class="ic"><use href="#i-up"/></svg></a>
+    </div>
+    <p class="hero-note"><em>→</em> 80 combinações possíveis · a partir de R$ 450 · 4 a 43 dias · código no seu nome</p>
+   </div>
+   <div class="hero-stats fade-up d3">
+    <div class="hs"><b>10</b><span>estilos autorais</span></div>
+    <div class="hs m"><b>8</b><span>tipos de negócio</span></div>
+    <div class="hs b"><b>80</b><span>combinações prontas</span></div>
+    <div class="hs s"><b>0</b><span>layout repetido</span></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<div class="ticker" aria-hidden="true">
+ <div class="tick-track">
+  <div class="tick-set"><span>Bruto</span><svg class="ic"><use href="#i-spark"/></svg><span>Ateliê</span><svg class="ic"><use href="#i-spark"/></svg><span>Doce</span><svg class="ic"><use href="#i-spark"/></svg><span>Terminal</span><svg class="ic"><use href="#i-spark"/></svg><span>Jardim</span><svg class="ic"><use href="#i-spark"/></svg><span>Neon</span><svg class="ic"><use href="#i-spark"/></svg><span>Suíço</span><svg class="ic"><use href="#i-spark"/></svg><span>Feira</span><svg class="ic"><use href="#i-spark"/></svg><span>Revista</span><svg class="ic"><use href="#i-spark"/></svg><span>Vidro</span><svg class="ic"><use href="#i-spark"/></svg></div>
+  <div class="tick-set"><span>Bruto</span><svg class="ic"><use href="#i-spark"/></svg><span>Ateliê</span><svg class="ic"><use href="#i-spark"/></svg><span>Doce</span><svg class="ic"><use href="#i-spark"/></svg><span>Terminal</span><svg class="ic"><use href="#i-spark"/></svg><span>Jardim</span><svg class="ic"><use href="#i-spark"/></svg><span>Neon</span><svg class="ic"><use href="#i-spark"/></svg><span>Suíço</span><svg class="ic"><use href="#i-spark"/></svg><span>Feira</span><svg class="ic"><use href="#i-spark"/></svg><span>Revista</span><svg class="ic"><use href="#i-spark"/></svg><span>Vidro</span><svg class="ic"><use href="#i-spark"/></svg></div>
+ </div>
+</div>
+
+<section class="sec ink" id="estilos">
+ <div class="wrap">
+  <div class="sec-head" data-reveal><span class="l"><svg class="ic"><use href="#i-spark"/></svg>( 01 ) — Biblioteca de estilos</span><span class="r">fl. 01 / escolha a linguagem</span></div>
+  <h2 data-reveal>Dez linguagens.<br>Cada uma com opinião.</h2>
+  <p class="sec-intro" data-reveal>Prévia ao vivo em cada cartão, já com um negócio diferente vestido. Filtre pela personalidade que combina com a sua gente, abra a ficha ou leve direto pro laboratório.</p>
+  <div class="toolbar" data-reveal>
+   <label class="search"><svg class="ic" aria-hidden="true"><use href="#i-search"/></svg>
+    <input type="search" id="qInput" placeholder="Buscar: serifado, playful, técnico, popular, minimalista…" aria-label="Buscar estilo">
+   </label>
+   <div class="filters" id="filterRow" role="group" aria-label="Filtrar por personalidade"></div>
+   <div class="sortwrap"><span>ordenar</span>
+    <select id="sortSel" aria-label="Ordenar estilos">
+     <option value="rel">relevância</option><option value="pop">mais pedidos</option>
+     <option value="price">menor preço</option><option value="days">mais rápido</option>
+    </select>
+   </div>
+  </div>
+  <p class="res-count" id="resCount" aria-live="polite">mostrando <b>10</b> de 10 estilos</p>
+  <div class="cat-grid" id="catGrid"></div>
+ </div>
+</section>
+
+<section class="sec lab" id="lab">
+ <div class="wrap">
+  <div class="sec-head" data-reveal><span class="l"><svg class="ic"><use href="#i-spark"/></svg>( 02 ) — Laboratório de adaptação</span><span class="r">fl. 02 / vista no seu corre</span></div>
+  <h2 data-reveal>Troque a roupa.<br>Não o negócio.</h2>
+  <p class="sec-intro" data-reveal>Estilo e conteúdo são controles separados: mantenha o seu negócio e passe pelos dez estilos, ou mantenha o estilo e troque o ramo. Tudo ao vivo, com preço e prazo recalculando.</p>
+  <div class="lab-grid">
+   <div data-reveal>
+    <div class="stage">
+     <div class="stage-bar">
+      <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span class="urlbar" id="urlBar">https://seudominio.com.br</span>
+      <button class="runway" id="runwayBtn" type="button" aria-pressed="false"><svg class="ic"><use href="#i-play"/></svg>Desfile</button>
+      <div class="devseg" role="group" aria-label="Largura da prévia">
+       <button type="button" data-dev="desk" class="on" aria-label="Desktop" aria-pressed="true"><svg class="ic"><use href="#i-desk"/></svg></button>
+       <button type="button" data-dev="tab" aria-label="Tablet" aria-pressed="false"><svg class="ic"><use href="#i-tab"/></svg></button>
+       <button type="button" data-dev="mob" aria-label="Celular" aria-pressed="false"><svg class="ic"><use href="#i-mob"/></svg></button>
+      </div>
+     </div>
+     <div class="stage-body"><div class="pv-frame" id="pvFrame"><div class="pv" id="pvRoot"></div></div></div>
+     <div class="stage-foot">
+      <span>estilo: <b id="stageStyle">Bruto</b></span>
+      <span id="stageDev">desktop · 100%</span>
+      <span class="run-dots" id="runDots" aria-hidden="true"></span>
+     </div>
+    </div>
+    <div class="ficha">
+     <div class="ficha-head"><b><svg class="on-paper" aria-hidden="true"><use href="#brandMark"/></svg>Ficha da adaptação</b><span id="fProto">Nº MLD-26-0000</span></div>
+     <div id="fRows"></div>
+     <div class="fsum">
+      <div><small>investimento estimado</small><b id="fTotal">R$ 0</b></div>
+      <div class="fside">ou <em id="fParcel">12x R$ 0</em><br><span id="fDays">pronto em 0 dias</span></div>
+     </div>
+     <p class="fnote">* estilo + segmento + blocos escolhidos. o valor fecha por escrito na conversa de 10 minutos, antes do corte. 7 dias de garantia depois da entrega.</p>
+    </div>
+    <div class="saved">
+     <h4>Versões salvas neste navegador</h4>
+     <div class="save-row">
+      <input class="tin" id="saveName" type="text" placeholder="Nome da versão (ex: Marli · Doce v2)" aria-label="Nome da versão">
+      <button class="btn dark sm" id="saveBtn" type="button"><svg class="ic"><use href="#i-save"/></svg>Salvar</button>
+     </div>
+     <div class="sv-list" id="svList"></div>
+    </div>
+   </div>
+
+   <div class="panel" data-reveal style="--d:100ms">
+    <div class="pgroup">
+     <h4>01 / Estilo visual <span id="styleMood">ousado</span></h4>
+     <div class="style-grid" id="styleGrid" role="group" aria-label="Escolher estilo"></div>
+     <p class="hint" id="styleHint">—</p>
+    </div>
+    <div class="pgroup">
+     <h4>02 / Conteúdo do negócio</h4>
+     <div class="ctl"><div class="ctl-label"><span>ramo / função</span></div><select class="tin" id="segSel" aria-label="Tipo de negócio"></select></div>
+     <div class="ctl"><div class="ctl-label"><span>nome do negócio</span></div><input class="tin" id="nameIn" type="text" maxlength="34" placeholder="Nome do seu negócio"></div>
+     <div class="ctl"><div class="ctl-label"><span>frase de apoio</span></div><input class="tin" id="tagIn" type="text" maxlength="96" placeholder="O que você faz, em uma frase"></div>
+     <div class="ctl"><div class="ctl-label"><span>domínio</span></div><input class="tin" id="domainIn" type="text" maxlength="40" placeholder="seudominio.com.br"></div>
+    </div>
+    <div class="pgroup">
+     <h4>03 / Cor &amp; matéria</h4>
+     <div class="ctl">
+      <div class="colors">
+       <label class="cpick"><input type="color" id="colP" value="#A3B86C" aria-label="Cor principal"><div><b>principal</b><span id="colPv">#A3B86C</span></div></label>
+       <label class="cpick"><input type="color" id="colS" value="#D96B43" aria-label="Cor de apoio"><div><b>apoio</b><span id="colSv">#D96B43</span></div></label>
+      </div>
+      <div class="swatches" id="swatches" role="group" aria-label="Paletas do estilo"></div>
+     </div>
+     <div class="ctl"><div class="ctl-label"><span>fundo</span></div>
+      <div class="seg c2"><input type="radio" name="theme" id="th0" value="light"><label for="th0">Claro</label><input type="radio" name="theme" id="th1" value="dark" checked><label for="th1">Escuro</label></div>
+     </div>
+     <div class="ctl"><div class="ctl-label"><span>expressão do estilo</span><output id="expOut">50%</output></div><input type="range" id="expIn" min="0" max="100" step="5" value="50" aria-label="Expressão do estilo"></div>
+     <div class="ctl"><div class="ctl-label"><span>respiro</span><output id="denOut">100%</output></div><input type="range" id="denIn" min="70" max="140" step="5" value="100" aria-label="Densidade de espaçamento"></div>
+     <div class="ctl"><div class="ctl-label"><span>escala do tipo</span><output id="tsOut">100%</output></div><input type="range" id="tsIn" min="85" max="125" step="5" value="100" aria-label="Escala tipográfica"></div>
+     <label class="tgl"><input type="checkbox" id="grainIn" checked><span class="tgl-box"></span><span class="tgl-txt">Textura de papel<small>grão sobre a peça</small></span></label>
+    </div>
+    <div class="pgroup">
+     <h4>04 / Blocos da peça</h4>
+     <div class="tgl-list" id="blockList"></div>
+    </div>
+    <div class="pgroup">
+     <h4>05 / Escopo extra</h4>
+     <div class="ctl"><div class="ctl-label"><span>integrações</span><output id="intOut">1</output></div><input type="range" id="intIn" min="0" max="6" step="1" value="1" aria-label="Número de integrações"></div>
+     <div class="tgl-list">
+      <label class="tgl"><input type="checkbox" id="copyIn" checked><span class="tgl-box"></span><span class="tgl-txt">Textos escritos por nós<small>+ R$ 190 · copy do seu jeito</small></span></label>
+      <label class="tgl"><input type="checkbox" id="trainIn"><span class="tgl-box"></span><span class="tgl-txt">Aula gravada de uso<small>+ R$ 140 · sua pra sempre</small></span></label>
+     </div>
+    </div>
+    <div class="pgroup">
+     <h4>06 / Ações</h4>
+     <div class="aux-row" style="margin-bottom:13px">
+      <button class="txt-btn" id="undoBtn" type="button"><svg class="ic"><use href="#i-undo"/></svg>Desfazer</button>
+      <button class="txt-btn" id="resetBtn" type="button"><svg class="ic"><use href="#i-reset"/></svg>Padrão</button>
+      <button class="txt-btn" id="randBtn" type="button"><svg class="ic"><use href="#i-dice"/></svg>Sortear</button>
+     </div>
+     <div class="panel-actions">
+      <button class="btn dark" id="copyBrief" type="button"><svg class="ic"><use href="#i-copy"/></svg>Copiar brief</button>
+      <button class="btn dark" id="dlJson" type="button"><svg class="ic"><use href="#i-dl"/></svg>Baixar .json</button>
+     </div>
+     <button class="btn wide" id="requestBtn" type="button" style="margin-top:10px">Pedir esta adaptação<svg class="ic"><use href="#i-arrow"/></svg></button>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="sec ink" id="prova">
+ <div class="wrap">
+  <div class="sec-head" data-reveal><span class="l"><svg class="ic"><use href="#i-spark"/></svg>( 03 ) — Prova de diversidade</span><span class="r">fl. 03 / mesmo negócio, três roupas</span></div>
+  <h2 data-reveal>Seu negócio agora,<br>em três mundos.</h2>
+  <p class="sec-intro" data-reveal>Estas três prévias usam exatamente o nome, a frase e os blocos que estão no laboratório — só o estilo muda. Mexa lá em cima e veja as três responderem juntas.</p>
+  <div class="prova" id="provaRow" data-reveal></div>
+ </div>
+</section>
+
+<section class="sec ink" id="adaptacao" style="background:var(--ink2);border-top:1px solid var(--line-d)">
+ <div class="wrap">
+  <div class="sec-head" data-reveal><span class="l"><svg class="ic"><use href="#i-spark"/></svg>( 04 ) — Como adaptamos</span><span class="r">fl. 04 / do estilo à sua peça</span></div>
+  <h2 data-reveal>Estilo é ponto<br>de partida.</h2>
+  <p class="sec-intro" data-reveal>Cada linguagem tem regras próprias que a gente respeita até o fim: o Bruto nunca ganha cantinho arredondado, o Ateliê nunca ganha botão gritado. É isso que faz a peça parecer sua e não um tema comprado.</p>
+  <div class="steps4" data-reveal>
+   <div class="st"><b>01</b><h3>Escolher</h3><p>Você aponta o estilo que fala com a sua gente e o ramo do seu corre. A gente diz na hora se a combinação faz sentido.</p></div>
+   <div class="st"><b>02</b><h3>Medir</h3><p>Conversa de 10 minutos: seu vocabulário, suas fotos, sua cor, suas regras. Sai a ficha com escopo e preço fechados.</p></div>
+   <div class="st"><b>03</b><h3>Ajustar</h3><p>Adaptamos dentro da linguagem escolhida — nunca misturamos duas. Link de demonstração atualizado toda semana.</p></div>
+   <div class="st"><b>04</b><h3>Provar</h3><p>Você testa com cliente real, pede ajuste e a peça vai ao ar no seu domínio. 7 dias de garantia depois disso.</p></div>
+  </div>
+  <div class="cmp-scroll" data-reveal>
+   <table class="cmp">
+    <thead><tr><th>Na prática</th><th class="us">Molde autoral adaptado</th><th>Tema comprado</th><th>Costura do zero</th></tr></thead>
+    <tbody>
+     <tr><td>Linguagem visual</td><td class="us"><b>10 estilos autorais</b> com regras próprias</td><td>Um layout, mil cores</td><td>Livre, mas caro</td></tr>
+     <tr><td>Ponto de partida</td><td class="us"><b>R$ 450–4.120</b></td><td>R$ 0 + mensalidade eterna</td><td>R$ 12.000+</td></tr>
+     <tr><td>Prazo típico</td><td class="us"><b>4 a 43 dias</b></td><td>1 dia + semanas brigando</td><td>3 a 6 meses</td></tr>
+     <tr><td>Cara de repetido</td><td class="us"><b>Não</b> · combinação e ajuste únicos</td><td>Sim · todo mundo usa</td><td>Não</td></tr>
+     <tr><td>Código no seu nome</td><td class="us"><b>Sim</b> · desde o dia 1</td><td>Não · alugado</td><td>Sim</td></tr>
+    </tbody>
+   </table>
+  </div>
+ </div>
+</section>
+
+<section class="sec ink" id="pedir">
+ <div class="wrap">
+  <div class="sec-head" data-reveal><span class="l"><svg class="ic"><use href="#i-spark"/></svg>( 05 ) — Chama a oficina</span><span class="r">fl. 05 / pedido de adaptação</span></div>
+  <h2 data-reveal>Leve a combinação<br>pra conversa.</h2>
+  <p class="sec-intro" data-reveal>O brief já vai com estilo, ramo, cores, expressão e blocos que você montou. Copie, mande no zap ou peça a adaptação direto — resposta em até 1 dia útil.</p>
+  <div class="ct-grid">
+   <div class="ct-box" data-reveal>
+    <h3>Brief da sua peça</h3>
+    <p>Gerado ao vivo a partir do laboratório. Mexeu lá, muda aqui.</p>
+    <div class="brief" id="briefBox" tabindex="0">—</div>
+    <div class="ct-actions">
+     <button class="btn" id="briefCopy2" type="button"><svg class="ic"><use href="#i-copy"/></svg>Copiar brief</button>
+     <a class="btn mag" id="briefZap" href="https://wa.me/5511999999999" target="_blank" rel="noopener"><svg class="ic"><use href="#i-chat"/></svg>Mandar no zap</a>
+    </div>
+    <button class="btn wide ghost" type="button" data-open-request style="margin-top:11px">Pedir adaptação com este brief<svg class="ic"><use href="#i-arrow"/></svg></button>
+   </div>
+   <div data-reveal style="--d:100ms">
+    <div class="chan" style="margin-bottom:28px">
+     <a href="mailto:ola@trama.dev"><span class="k">e-mail</span><span class="v">ola@trama.dev<svg class="ic"><use href="#i-up"/></svg></span></a>
+     <a href="https://wa.me/5511999999999" target="_blank" rel="noopener"><span class="k">whatsapp</span><span class="v">+55 11 99999-9999<svg class="ic"><use href="#i-up"/></svg></span></a>
+     <a href="#estilos"><span class="k">biblioteca</span><span class="v">voltar aos 10 estilos<svg class="ic"><use href="#i-up"/></svg></span></a>
+    </div>
+    <div class="faq" id="faqList">
+     <div class="faq-item"><button class="faq-q" type="button" aria-expanded="false">Os estilos são mesmo diferentes ou é só cor?<svg class="ic"><use href="#i-plus"/></svg></button><div class="acc"><div><p class="faq-a">São estruturas diferentes: o Bruto usa índice numerado e sombra dura, o Ateliê usa serifa centralizada e filetes, o Terminal usa janela e tabela monoespaçada, a Feira usa etiqueta serrilhada, a Revista usa colagem com fita. Cada um tem CSS e marcação próprios — trocar a cor não transforma um no outro.</p></div></div></div>
+     <div class="faq-item"><button class="faq-q" type="button" aria-expanded="false">Posso misturar dois estilos?<svg class="ic"><use href="#i-plus"/></svg></button><div class="acc"><div><p class="faq-a">A gente desaconselha e explica o porquê: mistura vira peça sem opinião. O que fazemos é pegar um estilo como base e ajustar detalhes seus dentro das regras dele — fica autoral sem virar salada.</p></div></div></div>
+     <div class="faq-item"><button class="faq-q" type="button" aria-expanded="false">Qual estilo combina com meu ramo?<svg class="ic"><use href="#i-plus"/></svg></button><div class="acc"><div><p class="faq-a">Todos funcionam em todos os ramos — a ficha de cada estilo traz os mais pedidos. Salão costuma ir de Doce ou Jardim, escritório de Suíço ou Ateliê, delivery de Feira, estúdio criativo de Revista ou Neon.</p></div></div></div>
+     <div class="faq-item"><button class="faq-q" type="button" aria-expanded="false">O que já vem em qualquer estilo?<svg class="ic"><use href="#i-plus"/></svg></button><div class="acc"><div><p class="faq-a">Layout responsivo, formulário que chega no seu e-mail, botão de WhatsApp, velocidade otimizada, SEO básico, analytics e publicação no seu domínio. Item óbvio não é item cobrado.</p></div></div></div>
+     <div class="faq-item"><button class="faq-q" type="button" aria-expanded="false">E se eu quiser um estilo que não existe aqui?<svg class="ic"><use href="#i-plus"/></svg></button><div class="acc"><div><p class="faq-a">A gente desenha um estilo novo pra você — vira peça exclusiva, com outro prazo e outro preço, e entra na biblioteca anonimizado se você deixar.</p></div></div></div>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="foot-logo">
+   <svg class="fm" viewBox="0 0 64 64" aria-hidden="true"><use href="#brandMark"/></svg>
+   <svg class="fw" viewBox="0 0 270 48" role="img" aria-label="TRAMA"><use href="#brandWord"/></svg>
+   <small>MOLDES</small>
+  </div>
+  <div class="foot-grid">
+   <div class="foot-col">
+    <h5>Biblioteca</h5>
+    <a href="#estilos">10 estilos</a>
+    <a href="#lab">Laboratório</a>
+    <a href="#prova">Prova de diversidade</a>
+    <a href="#adaptacao">Como adaptamos</a>
+   </div>
+   <div class="foot-col">
+    <h5>Personalidades</h5>
+    <a href="#estilos" data-jump="ousado">Ousado</a>
+    <a href="#estilos" data-jump="sobrio">Sóbrio</a>
+    <a href="#estilos" data-jump="playful">Playful</a>
+    <a href="#estilos" data-jump="tecnico">Técnico</a>
+    <a href="#estilos" data-jump="popular">Popular</a>
+   </div>
+   <div class="foot-col">
+    <h5>Fora da oficina</h5>
+    <a href="https://github.com/trama-atelier" target="_blank" rel="noopener">GitHub <svg class="ic"><use href="#i-up"/></svg></a>
+    <a href="https://www.linkedin.com/company/trama-atelier" target="_blank" rel="noopener">LinkedIn <svg class="ic"><use href="#i-up"/></svg></a>
+    <a href="https://www.instagram.com/trama.atelier" target="_blank" rel="noopener">Instagram <svg class="ic"><use href="#i-up"/></svg></a>
+    <a href="mailto:ola@trama.dev">ola@trama.dev</a>
+   </div>
+   <div class="foot-col">
+    <h5>A oficina</h5>
+    <p>Rua dos Tecelões, 128<br>São Paulo — BR</p>
+    <p>-23.5505, -46.6333</p>
+    <p><b data-clock>--:--:--</b> BRT · oficina aberta</p>
+    <a href="./index.html">Linha popular <svg class="ic"><use href="#i-up"/></svg></a>
+   </div>
+  </div>
+  <div class="cutline" style="margin-bottom:26px"><svg class="ic"><use href="#i-scissors"/></svg></div>
+  <div class="foot-bar">
+   <span>© 2026 Trama — ateliê de software · biblioteca de moldes v2.0</span>
+   <span>Estilo é nosso. A peça é sua.</span>
+  </div>
+ </div>
+</footer>
+
+<button class="totop" id="toTop" type="button" aria-label="Voltar ao topo"><svg class="ic"><use href="#i-arrow"/></svg>TOPO</button>
+<div class="toasts" id="toasts" aria-live="polite"></div>
+
+<div class="modal" id="infoModal" role="dialog" aria-modal="true" aria-label="Ficha do estilo">
+ <div class="modal-scrim" data-close></div>
+ <div class="modal-panel">
+  <button class="m-close" type="button" data-close>FECHAR<svg class="ic"><use href="#i-x"/></svg></button>
+  <div class="m-body" id="infoBody"></div>
+ </div>
+</div>
+
+<div class="modal" id="reqModal" role="dialog" aria-modal="true" aria-label="Pedir adaptação">
+ <div class="modal-scrim" data-close></div>
+ <div class="modal-panel">
+  <button class="m-close" type="button" data-close>FECHAR<svg class="ic"><use href="#i-x"/></svg></button>
+  <div class="m-body">
+   <p class="m-kicker"><svg class="on-paper" aria-hidden="true"><use href="#brandMark"/></svg>Pedido de adaptação</p>
+   <h3>Vamos vestir<br>esse molde.</h3>
+   <form id="reqForm" novalidate>
+    <div class="field" data-f="name"><label for="rName">Seu nome *</label><input id="rName" type="text" autocomplete="name" placeholder="Como te chamamos?"><span class="err">Escreve seu nome pra gente saber com quem fala.</span></div>
+    <div class="field" data-f="contact"><label for="rContact">WhatsApp ou e-mail *</label><input id="rContact" type="text" autocomplete="email" placeholder="(11) 9xxxx-xxxx"><span class="err">Precisamos de um e-mail válido ou telefone com DDD.</span></div>
+    <div class="field"><label for="rBrief">Brief da peça (já preenchido com o laboratório)</label><textarea id="rBrief" rows="8"></textarea></div>
+    <button class="btn wide" id="reqSubmit" type="submit">Enviar pedido<svg class="ic"><use href="#i-arrow"/></svg></button>
+    <p style="font-family:var(--fm);font-size:10px;color:var(--mut-l);margin-top:12px">→ resposta em até 1 dia útil · sem compromisso · seus dados ficam entre nós</p>
+   </form>
+   <div class="ok-box" id="reqOk" role="status">
+    <span class="chip" style="color:#2E7D5B">pedido recebido</span>
+    <div class="big">Molde na agulha!</div>
+    <p style="color:var(--mut-l);font-size:14px">Protocolo gerado. A oficina responde em até 1 dia útil com data e preço fechados.</p>
+    <div class="mono-line" id="okLine">—</div>
+    <div class="ct-actions">
+     <a class="btn dark" id="okZap" href="https://wa.me/5511999999999" target="_blank" rel="noopener"><svg class="ic"><use href="#i-chat"/></svg>Adiantar no zap</a>
+     <button class="btn" id="okAgain" type="button">Novo pedido</button>
+    </div>
+   </div>
+  </div>
+ </div>
+</div>
+
+<script src="./scripts/moldes.js" defer></script>
+</body>
+</html>

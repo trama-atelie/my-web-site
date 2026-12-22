@@ -24,17 +24,30 @@ Este repositório contém o site institucional e interativo da **TRAMA — Ateli
 - **Laboratório da Marca (Brand Lab)**: prancheta interativa para testar versões do logo (`Horizontal`, `Empilhada`, `Símbolo`, `Wordmark`), paletas, espessura do fio, grade de construção, respiro e exportação direta em **SVG** ou **PNG (1600px)**.
 - **Formulário de Pedido**: validação em tempo real, geração de protocolo e fallback para e-mail.
 
+### TRAMA · Moldes (`moldes.html`)
+
+Página separada com a biblioteca interativa de **10 estilos visuais × 8 tipos de negócio** (80 combinações), usando os mesmos tokens suavizados do site:
+
+- **Catálogo de moldes**: prévias ao vivo de cada estilo já vestidas com um negócio diferente, filtro por personalidade, busca textual e ordenação (relevância, mais pedidos, menor preço, mais rápido), além da ficha completa em modal.
+- **Laboratório de adaptação**: troque estilo, ramo, nome, frase, domínio, cores, tema (claro/escuro), expressão, respiro, escala tipográfica, textura, blocos de conteúdo, integrações, textos e aula gravada — com prévia ao vivo em desktop/tablet/celular, modo **desfile** (tour automático pelos estilos), ficha de investimento e prazo em tempo real, desfazer/restaurar e versões salvas em `localStorage`.
+- **Prova lado a lado**: o mesmo negócio em três estilos diferentes (Bruto, Ateliê e Terminal).
+- **Brief e pedido**: brief copiável, download em `.json`, link direto para WhatsApp e modal de pedido com validação, protocolo e mensagem pronta.
+- **Hero com trama em `<canvas>`** e detalhes de interface (relógio BRT, barra de progresso de leitura, acordeão de perguntas, menu mobile e botão voltar ao topo).
+
 ---
 
 ## Estrutura do repositório
 
 ```text
 my-web-site/
-├── index.html          # Estrutura semântica e símbolos SVG da marca
+├── index.html          # Home institucional e símbolos SVG da marca
+├── moldes.html         # TRAMA · Moldes: biblioteca de estilos, laboratório e pedido
 ├── styles/
-│   └── main.css        # Design system, tokens, layout responsivo e animações
+│   ├── main.css        # Design system, tokens, layout responsivo e animações
+│   └── moldes.css      # Estilos da página de moldes e prévias dos 10 estilos
 ├── scripts/
-│   └── main.js         # Canvas interativo, configurador, Brand Lab e UI
+│   ├── main.js         # Canvas interativo, configurador, Brand Lab e UI
+│   └── moldes.js       # Catálogo, laboratório ao vivo, brief, versões e canvas
 ├── vercel.json         # Configuração de URLs limpas, cache e headers na Vercel
 ├── .gitignore
 └── README.md
@@ -46,13 +59,18 @@ my-web-site/
 
 | Token | Cor | Hex |
 | :--- | :--- | :--- |
-| Tinta (`--ink`) | Fundo principal | `#0D0F0A` |
-| Papel (`--paper`) | Superfície clara | `#EDE8DC` |
-| Ácido (`--acid`) | Destaque principal | `#CCFF00` |
-| Sinal (`--signal`) | Acentos e alertas | `#FF4D00` |
-| Azul (`--blue`) | Apoio e contraste | `#3D5BFF` |
+| Tinta (`--ink`) | Fundo principal | `#141612` |
+| Tinta 2 (`--ink2`) | Superfícies escuras | `#1C1F19` |
+| Papel (`--paper`) | Superfície clara | `#EFECE4` |
+| Papel 2 (`--paper2`) | Superfície clara alternada | `#E4DFD3` |
+| Ácido (`--acid`) | Destaque principal | `#A3B86C` |
+| Ácido fundo (`--acid-deep`) | Destaque em texto claro | `#7A9442` |
+| Sinal (`--signal`) | Acentos e alertas | `#D96B43` |
+| Azul (`--blue`) | Apoio e contraste | `#4E67C8` |
+| Azul claro (`--blue-soft`) | Apoio em fundo escuro | `#8599E0` |
+| Âmbar (`--amber`) | Detalhes e etiquetas | `#D99B38` |
 
-Tipografia: **Syne** (títulos), **Space Grotesk** (texto corrido) e **Space Mono** (etiquetas e dados técnicos).
+Tipografia: **Syne** (títulos), **Space Grotesk** (texto corrido) e **Space Mono** (etiquetas e dados técnicos). A página de moldes também carrega **DM Serif Display** para os estilos serifados (Ateliê, Jardim e Revista).
 
 ---
 

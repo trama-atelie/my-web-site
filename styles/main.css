@@ -69,6 +69,8 @@ nav.desk a:hover{color:var(--paper)}
 nav.desk a.on{color:var(--paper)}
 nav.desk a.on::before{opacity:1;transform:scale(1)}
 nav.desk a b{color:var(--acid);font-weight:400}
+nav.desk a.nav-ext{color:var(--acid)}
+nav.desk a.nav-ext .ic{width:10px;height:10px;color:var(--signal)}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-family:var(--fm);font-weight:700;font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;padding:14px 22px;border:2px solid var(--ink);background:var(--acid);color:var(--ink);box-shadow:4px 4px 0 rgba(13,15,10,.9);transition:transform .15s,box-shadow .15s,background .2s;cursor:pointer}
 .btn:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 rgba(13,15,10,.9)}
 .btn:active{transform:translate(2px,2px);box-shadow:0 0 0 rgba(0,0,0,0)}
