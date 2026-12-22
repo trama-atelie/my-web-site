@@ -38,66 +38,102 @@ function toast(msg,kind){
 
 /* ---------- data: estilos ---------- */
 var STYLES=[
- {id:'bruto',num:'01',name:'Bruto',mood:'ousado',moodLabel:'ousado',price:450,days:4,pop:96,theme:'light',p:'#D96B43',s:'#D99B38',lightBg:'#EFECE4',
+ {id:'bruto',num:'01',name:'Bruto',kind:'alternativo',mood:'ousado',moodLabel:'ousado',price:450,days:4,pop:96,theme:'light',p:'#D96B43',s:'#D99B38',lightBg:'#EFECE4',
   desc:'Título gigante, grade dura e índice numerado. Feito para quem tem opinião e quer ser lembrado.',
   tags:['sombra dura','índice numerado','caixa alta'],
   long:'O Bruto usa bordas grossas, sombra deslocada e tipografia em caixa alta. É um estilo de cartaz: cada bloco parece impresso à mão e nada fica discreto.',
   fit:'Combina com negócios que precisam de presença imediata: oficinas, estúdios, lançamentos e marcas de rua.',
   sw:[['#D96B43','#D99B38'],['#141612','#A3B86C'],['#4E67C8','#D96B43'],['#A3B86C','#141612']]},
- {id:'atelie',num:'02',name:'Ateliê',mood:'sobrio',moodLabel:'sóbrio',price:790,days:8,pop:82,theme:'light',p:'#7A9442',s:'#D96B43',
+ {id:'atelie',num:'02',name:'Ateliê',kind:'popular',mood:'sobrio',moodLabel:'sóbrio',price:790,days:8,pop:82,theme:'light',p:'#7A9442',s:'#D96B43',
   desc:'Serifa clássica, muito respiro e filetes finos. O luxo silencioso de quem faz com calma.',
   tags:['serifado','centralizado','filetes'],
   long:'O Ateliê organiza tudo em coluna central, com serifa elegante, espaçamento generoso e fios finos separando seções. O ritmo é calmo e a leitura é quase um convite.',
   fit:'Bons parceiros: ateliês, arquitetura, clínicas, advocacia, consultorias e qualquer negócio que vende confiança.',
   sw:[['#7A9442','#D96B43'],['#D96B43','#D99B38'],['#4E67C8','#A3B86C'],['#141612','#D99B38']]},
- {id:'doce',num:'03',name:'Doce',mood:'playful',moodLabel:'playful',price:590,days:6,pop:92,theme:'light',p:'#D96B43',s:'#D99B38',
+ {id:'doce',num:'03',name:'Doce',kind:'popular',mood:'playful',moodLabel:'playful',price:590,days:6,pop:92,theme:'light',p:'#D96B43',s:'#D99B38',
   desc:'Cantos arredondados, adesivos e blocos macios. Uma vitrine alegre que puxa o clique.',
   tags:['arredondado','adesivo','leve'],
   long:'O Doce arredonda tudo, usa cartões com sombra suave, etiquetas giradas e chamadas em tom de conversa. O layout lembra uma loja de bairro bem cuidada.',
   fit:'Feito para salões, confeitarias, pet shops, moda autoral e serviços que querem parecer próximos e simpáticos.',
   sw:[['#D96B43','#D99B38'],['#A3B86C','#D96B43'],['#8599E0','#D99B38'],['#4CA87A','#D96B43']]},
- {id:'terminal',num:'04',name:'Terminal',mood:'tecnico',moodLabel:'técnico',price:720,days:7,pop:84,theme:'dark',p:'#A3B86C',s:'#D99B38',
+ {id:'terminal',num:'04',name:'Terminal',kind:'alternativo',mood:'tecnico',moodLabel:'técnico',price:720,days:7,pop:84,theme:'dark',p:'#A3B86C',s:'#D99B38',
   desc:'Janela de terminal, tabelas monoespaçadas e linha de comando. Código à mostra.',
   tags:['mono','tabela','sistema'],
   long:'O Terminal imita uma janela de linha de comando: barra com janelas, textos monoespaçados, tabelas e um cursor piscando. Cada seção vira um comando.',
   fit:'Ideal para produtos digitais, agências técnicas, dados, automações e marcas que falam com gente que entende o assunto.',
   sw:[['#A3B86C','#D99B38'],['#8599E0','#D96B43'],['#D99B38','#4E67C8'],['#4CA87A','#A3B86C']]},
- {id:'jardim',num:'05',name:'Jardim',mood:'sobrio',moodLabel:'sóbrio',price:950,days:9,pop:70,theme:'light',p:'#7A9442',s:'#D96B43',
+ {id:'jardim',num:'05',name:'Jardim',kind:'popular',mood:'sobrio',moodLabel:'sóbrio',price:950,days:9,pop:70,theme:'light',p:'#7A9442',s:'#D96B43',
   desc:'Serifa botânica, arcos e curvas orgânicas. Calmo como uma tarde de quintal.',
   tags:['orgânico','serifado','curvas'],
   long:'O Jardim usa arcos, cantos assimétricos e uma paleta terrosa para criar uma sensação de cuidado. A serifa aparece nos títulos e o texto corrido fica leve.',
   fit:'Combina com clínicas naturais, floriculturas, restaurantes de fazenda, bem-estar e marcas que vendem origem e cuidado.',
   sw:[['#7A9442','#D96B43'],['#A3B86C','#D99B38'],['#4CA87A','#D96B43'],['#D99B38','#7A9442']]},
- {id:'neon',num:'06',name:'Neon',mood:'ousado',moodLabel:'ousado',price:1090,days:10,pop:78,theme:'dark',p:'#8599E0',s:'#D96B43',
+ {id:'neon',num:'06',name:'Neon',kind:'alternativo',mood:'ousado',moodLabel:'ousado',price:1090,days:10,pop:78,theme:'dark',p:'#8599E0',s:'#D96B43',
   desc:'Fundo escuro, luz colorida e grade em perspectiva. Para marcas que brilham no feed.',
   tags:['escuro','gradiente','glow'],
   long:'O Neon aposta em fundo escuro, títulos com gradiente e cartões translúcidos. A grade em perspectiva na capa dá profundidade sem precisar de imagem.',
   fit:'Perfeito para estúdios criativos, música, games, eventos noturnos e lançamentos que querem impacto digital.',
   sw:[['#8599E0','#D96B43'],['#A3B86C','#8599E0'],['#D99B38','#D96B43'],['#4E67C8','#A3B86C']]},
- {id:'suico',num:'07',name:'Suíço',mood:'tecnico',moodLabel:'técnico',price:1290,days:12,pop:74,theme:'light',p:'#4E67C8',s:'#D96B43',lightBg:'#EFECE4',
+ {id:'suico',num:'07',name:'Suíço',kind:'popular',mood:'tecnico',moodLabel:'técnico',price:1290,days:12,pop:74,theme:'light',p:'#4E67C8',s:'#D96B43',lightBg:'#EFECE4',
   desc:'Grade rígida, números grandes e hierarquia de manual. O funcional pode ser bonito.',
   tags:['grade','hierarquia','minimalista'],
   long:'O Suíço é construído em cima de uma grade visível, com colunas numeradas, tipografia forte e muito contraste. É objetivo e fácil de escanear.',
   fit:'Bom para arquitetura, engenharia, educação, saúde, relatórios e negócios que precisam transmitir clareza e método.',
   sw:[['#4E67C8','#D96B43'],['#141612','#A3B86C'],['#D96B43','#D99B38'],['#7A9442','#4E67C8']]},
- {id:'feira',num:'08',name:'Feira',mood:'popular',moodLabel:'popular',price:650,days:6,pop:88,theme:'light',p:'#D99B38',s:'#D96B43',
+ {id:'feira',num:'08',name:'Feira',kind:'popular',mood:'popular',moodLabel:'popular',price:650,days:6,pop:88,theme:'light',p:'#D99B38',s:'#D96B43',
   desc:'Etiquetas serrilhadas, carimbos e cartazes. O calor da feira livre em forma de site.',
   tags:['etiqueta','carimbo','popular'],
   long:'O Feira lembra uma banca de mercado: etiquetas com corte especial, carimbos inclinados, listas pontilhadas e cores quentes. É comunicativo e direto.',
   fit:'Feito para delivery, hortifruti, brechó, padaria, comércio de bairro e marcas que vivem de comunidade.',
   sw:[['#D99B38','#D96B43'],['#D96B43','#A3B86C'],['#A3B86C','#D99B38'],['#4CA87A','#D99B38']]},
- {id:'revista',num:'09',name:'Revista',mood:'ousado',moodLabel:'ousado',price:1590,days:14,pop:66,theme:'light',p:'#D96B43',s:'#A3B86C',
+ {id:'revista',num:'09',name:'Revista',kind:'alternativo',mood:'ousado',moodLabel:'ousado',price:1590,days:14,pop:66,theme:'light',p:'#D96B43',s:'#A3B86C',
   desc:'Colagem editorial, serifa dramática e fita adesiva. Cada seção parece uma página de revista.',
   tags:['editorial','colagem','serifado'],
   long:'A Revista mistura serifa de display, capitular, colunas de texto e recortes com fita adesiva. É um layout com narrativa, feito para ser lido com calma.',
   fit:'Combina com fotografia, moda, gastronomia autoral, cultura e projetos que têm história para contar.',
   sw:[['#D96B43','#A3B86C'],['#141612','#D99B38'],['#4E67C8','#D96B43'],['#D99B38','#4E67C8']]},
- {id:'vidro',num:'10',name:'Vidro',mood:'playful',moodLabel:'playful',price:2040,days:16,pop:62,theme:'dark',p:'#8599E0',s:'#D96B43',
+ {id:'vidro',num:'10',name:'Vidro',kind:'alternativo',mood:'playful',moodLabel:'playful',price:2040,days:16,pop:62,theme:'dark',p:'#8599E0',s:'#D96B43',
   desc:'Cartões translúcidos, luz suave e vidro fosco. Moderno sem ficar frio.',
   tags:['vidro','blur','gradiente'],
   long:'O Vidro usa camadas translúcidas com blur, gradientes suaves e cantos arredondados. Os cartões parecem flutuar sobre um fundo iluminado.',
   fit:'Bom para apps, fintechs, estúdios de design, produtos digitais e marcas que querem parecer atuais e leves.',
-  sw:[['#8599E0','#D96B43'],['#A3B86C','#4E67C8'],['#D96B43','#D99B38'],['#4E67C8','#A3B86C']]}
+  sw:[['#8599E0','#D96B43'],['#A3B86C','#4E67C8'],['#D96B43','#D99B38'],['#4E67C8','#A3B86C']]},
+ {id:'vitrine',num:'11',name:'Vitrine',kind:'popular',mood:'popular',moodLabel:'popular',price:890,days:8,pop:95,theme:'light',p:'#D96B43',s:'#D99B38',lightBg:'#EFECE4',
+  desc:'Loja completa: vitrine de produtos, preço parcelado, selos de confiança e carrinho sempre à vista.',
+  tags:['loja','produto','frete grátis'],
+  long:'A Vitrine organiza o catálogo em grade de produtos com imagem, preço, parcelamento e botão de compra. O topo traz busca, frete e selos de troca e pagamento seguro.',
+  fit:'Feita para lojas de roupa, papelaria, cosméticos, acessórios e qualquer negócio que vende produtos pela internet.',
+  sw:[['#D96B43','#D99B38'],['#4E67C8','#D96B43'],['#4CA87A','#D99B38'],['#141612','#D99B38']]},
+ {id:'clinica',num:'12',name:'Clínica',kind:'popular',mood:'sobrio',moodLabel:'sóbrio',price:990,days:9,pop:90,theme:'light',p:'#4CA87A',s:'#4E67C8',lightBg:'#EFECE4',
+  desc:'Cara de clínica: agendamento em destaque, selos de confiança, especialidades em cartões claros e equipe.',
+  tags:['saúde','confiança','agenda'],
+  long:'A Clínica usa verde-água calmo, cartões limpos e uma faixa fixa de agendamento. Cada especialidade tem seu cartão com tempo de atendimento e orientação de convênio.',
+  fit:'Indicada para dentistas, fisioterapeutas, psicólogos, estética, laboratórios e consultórios de bairro.',
+  sw:[['#4CA87A','#4E67C8'],['#4E67C8','#4CA87A'],['#7A9442','#D99B38'],['#141612','#4CA87A']]},
+ {id:'link',num:'13',name:'Link',kind:'popular',mood:'playful',moodLabel:'playful',price:390,days:3,pop:98,theme:'light',p:'#4E67C8',s:'#D96B43',lightBg:'#EFECE4',
+  desc:'Cartão digital de uma página: foto, bio curta e botões de link. Pronto em dias, perfeito pro celular.',
+  tags:['link na bio','uma página','rápido'],
+  long:'O Link é uma página única e vertical: avatar, nome, frase curta, botões grandes de WhatsApp, Instagram e serviços, além de destaques e depoimentos em cartões.',
+  fit:'Perfeito para profissionais autônomos, creators, prestadores de serviço e quem vive de link na bio.',
+  sw:[['#4E67C8','#D96B43'],['#8599E0','#4E67C8'],['#D96B43','#D99B38'],['#141612','#4E67C8']]},
+ {id:'zine',num:'14',name:'Zine',kind:'alternativo',mood:'popular',moodLabel:'popular',price:520,days:5,pop:80,theme:'light',p:'#141612',s:'#D96B43',lightBg:'#EFECE4',
+  desc:'Fotocópia, recorte e uma cor só. Tipografia condensada, grão de xerox e cara de fanzine feito à mão.',
+  tags:['xerox','recorte','uma cor'],
+  long:'O Zine imita uma página fotocopiada: fundo de papel, títulos condensados, caixas com contorno preto, carimbos e um único destaque em cor. Tudo parece colado e reproduzido.',
+  fit:'Para coletivos, bandas, brechós, editoras independentes, festas e marcas que nasceram na rua.',
+  sw:[['#141612','#D96B43'],['#D96B43','#141612'],['#A3B86C','#141612'],['#D99B38','#141612']]},
+ {id:'vapor',num:'15',name:'Vapor',kind:'alternativo',mood:'ousado',moodLabel:'ousado',price:820,days:8,pop:72,theme:'dark',p:'#8599E0',s:'#4CA87A',lightBg:'#EFECE4',
+  desc:'Y2K de internet antiga: janelas flutuantes, degradê cromado, horizonte em grade e cantos arredondados.',
+  tags:['y2k','gradiente','janelas'],
+  long:'O Vapor revive a internet dos anos 2000: título em itálico com degradê, janelas de sistema operacional, barra de tarefas e um horizonte em grade lilás e verde-água.',
+  fit:'Para brechós vintage, música eletrônica, festas, games, estúdios jovens e marcas que gostam de nostalgia.',
+  sw:[['#8599E0','#4CA87A'],['#8599E0','#D96B43'],['#4E67C8','#4CA87A'],['#D99B38','#4E67C8']]},
+ {id:'tinta',num:'16',name:'Tinta',kind:'alternativo',mood:'sobrio',moodLabel:'sóbrio',price:740,days:7,pop:76,theme:'light',p:'#141612',s:'#D96B43',lightBg:'#EFECE4',
+  desc:'Old school de verdade: faixas em arco, serifa robusta, contorno grosso e vermelho de flash de tatuagem.',
+  tags:['old school','faixa','contorno'],
+  long:'A Tinta busca o visual de flash tradicional: letreiros em arco, faixas com ponta, serifa pesada, contornos pretos e um vermelho quente de tinta. Cada bloco parece um cartaz de estúdio.',
+  fit:'Feito para tatuagem, barbearia, diner, hamburgueria artesanal, motoclube e marcas com atitude clássica.',
+  sw:[['#141612','#D96B43'],['#D96B43','#141612'],['#D99B38','#141612'],['#7A9442','#D96B43']]}
 ];
 var STYLE_BY_ID={};STYLES.forEach(function(s){STYLE_BY_ID[s.id]=s});
 function getStyle(id){return STYLE_BY_ID[id]||STYLES[0]}
@@ -112,7 +148,7 @@ var SEGS=[
   quotes:[{q:'A marca finalmente parece com a gente — e o site vende sozinho.',by:'Marina · Estúdio Aurora'},{q:'Prazo cumprido, preço fechado e zero reunião desnecessária.',by:'Caio · Oficina Norte'}],
   stats:[{n:'12',l:'anos de oficina'},{n:'84',l:'projetos entregues'},{n:'4,9',l:'nota dos clientes'}],
   prices:[{t:'Diagnóstico',s:'uma sessão de 60 min + resumo',e:'R$ 280'},{t:'Identidade',s:'marca completa + manual',e:'R$ 1.200'},{t:'Site',s:'até 6 páginas responsivas',e:'R$ 1.900'},{t:'Acompanhamento',s:'2 meses de ajustes',e:'R$ 390/mês'}],
-  band:'Vamos tirar seu projeto do papel?',foot:'Estúdio Aurora · São Paulo'},
+  band:'Vamos tirar seu projeto do papel?',foot:'Estúdio Aurora · São Paulo',rating:'4,9',reviews:128,hours:'seg–sex · 9h às 18h',addr:'Rua Harmonia, 214 · Vila Madalena',social:'@estudioaurora'},
  {id:'cat',name:'Catálogo',label:'catálogo',business:'Oficina Raiz',tagline:'Peças feitas à mão, em séries pequenas.',add:90,days:1,
   kicker:'produção autoral',heroA:'Feito à mão',heroB:'em série curta',cta:'Ver catálogo',cta2:'Falar no zap',burst:'NOVO',
   nav:['catálogo','oficina','contato'],tags:['manual','série curta','presente'],
@@ -121,7 +157,7 @@ var SEGS=[
   quotes:[{q:'Comprei um kit e chegou embalado como presente de verdade.',by:'Joana · Pinheiros'},{q:'A qualidade da cerâmica é de loja grande, com cheiro de oficina.',by:'Rafael · Vila Madalena'}],
   stats:[{n:'100%',l:'feito à mão'},{n:'48h',l:'para despachar'},{n:'0',l:'plástico na embalagem'}],
   prices:[{t:'Caneca',s:'esmalte fosco, 300ml',e:'R$ 90'},{t:'Vaso médio',s:'20cm, queima alta',e:'R$ 190'},{t:'Tapete 1,20m',s:'algodão e lã',e:'R$ 420'},{t:'Kit presente',s:'peça + cartão + sacola',e:'R$ 160'}],
-  band:'Quer uma série sob medida?',foot:'Oficina Raiz · Embu'},
+  band:'Quer uma série sob medida?',foot:'Oficina Raiz · Embu',rating:'5,0',reviews:86,hours:'ter–sáb · 10h às 18h',addr:'Rua do Rosário, 88 · Embu',social:'@oficinarai'},
  {id:'book',name:'Agendamento',label:'agenda',business:'Salão da Marli',tagline:'Agenda aberta, atendimento sem fila.',add:220,days:3,
   kicker:'agenda online',heroA:'Seu horário',heroB:'sem telefone tocando',cta:'Agendar horário',cta2:'Ver serviços',burst:'AGENDA',
   nav:['serviços','equipe','agendar'],tags:['agenda','lembrete','salão'],
@@ -130,7 +166,7 @@ var SEGS=[
   quotes:[{q:'Minha agenda encheu sem eu passar o dia no telefone.',by:'Marli · Salão da Marli'},{q:'Cheguei, sentei e fui atendida na hora. Coisa rara.',by:'Bianca · cliente'}],
   stats:[{n:'-6h',l:'de telefone por semana'},{n:'+38',l:'clientes por mês'},{n:'21',l:'dias para ficar pronto'}],
   prices:[{t:'Corte',s:'45 min',e:'R$ 90'},{t:'Coloração',s:'2h · com hidratação',e:'R$ 190'},{t:'Escova',s:'40 min',e:'R$ 70'},{t:'Combo noiva',s:'teste + dia',e:'R$ 680'}],
-  band:'Sua agenda também pode ficar cheia.',foot:'Salão da Marli · Perdizes'},
+  band:'Sua agenda também pode ficar cheia.',foot:'Salão da Marli · Perdizes',rating:'4,9',reviews:214,hours:'ter–sáb · 9h às 20h',addr:'Rua Cayowaá, 640 · Perdizes',social:'@salaodamarli'},
  {id:'folio',name:'Portfólio',label:'portfólio',business:'Rafa Nunes',tagline:'Imagem, espaço e identidade.',add:320,days:4,
   kicker:'fotografia & direção',heroA:'Imagem que',heroB:'fica na memória',cta:'Ver projetos',cta2:'Fazer orçamento',burst:'2026',
   nav:['projetos','sobre','contato'],tags:['editorial','luz','autoral'],
@@ -139,7 +175,7 @@ var SEGS=[
   quotes:[{q:'As fotos do nosso catálogo dobraram o tempo de visita no site.',by:'Clara · marca autoral'},{q:'Ele enxerga a cena antes de apertar o botão.',by:'Diego · editor'}],
   stats:[{n:'9',l:'anos de estúdio'},{n:'240',l:'ensaios realizados'},{n:'3',l:'prêmios de fotografia'}],
   prices:[{t:'Ensaio editorial',s:'4 horas · 20 imagens',e:'R$ 1.800'},{t:'Produto',s:'até 20 peças',e:'R$ 1.200'},{t:'Evento',s:'4 horas de cobertura',e:'R$ 1.500'},{t:'Retrato',s:'equipe · meio período',e:'R$ 2.400'}],
-  band:'Vamos combinar a próxima luz?',foot:'Rafa Nunes · Vila Madalena'},
+  band:'Vamos combinar a próxima luz?',foot:'Rafa Nunes · Vila Madalena',rating:'5,0',reviews:57,hours:'seg–sex · sob agendamento',addr:'Rua Fradique Coutinho, 310 · Pinheiros',social:'@rafanunes'},
  {id:'inst',name:'Instituição',label:'institucional',business:'Escola Semear',tagline:'Educação pública de bairro, desde 1998.',add:180,days:3,
   kicker:'escola comunitária',heroA:'Educação que',heroB:'fica no bairro',cta:'Conhecer a escola',cta2:'Agendar visita',burst:'1998',
   nav:['a escola','projetos','matrículas'],tags:['comunitário','educação','bairro'],
@@ -148,7 +184,7 @@ var SEGS=[
   quotes:[{q:'Meu filho aprendeu a ler na horta da escola.',by:'Dona Cida · mãe do 2º ano'},{q:'A escola é o centro do bairro — todo mundo passa por aqui.',by:'Seu Antônio · morador'}],
   stats:[{n:'27',l:'anos de história'},{n:'380',l:'estudantes'},{n:'42',l:'educadores'}],
   prices:[{t:'Educação infantil',s:'3 a 5 anos · integral',e:'gratuito'},{t:'Fundamental I',s:'1º ao 5º ano',e:'gratuito'},{t:'Contra-turno',s:'arte, horta e música',e:'gratuito'},{t:'Matrícula 2027',s:'documentos e calendário',e:'saiba mais'}],
-  band:'Venha conhecer a escola de perto.',foot:'Escola Semear · Brasilândia'},
+  band:'Venha conhecer a escola de perto.',foot:'Escola Semear · Brasilândia',rating:'4,8',reviews:96,hours:'seg–sex · 7h30 às 17h30',addr:'Rua da Horta, 45 · Brasilândia',social:'@escolasemear'},
  {id:'menu',name:'Cardápio',label:'cardápio',business:'Café do Zé',tagline:'Comida de feira, prato do dia e café coado.',add:60,days:1,
   kicker:'cozinha de bairro',heroA:'Comida de feira',heroB:'servida quentinha',cta:'Ver cardápio',cta2:'Pedir no zap',burst:'HOJE',
   nav:['cardápio','a casa','pedidos'],tags:['delivery','almoço','popular'],
@@ -157,7 +193,7 @@ var SEGS=[
   quotes:[{q:'Almoço aqui todo dia e nunca tem gosto de comida de ontem.',by:'Seu Paulo · pedreiro'},{q:'O café coado é o melhor do bairro, sem exagero.',by:'Lúcia · professora'}],
   stats:[{n:'17',l:'anos de fogão'},{n:'120',l:'pratos por dia'},{n:'4,8',l:'no Google'}],
   prices:[{t:'Prato do dia',s:'segunda a sexta',e:'R$ 24'},{t:'Feijoada',s:'sábado, até acabar',e:'R$ 34'},{t:'Café + pão',s:'até 10h30',e:'R$ 12'},{t:'Bolo de pote',s:'sabores do dia',e:'R$ 9'}],
-  band:'Bateu a fome? Chama no zap.',foot:'Café do Zé · Mercado Municipal'},
+  band:'Bateu a fome? Chama no zap.',foot:'Café do Zé · Mercado Municipal',rating:'4,8',reviews:312,hours:'seg–sáb · 7h às 16h',addr:'Box 12 · Mercado Municipal',social:'@cafedoze'},
  {id:'app',name:'App / Produto',label:'produto digital',business:'Rotina',tagline:'Seu treino e sua agenda em um só lugar.',add:560,days:6,
   kicker:'produto digital',heroA:'Seu corre',heroB:'na palma da mão',cta:'Criar conta grátis',cta2:'Ver demonstração',burst:'BETA',
   nav:['recursos','planos','entrar'],tags:['produto','assinatura','mobile'],
@@ -166,7 +202,7 @@ var SEGS=[
   quotes:[{q:'Fechei com meus alunos e parei de responder 40 mensagens por dia.',by:'Ana · personal trainer'},{q:'A agenda agora se organiza sozinha entre os profissionais.',by:'Marcos · estúdio de treino'}],
   stats:[{n:'62',l:'alunos ativos'},{n:'4,9',l:'avaliação nas lojas'},{n:'35',l:'dias de construção'}],
   prices:[{t:'Livre',s:'treino avulso',e:'R$ 19,90'},{t:'Pro',s:'treino + agenda',e:'R$ 39,90/mês'},{t:'Equipe',s:'até 10 profissionais',e:'R$ 99/mês'},{t:'White-label',s:'seu app, sua marca',e:'sob consulta'}],
-  band:'Comece grátis por 14 dias.',foot:'Rotina · app independente'},
+  band:'Comece grátis por 14 dias.',foot:'Rotina · app independente',rating:'4,9',reviews:1840,hours:'suporte · seg–sex 9h às 18h',addr:'produto digital · iOS e Android',social:'@rotina.app'},
  {id:'event',name:'Evento',label:'evento',business:'Feira Gráfica',tagline:'Dois dias de impressão, papo e música.',add:140,days:2,
   kicker:'mostra independente',heroA:'Dois dias',heroB:'de tinta e encontro',cta:'Garantir ingresso',cta2:'Ver programação',burst:'2 DIAS',
   nav:['programação','expositores','ingressos'],tags:['festival','impresso','encontro'],
@@ -175,12 +211,66 @@ var SEGS=[
   quotes:[{q:'Voltei com a mochila cheia de zines e a cabeça cheia de ideia.',by:'Nina · ilustradora'},{q:'É a feira mais gentil que a gente já participou.',by:'Ateliê Miolo · expositor'}],
   stats:[{n:'40',l:'expositores'},{n:'2',l:'dias de feira'},{n:'18',l:'oficinas e shows'}],
   prices:[{t:'Ingresso diário',s:'sexta ou sábado',e:'R$ 20'},{t:'Passaporte 2 dias',s:'inclui shows',e:'R$ 35'},{t:'Oficina',s:'vaga com material incluso',e:'R$ 80'},{t:'Feira',s:'entrada livre',e:'grátis'}],
-  band:'Reserve seu lugar na próxima edição.',foot:'Feira Gráfica · Galpão Central'}
+  band:'Reserve seu lugar na próxima edição.',foot:'Feira Gráfica · Galpão Central',rating:'4,9',reviews:73,hours:'sex 14h–22h · sáb 10h–22h',addr:'Galpão Central · Barra Funda',social:'@feiragrafica'},
+ {id:'delivery',name:'Delivery',label:'delivery',business:'Burger da Praça',tagline:'Hambúrguer artesanal, batata crocante e entrega em 35 minutos.',add:120,days:2,
+  kicker:'hamburgueria do bairro',heroA:'Fome de',heroB:'comida de verdade',cta:'Pedir no zap',cta2:'Ver cardápio',burst:'35 MIN',
+  nav:['cardápio','combos','entrega'],tags:['delivery','hambúrguer','bairro'],
+  items:[{t:'X-Burger da Praça',s:'blend 160g, queijo, alface e molho da casa',p:'R$ 32'},{t:'X-Bacon',s:'blend 160g, cheddar, bacon crocante e cebola',p:'R$ 38'},{t:'Combo casal',s:'2 burgers + fritas grande + refri 1L',p:'R$ 79'},{t:'Batata rústica',s:'porção com páprica e maionese verde',p:'R$ 18'}],
+  cards:[{t:'Blend próprio',d:'Carne moída na hora, 160g, selada na chapa quente.',e:'01'},{t:'Embalagem térmica',d:'Chega quente e crocante, sem gordura no papel.',e:'02'},{t:'Entrega rastreada',d:'Motoboy próprio em até 35 minutos na região.',e:'03'}],
+  quotes:[{q:'Chegou quente, crocante e antes do previsto. Virou sexta-feira oficial.',by:'Bruno · Vila Esperança'},{q:'O combo casal vale cada centavo. Molho da casa é o diferencial.',by:'Camila · moradora'}],
+  stats:[{n:'35min',l:'tempo médio de entrega'},{n:'4,9',l:'nota no iFood e Google'},{n:'12',l:'bairros atendidos'}],
+  prices:[{t:'X-Burger',s:'simples, com molho da casa',e:'R$ 32'},{t:'X-Bacon',s:'cheddar, bacon e cebola',e:'R$ 38'},{t:'Combo casal',s:'2 burgers + fritas + refri',e:'R$ 79'},{t:'Batata rústica',s:'porção grande',e:'R$ 18'}],
+  band:'Bateu a fome? Chama no zap que a chapa já está quente.',foot:'Burger da Praça · Vila Esperança',rating:'4,9',reviews:428,hours:'ter–dom · 18h às 23h30',addr:'Rua das Flores, 120 · Vila Esperança',social:'@burgerdapraca'},
+ {id:'saude',name:'Clínica & Estética',label:'saúde',business:'Clínica Bem Viver',tagline:'Odonto, estética e bem-estar no mesmo endereço.',add:160,days:3,
+  kicker:'clínica de bairro',heroA:'Seu sorriso',heroB:'em boas mãos',cta:'Agendar avaliação',cta2:'Ver especialidades',burst:'CONVÊNIO',
+  nav:['especialidades','equipe','agendar'],tags:['saúde','agenda','confiança'],
+  items:[{t:'Limpeza e profilaxia',s:'40 min · remove tártaro e aplica flúor',p:'R$ 180'},{t:'Clareamento a laser',s:'2 sessões · acompanhamento incluso',p:'R$ 890'},{t:'Avaliação ortodôntica',s:'com escaneamento e plano de tratamento',p:'R$ 120'},{t:'Estética facial',s:'limpeza de pele profunda e hidratação',p:'R$ 220'}],
+  cards:[{t:'Atendimento calmo',d:'Hora marcada de verdade, sem sala de espera cheia.',e:'01'},{t:'Tecnologia digital',d:'Raio-X e escaneamento sem molde de gesso.',e:'02'},{t:'Planos e convênios',d:'Parceria com 12 convênios e parcelamento próprio.',e:'03'}],
+  quotes:[{q:'Passei anos com medo de dentista. Aqui foi a primeira consulta tranquila.',by:'Patrícia · paciente desde 2021'},{q:'A avaliação foi detalhada e sem empurrar tratamento nenhum.',by:'Rodrigo · paciente'}],
+  stats:[{n:'18',l:'anos de clínica'},{n:'6',l:'especialistas'},{n:'4,9',l:'nota dos pacientes'}],
+  prices:[{t:'Limpeza',s:'40 min com flúor',e:'R$ 180'},{t:'Clareamento',s:'2 sessões a laser',e:'R$ 890'},{t:'Ortodontia',s:'avaliação + plano',e:'R$ 120'},{t:'Estética facial',s:'limpeza profunda',e:'R$ 220'}],
+  band:'Cuide de você com quem cuida do bairro há 18 anos.',foot:'Clínica Bem Viver · Moema',rating:'4,9',reviews:367,hours:'seg–sex · 8h às 19h · sáb 8h às 13h',addr:'Alameda dos Ipês, 340 · Moema',social:'@clinicabemviver'},
+ {id:'loja',name:'Loja & Moda',label:'loja',business:'Veste Bem',tagline:'Roupas do dia a dia com preço justo e troca fácil.',add:100,days:2,
+  kicker:'moda de bairro',heroA:'Novidades',heroB:'na vitrine hoje',cta:'Comprar agora',cta2:'Ver novidades',burst:'FRETE 0',
+  nav:['novidades','feminino','masculino'],tags:['loja','moda','frete grátis'],
+  items:[{t:'Vestido midi linho',s:'alça fina, forro leve · P ao GG',p:'R$ 189'},{t:'Camisa oversized',s:'algodão 100%, caimento solto',p:'R$ 129'},{t:'Calça reta jeans',s:'cintura alta, lavagem média',p:'R$ 199'},{t:'Kit 3 básicos',s:'três camisetas de algodão pima',p:'R$ 149'}],
+  cards:[{t:'Prove em casa',d:'Receba, experimente com calma e devolva grátis em 7 dias.',e:'01'},{t:'Frete grátis',d:'Nas compras acima de R$ 199 para todo o Brasil.',e:'02'},{t:'Coleção enxuta',d:'Poucas peças, bem feitas, que combinam entre si.',e:'03'}],
+  quotes:[{q:'Comprei sem medo da troca e o vestido caiu perfeito. Já voltei pro segundo.',by:'Juliana · Campinas'},{q:'Qualidade de loja grande com atendimento de bairro.',by:'Fernanda · São Paulo'}],
+  stats:[{n:'7 dias',l:'para troca ou devolução'},{n:'0',l:'frete acima de R$ 199'},{n:'4,8',l:'nota das clientes'}],
+  prices:[{t:'Vestido linho',s:'P ao GG',e:'R$ 189'},{t:'Camisa oversized',s:'algodão 100%',e:'R$ 129'},{t:'Calça jeans',s:'cintura alta',e:'R$ 199'},{t:'Kit 3 básicos',s:'camisetas pima',e:'R$ 149'}],
+  band:'Frete grátis acima de R$ 199 e troca sem burocracia.',foot:'Veste Bem · Loja online',rating:'4,8',reviews:512,hours:'atendimento · seg–sex 9h às 18h',addr:'loja online · envio para todo o Brasil',social:'@vestebem'},
+ {id:'tattoo',name:'Tatuagem',label:'tatuagem',business:'Tinta Franca',tagline:'Traço autoral, flash pronto e projeto sob medida.',add:260,days:3,
+  kicker:'estúdio de tatuagem',heroA:'Traço que',heroB:'fica pra sempre',cta:'Agendar sessão',cta2:'Ver flash',burst:'FLASH',
+  nav:['portfólio','flash','cuidados'],tags:['tatuagem','autoral','agenda'],
+  items:[{t:'Flash pronto',s:'desenhos autorais, sessão de até 3h',p:'R$ 450'},{t:'Projeto autoral',s:'criação exclusiva + sessão inicial',p:'R$ 900'},{t:'Fine line',s:'traços finos, peças pequenas',p:'R$ 380'},{t:'Cobertura',s:'avaliação e ressignificação de tatuagem antiga',p:'sob consulta'}],
+  cards:[{t:'Higiene primeiro',d:'Material descartável, esterilização e sala própria.',e:'01'},{t:'Antes da agulha',d:'Conversa, referência e desenho aprovado por você.',e:'02'},{t:'Cuidado depois',d:'Orientações de cicatrização e retorno incluso.',e:'03'}],
+  quotes:[{q:'Ele entendeu o que eu queria melhor do que eu mesma. Traço impecável.',by:'Larissa · cliente'},{q:'Estúdio limpo, música boa e zero pressa na sessão.',by:'Thiago · cliente'}],
+  stats:[{n:'11',l:'anos de agulha'},{n:'900+',l:'sessões realizadas'},{n:'4,9',l:'nota no Google'}],
+  prices:[{t:'Flash pronto',s:'até 3 horas',e:'R$ 450'},{t:'Projeto autoral',s:'desenho + sessão inicial',e:'R$ 900'},{t:'Fine line',s:'peça pequena',e:'R$ 380'},{t:'Cobertura',s:'avaliação + orçamento',e:'sob consulta'}],
+  band:'Seu próximo traço começa com uma conversa no zap.',foot:'Tinta Franca · Vila Madalena',rating:'4,9',reviews:188,hours:'ter–sáb · 11h às 20h · agendamento',addr:'Rua do Nascimento, 77 · Vila Madalena',social:'@tintafranca'},
+ {id:'brecho',name:'Brechó & Vintage',label:'brechó',business:'Brechó Reverso',tagline:'Garimpo de peças únicas, desapego e troca justa.',add:80,days:2,
+  kicker:'brechó de bairro',heroA:'Peça única',heroB:'com história',cta:'Garimpar agora',cta2:'Desapegar',burst:'ÚNICO',
+  nav:['novidades','vintage','desapego'],tags:['brechó','vintage','sustentável'],
+  items:[{t:'Jaquetas vintage',s:'couro, jeans e bombers dos anos 80 e 90',p:'R$ 120–320'},{t:'Vestidos e saias',s:'peças únicas, curadas e lavadas',p:'R$ 60–180'},{t:'Camisetas gráficas',s:'bandas, filmes e estampas antigas',p:'R$ 40–90'},{t:'Desapego',s:'avaliamos seu acervo e pagamos na hora',p:'troca justa'}],
+  cards:[{t:'Curadoria semanal',d:'Novas peças entram toda quinta-feira às 10h.',e:'01'},{t:'Tudo lavado',d:'Peças higienizadas e pequenos reparos feitos aqui.',e:'02'},{t:'Economia circular',d:'Cada peça evita cerca de 8 kg de resíduo têxtil.',e:'03'}],
+  quotes:[{q:'Achei uma jaqueta impecável por R$ 140. Não tem igual em lugar nenhum.',by:'Beatriz · cliente'},{q:'Levei duas sacolas de desapego e saí com crédito e uma saia nova.',by:'Marta · cliente'}],
+  stats:[{n:'2,4t',l:'de roupa reintroduzida'},{n:'+400',l:'peças por mês'},{n:'4,9',l:'nota das garimpas'}],
+  prices:[{t:'Jaquetas',s:'couro, jeans e bombers',e:'R$ 120–320'},{t:'Vestidos',s:'peças únicas',e:'R$ 60–180'},{t:'Camisetas',s:'estampas antigas',e:'R$ 40–90'},{t:'Desapego',s:'avaliação na hora',e:'troca justa'}],
+  band:'Toda quinta tem peça nova. Vem garimpar antes de acabar.',foot:'Brechó Reverso · Pinheiros',rating:'4,9',reviews:241,hours:'ter–dom · 10h às 19h',addr:'Rua dos Pinheiros, 512 · Pinheiros',social:'@brechoreverso'},
+ {id:'coletivo',name:'Coletivo & Banda',label:'coletivo',business:'Coletivo Ruído',tagline:'Shows, oficinas e festa independente na zona norte.',add:150,days:3,
+  kicker:'coletivo cultural',heroA:'Cultura',heroB:'feita na quebrada',cta:'Ver agenda',cta2:'Apoiar o coletivo',burst:'AO VIVO',
+  nav:['agenda','projetos','apoie'],tags:['música','coletivo','independente'],
+  items:[{t:'Shows e festas',s:'bandas locais, DJs e discotecagem',p:'R$ 20–40'},{t:'Oficinas culturais',s:'serigrafia, rima, fotografia e zine',p:'gratuito'},{t:'Gravação coletiva',s:'estúdio comunitário por assinatura',p:'R$ 60/mês'},{t:'Apoio a projetos',s:'edital próprio para artistas da região',p:'inscrição grátis'}],
+  cards:[{t:'Feito por nós',d:'Programação decidida em assembleia aberta todo mês.',e:'01'},{t:'Espaço aberto',d:'Galpão com palco, ateliê e biblioteca comunitária.',e:'02'},{t:'Granas do bairro',d:'Apoio de comércio local e editais públicos.',e:'03'}],
+  quotes:[{q:'Tocar aqui foi a primeira vez que a minha banda se sentiu em casa.',by:'Duda · banda Fio Terra'},{q:'A oficina de serigrafia me deu o primeiro trabalho pago.',by:'Igor · morador da Brasilândia'}],
+  stats:[{n:'7',l:'anos de coletivo'},{n:'120',l:'eventos realizados'},{n:'38',l:'artistas da região'}],
+  prices:[{t:'Show',s:'ingresso antecipado',e:'R$ 20'},{t:'Festa',s:'com dois DJs e banda',e:'R$ 30'},{t:'Oficina',s:'vaga com material incluso',e:'gratuito'},{t:'Estúdio',s:'assinatura mensal',e:'R$ 60/mês'}],
+  band:'Próxima assembleia aberta: primeira quinta do mês, 19h.',foot:'Coletivo Ruído · Brasilândia',rating:'4,9',reviews:104,hours:'qua–dom · 16h às 23h',addr:'Rua do Samba, 310 · Brasilândia',social:'@coletivoruido'}
 ];
 var SEG_BY_ID={};SEGS.forEach(function(s){SEG_BY_ID[s.id]=s});
 function getSeg(id){return SEG_BY_ID[id]||SEGS[0]}
 
-var STYLE_SEG={bruto:'serv',atelie:'folio',doce:'book',terminal:'app',jardim:'menu',neon:'event',suico:'inst',feira:'cat',revista:'folio',vidro:'app'};
+var STYLE_SEG={bruto:'serv',atelie:'folio',doce:'book',terminal:'app',jardim:'menu',neon:'event',suico:'inst',feira:'cat',revista:'folio',vidro:'app',vitrine:'loja',clinica:'saude',link:'tattoo',zine:'coletivo',vapor:'brecho',tinta:'delivery'};
 var CATALOG_BIZ={revista:{seg:'folio',name:'Clara Luz',tag:'Ensaio, retrato e direção de arte.'},vidro:{seg:'app',name:'Pulso',tag:'Sua rotina de treino, simples e visual.'}};
 
 /* ---------- data: blocos ---------- */
@@ -274,8 +364,19 @@ function applyVars(el,o){
 }
 
 /* ---------- preview markup builders ---------- */
-function pvImg(label,sub,style){
- return '<div class="pv-img" style="'+(style||'')+'"><b>'+esc(label)+'</b>'+(sub?'<small>'+esc(sub)+'</small>':'')+'</div>';
+function sc(segId,cls){return '<svg class="sc'+(cls?' '+cls:'')+'" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#sc-'+segId+'"/></svg>'}
+function ph(segId,cls,style){return '<div class="ph'+(cls?' '+cls:'')+'"'+(style?' style="'+style+'"':'')+'>'+sc(segId)+'</div>'}
+function av(by){var t=String(by||'').trim().replace(/^[^A-Za-zÀ-ÿ0-9]+/,'');var w=t.split(/\s+/)[0]||'?';return '<span class="av" aria-hidden="true">'+esc(w.slice(0,2).toUpperCase())+'</span>'}
+function inits(nm){var t=String(nm||'').replace(/[^A-Za-zÀ-ÿ0-9 ]/g,' ').trim().split(/\s+/).slice(0,2);return esc(t.map(function(w){return w.charAt(0)}).join('').toUpperCase()||'?')}
+function stars(){return '<span class="stars" aria-hidden="true">★★★★★</span>'}
+function rt(g){return '<span class="rt">'+stars()+' <b>'+g.rating+'</b> ('+g.reviews+')</span>'}
+function siteFoot(cls,d){
+ var g=d.seg;
+ return '<div class="'+cls+' sf">'+
+  '<div class="sf-brand"><b>'+d.nm+'</b><span>'+d.tg+'</span><small>'+d.dm+'</small></div>'+
+  '<div><span class="sf-h">navegar</span>'+g.nav.map(function(n){return '<span class="sf-l">'+n+'</span>'}).join('')+'</div>'+
+  '<div><span class="sf-h">onde e quando</span><span class="sf-l">'+g.addr+'</span><span class="sf-l">'+g.hours+'</span><span class="sf-l"><b>'+g.social+'</b></span></div>'+
+ '</div>';
 }
 function segData(stt){
  var seg=getSeg(stt.seg);
@@ -288,356 +389,572 @@ function segData(stt){
 var PV={};
 
 PV.bruto=function(d){
- var s=[];
- s.push('<div class="bt-bar"><b>'+d.nm+'</b><span>'+d.seg.nav.join(' / ')+'</span></div>');
- s.push('<div class="bt-hero"><span class="bt-k">'+d.seg.kicker+' — '+d.seg.label+'</span><h1>'+d.seg.heroA+'<br><em>'+d.seg.heroB+'</em></h1><p class="bt-sub">'+d.tg+'</p><div class="bt-cta"><span class="bt-btn">'+d.seg.cta+'</span><span class="bt-btn ghost">'+d.seg.cta2+'</span></div></div>');
- s.push('<div class="bt-mq">'+d.nm+' ✦ '+d.seg.tags.join(' ✦ ')+' ✦ '+d.seg.label+' ✦ '+d.nm+' ✦ '+d.seg.foot+'</div>');
+ var s=[],g=d.seg;
+ s.push('<div class="bt-bar"><b>'+d.nm+'</b><span>'+g.nav.join(' / ')+'</span><span class="bt-bar-c">'+g.social+'</span></div>');
+ s.push('<div class="bt-hero"><div class="bt-hero-t"><span class="bt-k">'+g.kicker+' — '+g.label+'</span><h1>'+g.heroA+'<br><em>'+g.heroB+'</em></h1><p class="bt-sub">'+d.tg+'</p><div class="bt-cta"><span class="bt-btn">'+g.cta+'</span><span class="bt-btn ghost">'+g.cta2+'</span></div><div class="bt-trust">'+rt(g)+'<span>· resposta em até 2h</span></div></div><div class="bt-shot">'+ph(g.id)+'<span class="bt-tag">'+g.burst+'</span></div></div>');
+ s.push('<div class="bt-mq">'+d.nm+' ✦ '+g.tags.join(' ✦ ')+' ✦ '+g.label+' ✦ '+d.nm+' ✦ '+g.foot+'</div>');
  if(d.B.servicos){
-  s.push('<div class="bt-sec"><h2><i>01</i>'+cap(d.seg.label)+'</h2>'+d.seg.items.map(function(it,i){
+  s.push('<div class="bt-sec"><h2><i>01</i>'+cap(g.label)+'</h2>'+g.items.map(function(it,i){
    return '<div class="bt-row"><i>0'+(i+1)+'</i><div><b>'+it.t+'</b><small>'+it.s+'</small></div><em>'+it.p+'</em></div>';
   }).join('')+'</div>');
  }
  if(d.B.sobre){
-  s.push('<div class="bt-sec"><h2><i>02</i>Sobre</h2><div class="bt-grid">'+d.seg.stats.map(function(st){
+  s.push('<div class="bt-sec"><h2><i>02</i>Sobre</h2><div class="bt-grid">'+g.stats.map(function(st){
    return '<div class="bt-card"><b>'+st.n+'</b><p>'+st.l+'</p></div>';
   }).join('')+'</div></div>');
  }
  if(d.B.galeria){
-  s.push('<div class="bt-sec"><h2><i>03</i>Galeria</h2><div class="bt-grid">'+d.seg.cards.map(function(c){
-   return '<div class="bt-card" style="padding:0;overflow:hidden"><div class="pv-img" style="height:110px"><b>'+c.e+'</b></div><div style="padding:12px"><b>'+c.t+'</b><p>'+c.d+'</p></div></div>';
+  s.push('<div class="bt-sec"><h2><i>03</i>Galeria</h2><div class="bt-grid">'+g.cards.map(function(c){
+   return '<div class="bt-card bt-gcard">'+ph(g.id)+'<div class="bt-gb"><b>'+c.t+'</b><p>'+c.d+'</p></div></div>';
   }).join('')+'</div></div>');
  }
  if(d.B.precos){
-  s.push('<div class="bt-sec"><h2><i>04</i>Preços</h2>'+d.seg.prices.map(function(it,i){
+  s.push('<div class="bt-sec"><h2><i>04</i>Preços</h2>'+g.prices.map(function(it,i){
    return '<div class="bt-row"><i>0'+(i+1)+'</i><div><b>'+it.t+'</b><small>'+it.s+'</small></div><em>'+it.e+'</em></div>';
   }).join('')+'</div>');
  }
  if(d.B.depoimentos){
-  s.push('<div class="bt-sec"><h2><i>05</i>Vozes</h2>'+d.seg.quotes.map(function(q){
-   return '<div class="bt-q"><p>“'+q.q+'”</p><b>— '+q.by+'</b></div>';
+  s.push('<div class="bt-sec"><h2><i>05</i>Vozes</h2>'+g.quotes.map(function(q){
+   return '<div class="bt-q"><div class="bt-qh">'+av(q.by)+'<div><b>'+q.by+'</b>'+stars()+'</div></div><p>“'+q.q+'”</p></div>';
   }).join('')+'</div>');
  }
  if(d.B.agenda){
-  s.push('<div class="bt-sec"><div class="bt-band"><h3>'+d.seg.band+'</h3><span class="bt-btn">'+d.seg.cta+'</span></div></div>');
+  s.push('<div class="bt-sec"><div class="bt-band"><h3>'+g.band+'</h3><span class="bt-btn">'+g.cta+'</span></div></div>');
  }
- s.push('<div class="bt-foot"><span>'+d.nm+'</span><span>'+d.seg.foot+'</span><span>'+d.dm+'</span></div>');
+ s.push(siteFoot('bt-foot',d));
  return s.join('');
 };
 
 PV.atelie=function(d){
- var s=[];
- s.push('<div class="at-nav"><b>'+d.nm+'</b><span>'+d.seg.kicker+'</span></div>');
- s.push('<div class="at-hero"><h1>'+d.seg.heroA+'<br>'+d.seg.heroB+'</h1><p class="at-sub">'+d.tg+'</p><div class="at-rule"></div><div><span class="at-link">'+d.seg.cta+'</span><span class="at-link">'+d.seg.cta2+'</span></div></div>');
+ var s=[],g=d.seg;
+ s.push('<div class="at-nav"><b>'+d.nm+'</b><div class="at-links">'+g.nav.map(function(n){return '<span>'+n+'</span>'}).join('')+'</div></div>');
+ s.push('<div class="at-hero"><span class="at-eyebrow">'+g.kicker+'</span><h1>'+g.heroA+'<br>'+g.heroB+'</h1><p class="at-sub">'+d.tg+'</p><div class="at-rule"></div><div><span class="at-link">'+g.cta+'</span><span class="at-link">'+g.cta2+'</span></div><div class="at-heroimg">'+ph(g.id)+'</div><div class="at-trust">'+rt(g)+'<span>· '+g.addr+'</span></div></div>');
  if(d.B.sobre){
-  s.push('<div class="at-sec"><span class="at-eyebrow">sobre</span><h2>'+d.nm+' em números</h2><div class="at-cols">'+d.seg.stats.map(function(st){
+  s.push('<div class="at-sec"><span class="at-eyebrow">sobre</span><h2>'+d.nm+' em números</h2><div class="at-cols">'+g.stats.map(function(st){
    return '<div class="at-col"><b>'+st.n+'</b><span>'+st.l+'</span></div>';
   }).join('')+'</div></div>');
  }
  if(d.B.servicos){
-  s.push('<div class="at-sec"><span class="at-eyebrow">'+d.seg.label+'</span><h2>O que fazemos</h2><div class="at-list">'+d.seg.items.map(function(it){
+  s.push('<div class="at-sec"><span class="at-eyebrow">'+g.label+'</span><h2>O que fazemos</h2><div class="at-list">'+g.items.map(function(it){
    return '<div class="at-item"><div><b>'+it.t+'</b><small>'+it.s+'</small></div><span class="dots"></span><em>'+it.p+'</em></div>';
   }).join('')+'</div></div>');
  }
  if(d.B.galeria){
-  s.push('<div class="at-sec"><span class="at-eyebrow">galeria</span><h2>Por dentro</h2><div class="at-arch pv-img"><b>'+d.ini+'</b><small>'+d.seg.label+'</small></div></div>');
+  s.push('<div class="at-sec"><span class="at-eyebrow">galeria</span><h2>Por dentro</h2>'+ph(g.id,'at-arch')+'</div>');
  }
  if(d.B.precos){
-  s.push('<div class="at-sec"><span class="at-eyebrow">investimento</span><h2>Valores</h2><div class="at-list">'+d.seg.prices.map(function(it){
+  s.push('<div class="at-sec"><span class="at-eyebrow">investimento</span><h2>Valores</h2><div class="at-list">'+g.prices.map(function(it){
    return '<div class="at-item"><div><b>'+it.t+'</b><small>'+it.s+'</small></div><span class="dots"></span><em>'+it.e+'</em></div>';
   }).join('')+'</div></div>');
  }
  if(d.B.depoimentos){
-  s.push('<div class="at-sec">'+d.seg.quotes.map(function(q){
-   return '<p class="at-q">“'+q.q+'”</p><p class="at-qby">— '+q.by+'</p>';
+  s.push('<div class="at-sec">'+g.quotes.map(function(q){
+   return '<div class="at-quote">'+stars()+'<p class="at-q">“'+q.q+'”</p><p class="at-qby">'+av(q.by)+' '+q.by+'</p></div>';
   }).join('')+'</div>');
  }
  if(d.B.agenda){
-  s.push('<div class="at-sec"><span class="at-eyebrow">agenda</span><h2>'+d.seg.band+'</h2><span class="at-link">'+d.seg.cta+'</span></div>');
+  s.push('<div class="at-sec"><span class="at-eyebrow">agenda</span><h2>'+g.band+'</h2><span class="at-link">'+g.cta+'</span></div>');
  }
- s.push('<div class="at-foot">'+d.nm+' · '+d.seg.foot+' · '+d.dm+'</div>');
+ s.push(siteFoot('at-foot',d));
  return s.join('');
 };
 
 PV.doce=function(d){
- var s=[];
- s.push('<div class="dc-nav"><i>'+d.ini+'</i><b>'+d.nm+'</b><button>'+d.seg.cta+'</button></div>');
- s.push('<div class="dc-hero"><div class="dc-blob"></div><span class="dc-sticker">'+d.seg.kicker+'</span><h1>'+d.seg.heroA+'<br>'+d.seg.heroB+'</h1><p class="dc-sub">'+d.tg+'</p><div class="dc-cta"><span class="dc-btn">'+d.seg.cta+'</span><span class="dc-btn alt">'+d.seg.cta2+'</span></div></div>');
+ var s=[],g=d.seg;
+ s.push('<div class="dc-nav"><i>'+d.ini+'</i><b>'+d.nm+'</b><span class="dc-nav-l">'+g.nav.join(' · ')+'</span><button>'+g.cta+'</button></div>');
+ s.push('<div class="dc-hero"><div class="dc-blob"></div><div class="dc-hero-t"><span class="dc-sticker">'+g.kicker+'</span><h1>'+g.heroA+'<br>'+g.heroB+'</h1><p class="dc-sub">'+d.tg+'</p><div class="dc-cta"><span class="dc-btn">'+g.cta+'</span><span class="dc-btn alt">'+g.cta2+'</span></div><div class="dc-trust">'+rt(g)+'</div></div><div class="dc-shot">'+ph(g.id)+'<span class="dc-pill">'+g.hours+'</span></div></div>');
  s.push('<svg class="dc-wave" viewBox="0 0 400 26" preserveAspectRatio="none" aria-hidden="true"><path d="M0 20 Q50 0 100 16 T200 14 T300 18 T400 10 V26 H0Z" fill="currentColor"/></svg>');
  if(d.B.servicos){
-  s.push('<div class="dc-sec"><h2>O que tem aqui</h2><div class="dc-grid">'+d.seg.cards.map(function(c){
+  s.push('<div class="dc-sec"><h2>O que tem aqui</h2><div class="dc-grid">'+g.cards.map(function(c){
    return '<div class="dc-card"><i>'+c.e+'</i><b>'+c.t+'</b><p>'+c.d+'</p></div>';
   }).join('')+'</div></div>');
  }
  if(d.B.precos){
-  s.push('<div class="dc-sec plain"><h2>Cardápio de valores</h2><div class="dc-grid">'+d.seg.prices.map(function(it){
+  s.push('<div class="dc-sec plain"><h2>Cardápio de valores</h2><div class="dc-grid">'+g.prices.map(function(it){
    return '<div class="dc-card"><b>'+it.t+'</b><p>'+it.s+'</p><em>'+it.e+'</em></div>';
   }).join('')+'</div></div>');
  }
  if(d.B.sobre){
-  s.push('<div class="dc-sec"><h2>Do jeito da casa</h2><div class="dc-grid">'+d.seg.stats.map(function(st){
+  s.push('<div class="dc-sec"><h2>Do jeito da casa</h2><div class="dc-grid">'+g.stats.map(function(st){
    return '<div class="dc-card"><b>'+st.n+'</b><p>'+st.l+'</p></div>';
   }).join('')+'</div></div>');
  }
  if(d.B.galeria){
-  s.push('<div class="dc-sec plain"><h2>Um olhar</h2><div class="dc-grid">'+d.seg.cards.map(function(c){
-   return '<div class="dc-card" style="padding:0;overflow:hidden"><div class="pv-img" style="height:100px"><b>'+c.e+'</b></div></div>';
+  s.push('<div class="dc-sec plain"><h2>Um olhar</h2><div class="dc-grid">'+g.cards.map(function(c){
+   return '<div class="dc-card dc-gcard">'+ph(g.id)+'<div class="dc-gb"><b>'+c.t+'</b><p>'+c.d+'</p></div></div>';
   }).join('')+'</div></div>');
  }
  if(d.B.depoimentos){
-  s.push('<div class="dc-sec plain">'+d.seg.quotes.map(function(q){
-   return '<div class="dc-bubble"><p>“'+q.q+'”</p><b>— '+q.by+'</b></div>';
+  s.push('<div class="dc-sec plain">'+g.quotes.map(function(q){
+   return '<div class="dc-bubble"><div class="dc-bh">'+av(q.by)+'<div><b>'+q.by+'</b>'+stars()+'</div></div><p>“'+q.q+'”</p></div>';
   }).join('')+'</div>');
  }
  if(d.B.agenda){
-  s.push('<div class="dc-band"><h3>'+d.seg.band+'</h3><span class="dc-btn">'+d.seg.cta+'</span></div>');
+  s.push('<div class="dc-band"><h3>'+g.band+'</h3><span class="dc-btn">'+g.cta+'</span></div>');
  }
- s.push('<div class="dc-foot">'+d.nm+' · '+d.seg.foot+' · '+d.dm+'</div>');
+ s.push(siteFoot('dc-foot',d));
  return s.join('');
 };
 
 PV.terminal=function(d){
- var s=[];
+ var s=[],g=d.seg;
  s.push('<div class="tm-win"><div class="tm-bar"><i></i><i></i><i></i><span>'+d.dm+'</span></div>');
- s.push('<div class="tm-body"><div class="tm-line">$ whoami → '+d.nm+' <span class="tm-caret"></span></div><h1>'+d.seg.heroA+'<br>'+d.seg.heroB+'</h1><p class="tm-sub">'+d.tg+'</p><span class="tm-btn">'+d.seg.cta+'</span><span class="tm-btn ghost">'+d.seg.cta2+'</span></div>');
+ s.push('<div class="tm-body"><div class="tm-line">$ whoami → '+d.nm+' <span class="tm-caret"></span></div><h1>'+g.heroA+'<br>'+g.heroB+'</h1><p class="tm-sub">'+d.tg+'</p><span class="tm-btn">'+g.cta+'</span><span class="tm-btn ghost">'+g.cta2+'</span><div class="tm-trust">'+rt(g)+'</div><div class="tm-preview"><span class="tm-pv-cap">$ open preview.'+g.id+'.png</span>'+ph(g.id)+'</div></div>');
  if(d.B.servicos){
-  s.push('<div class="tm-sec"><h2>'+d.seg.label+'</h2><table class="tm-table">'+d.seg.items.map(function(it,i){
+  s.push('<div class="tm-sec"><h2>'+g.label+'</h2><table class="tm-table">'+g.items.map(function(it,i){
    return '<tr><td>0'+(i+1)+'</td><td><b>'+it.t+'</b><small>'+it.s+'</small></td><td>'+it.p+'</td></tr>';
   }).join('')+'</table></div>');
  }
  if(d.B.sobre){
-  s.push('<div class="tm-sec"><h2>sobre</h2><table class="tm-table">'+d.seg.stats.map(function(st){
+  s.push('<div class="tm-sec"><h2>sobre</h2><table class="tm-table">'+g.stats.map(function(st){
    return '<tr><td>&gt;</td><td><b>'+st.n+'</b></td><td>'+st.l+'</td></tr>';
   }).join('')+'</table></div>');
  }
  if(d.B.precos){
-  s.push('<div class="tm-sec"><h2>precos</h2><table class="tm-table">'+d.seg.prices.map(function(it,i){
+  s.push('<div class="tm-sec"><h2>precos</h2><table class="tm-table">'+g.prices.map(function(it,i){
    return '<tr><td>0'+(i+1)+'</td><td><b>'+it.t+'</b><small>'+it.s+'</small></td><td>'+it.e+'</td></tr>';
   }).join('')+'</table></div>');
  }
  if(d.B.galeria){
-  s.push('<div class="tm-sec"><h2>galeria</h2><div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px">'+d.seg.cards.map(function(c){
-   return '<div class="pv-img" style="height:90px"><b>'+c.e+'</b></div>';
+  s.push('<div class="tm-sec"><h2>galeria</h2><div class="tm-gal">'+g.cards.map(function(c){
+   return '<div class="tm-gitem">'+ph(g.id)+'<span>'+c.e+' · '+c.t+'</span></div>';
   }).join('')+'</div></div>');
  }
  if(d.B.depoimentos){
-  s.push('<div class="tm-sec"><h2>depoimentos</h2>'+d.seg.quotes.map(function(q){
-   return '<div class="tm-q">“'+q.q+'”<b>— '+q.by+'</b></div>';
+  s.push('<div class="tm-sec"><h2>depoimentos</h2>'+g.quotes.map(function(q){
+   return '<div class="tm-q"><div class="tm-qh">'+av(q.by)+'<b>'+q.by+'</b>'+stars()+'</div>“'+q.q+'”</div>';
   }).join('')+'</div>');
  }
  if(d.B.agenda){
-  s.push('<div class="tm-band"><b>$ ./'+slug(d.seg.cta)+'</b><br>'+d.seg.band+'</div>');
+  s.push('<div class="tm-band"><b>$ ./'+slug(g.cta)+'</b><br>'+g.band+'</div>');
  }
- s.push('<div class="tm-foot"><span>'+d.nm+'</span><span>'+d.seg.foot+'</span><span>'+d.dm+'</span></div></div>');
+ s.push(siteFoot('tm-foot',d));
+ s.push('</div>');
  return s.join('');
 };
 
 PV.jardim=function(d){
- var s=[];
- s.push('<div class="jd-nav"><span class="jd-leaf"></span><b>'+d.nm+'</b><button>'+d.seg.cta+'</button></div>');
- s.push('<div class="jd-hero"><div><span class="jd-k">'+d.seg.kicker+'</span><h1>'+d.seg.heroA+'<br>'+d.seg.heroB+'</h1><p class="jd-sub">'+d.tg+'</p><button class="jd-btn">'+d.seg.cta+'</button></div><div class="jd-arch pv-img"><b>'+d.ini+'</b><small>'+d.seg.label+'</small></div></div>');
+ var s=[],g=d.seg;
+ s.push('<div class="jd-nav"><span class="jd-leaf"></span><b>'+d.nm+'</b><span class="jd-nav-l">'+g.nav.join(' · ')+'</span><button>'+g.cta+'</button></div>');
+ s.push('<div class="jd-hero"><div><span class="jd-k">'+g.kicker+'</span><h1>'+g.heroA+'<br>'+g.heroB+'</h1><p class="jd-sub">'+d.tg+'</p><button class="jd-btn">'+g.cta+'</button><div class="jd-trust">'+rt(g)+'</div></div>'+ph(g.id,'jd-arch')+'</div>');
  if(d.B.servicos){
-  s.push('<div class="jd-sec tint"><h2>'+cap(d.seg.label)+'</h2>'+d.seg.items.map(function(it){
+  s.push('<div class="jd-sec tint"><h2>'+cap(g.label)+'</h2>'+g.items.map(function(it){
    return '<div class="jd-row"><span class="jd-thumb"></span><div><b>'+it.t+'</b><small>'+it.s+'</small></div><em>'+it.p+'</em></div>';
   }).join('')+'</div>');
  }
  if(d.B.sobre){
-  s.push('<div class="jd-sec"><h2>Sobre</h2>'+d.seg.stats.map(function(st){
+  s.push('<div class="jd-sec"><h2>Sobre</h2>'+g.stats.map(function(st){
    return '<div class="jd-q"><p>'+st.n+'</p><b>'+st.l+'</b></div>';
   }).join('')+'</div>');
  }
  if(d.B.precos){
-  s.push('<div class="jd-sec tint"><h2>Valores</h2>'+d.seg.prices.map(function(it){
+  s.push('<div class="jd-sec tint"><h2>Valores</h2>'+g.prices.map(function(it){
    return '<div class="jd-row"><span class="jd-thumb"></span><div><b>'+it.t+'</b><small>'+it.s+'</small></div><em>'+it.e+'</em></div>';
   }).join('')+'</div>');
  }
  if(d.B.galeria){
-  s.push('<div class="jd-sec"><h2>Galeria</h2><div class="jd-arch pv-img" style="width:100%;aspect-ratio:16/9"><b>'+d.ini+'</b><small>'+d.seg.label+'</small></div></div>');
+  s.push('<div class="jd-sec"><h2>Galeria</h2>'+ph(g.id,'jd-arch jd-wide')+'</div>');
  }
  if(d.B.depoimentos){
-  s.push('<div class="jd-sec tint">'+d.seg.quotes.map(function(q){
-   return '<div class="jd-q"><p>“'+q.q+'”</p><b>— '+q.by+'</b></div>';
+  s.push('<div class="jd-sec tint">'+g.quotes.map(function(q){
+   return '<div class="jd-q">'+stars()+'<p>“'+q.q+'”</p><div class="jd-qby">'+av(q.by)+'<span>'+q.by+'</span></div></div>';
   }).join('')+'</div>');
  }
  if(d.B.agenda){
-  s.push('<div class="jd-band"><h3>'+d.seg.band+'</h3><button class="jd-btn">'+d.seg.cta+'</button></div>');
+  s.push('<div class="jd-band"><h3>'+g.band+'</h3><button class="jd-btn">'+g.cta+'</button></div>');
  }
- s.push('<div class="jd-foot"><span>'+d.nm+'</span><span>'+d.seg.foot+'</span><span>'+d.dm+'</span></div>');
+ s.push(siteFoot('jd-foot',d));
  return s.join('');
 };
 
 PV.neon=function(d){
- var s=[];
- s.push('<div class="nn-nav"><span class="nn-dot"></span><b>'+d.nm+'</b><button>'+d.seg.cta+'</button></div>');
- s.push('<div class="nn-hero"><div class="nn-grid"></div><span class="nn-k">'+d.seg.kicker+'</span><h1>'+d.seg.heroA+'<br>'+d.seg.heroB+'</h1><p class="nn-sub">'+d.tg+'</p><div class="nn-cta"><span class="nn-btn">'+d.seg.cta+'</span><span class="nn-btn ghost">'+d.seg.cta2+'</span></div></div>');
+ var s=[],g=d.seg;
+ s.push('<div class="nn-nav"><span class="nn-dot"></span><b>'+d.nm+'</b><span class="nn-nav-l">'+g.nav.join(' · ')+'</span><button>'+g.cta+'</button></div>');
+ s.push('<div class="nn-hero"><div class="nn-grid"></div><span class="nn-k">'+g.kicker+'</span><h1>'+g.heroA+'<br>'+g.heroB+'</h1><p class="nn-sub">'+d.tg+'</p><div class="nn-cta"><span class="nn-btn">'+g.cta+'</span><span class="nn-btn ghost">'+g.cta2+'</span></div><div class="nn-trust">'+rt(g)+'</div><div class="nn-shot">'+ph(g.id)+'</div></div>');
  if(d.B.servicos){
-  s.push('<div class="nn-sec"><h2>'+cap(d.seg.label)+'</h2><div class="nn-grid3">'+d.seg.cards.map(function(c){
+  s.push('<div class="nn-sec"><h2>'+cap(g.label)+'</h2><div class="nn-grid3">'+g.cards.map(function(c){
    return '<div class="nn-card"><b>'+c.t+'</b><p>'+c.d+'</p><em>'+c.e+'</em></div>';
   }).join('')+'</div></div>');
  }
  if(d.B.sobre){
-  s.push('<div class="nn-sec"><h2>Sobre</h2><div class="nn-grid3">'+d.seg.stats.map(function(st){
+  s.push('<div class="nn-sec"><h2>Sobre</h2><div class="nn-grid3">'+g.stats.map(function(st){
    return '<div class="nn-card"><b>'+st.n+'</b><p>'+st.l+'</p></div>';
   }).join('')+'</div></div>');
  }
  if(d.B.precos){
-  s.push('<div class="nn-sec"><h2>Planos</h2><div class="nn-grid3">'+d.seg.prices.map(function(it){
+  s.push('<div class="nn-sec"><h2>Planos</h2><div class="nn-grid3">'+g.prices.map(function(it){
    return '<div class="nn-card"><b>'+it.t+'</b><p>'+it.s+'</p><em>'+it.e+'</em></div>';
   }).join('')+'</div></div>');
  }
  if(d.B.galeria){
-  s.push('<div class="nn-sec"><h2>Galeria</h2><div class="nn-grid3">'+d.seg.cards.map(function(c){
-   return '<div class="pv-img" style="height:100px;border-radius:10px"><b>'+c.e+'</b></div>';
+  s.push('<div class="nn-sec"><h2>Galeria</h2><div class="nn-grid3">'+g.cards.map(function(c){
+   return '<div class="nn-gitem">'+ph(g.id)+'<span>'+c.e+' · '+c.t+'</span></div>';
   }).join('')+'</div></div>');
  }
  if(d.B.depoimentos){
-  s.push('<div class="nn-sec"><h2>Vozes</h2>'+d.seg.quotes.map(function(q){
-   return '<div class="nn-q"><p>“'+q.q+'”</p><b>— '+q.by+'</b></div>';
+  s.push('<div class="nn-sec"><h2>Vozes</h2>'+g.quotes.map(function(q){
+   return '<div class="nn-q"><div class="nn-qh">'+av(q.by)+'<b>'+q.by+'</b>'+stars()+'</div><p>“'+q.q+'”</p></div>';
   }).join('')+'</div>');
  }
  if(d.B.agenda){
-  s.push('<div class="nn-band"><h3>'+d.seg.band+'</h3><span class="nn-btn">'+d.seg.cta+'</span></div>');
+  s.push('<div class="nn-band"><h3>'+g.band+'</h3><span class="nn-btn">'+g.cta+'</span></div>');
  }
- s.push('<div class="nn-foot"><span>'+d.nm+'</span><span>'+d.seg.foot+'</span><span>'+d.dm+'</span></div>');
+ s.push(siteFoot('nn-foot',d));
  return s.join('');
 };
 
 PV.suico=function(d){
- var s=[];
- s.push('<div class="sw-nav"><b>'+d.nm+'</b><span>'+d.seg.label+'</span><span>'+d.seg.foot+'</span><span>'+d.seg.cta+'</span></div>');
- s.push('<div class="sw-hero"><h1>'+d.seg.heroA+'<br>'+d.seg.heroB+'</h1><div class="sw-meta"><b>'+d.seg.kicker+'</b>'+d.tg+'<br><span class="sw-btn">'+d.seg.cta+'</span><span class="sw-btn ghost">'+d.seg.cta2+'</span></div></div>');
+ var s=[],g=d.seg;
+ s.push('<div class="sw-nav"><b>'+d.nm+'</b><span>'+g.label+'</span><span>'+g.foot+'</span><span>'+g.cta+'</span></div>');
+ s.push('<div class="sw-hero"><h1>'+g.heroA+'<br>'+g.heroB+'</h1><div class="sw-meta"><b>'+g.kicker+'</b>'+d.tg+'<br><span class="sw-btn">'+g.cta+'</span><span class="sw-btn ghost">'+g.cta2+'</span></div></div>');
+ s.push('<div class="sw-fig">'+ph(g.id)+'<div class="sw-figcap"><i>fig. 01</i><span>'+d.nm+' · '+g.label+'</span>'+rt(g)+'</div></div>');
  if(d.B.servicos){
-  s.push('<div class="sw-sec"><div class="sw-h"><i>01</i><h2>'+cap(d.seg.label)+'</h2></div><table class="sw-tab">'+d.seg.items.map(function(it,i){
+  s.push('<div class="sw-sec"><div class="sw-h"><i>01</i><h2>'+cap(g.label)+'</h2></div><table class="sw-tab">'+g.items.map(function(it,i){
    return '<tr><td>0'+(i+1)+'</td><td><b>'+it.t+'</b><small>'+it.s+'</small></td><td>'+it.p+'</td></tr>';
   }).join('')+'</table></div>');
  }
  if(d.B.sobre){
-  s.push('<div class="sw-sec"><div class="sw-h"><i>02</i><h2>Sobre</h2></div>'+d.seg.stats.map(function(st){
+  s.push('<div class="sw-sec"><div class="sw-h"><i>02</i><h2>Sobre</h2></div>'+g.stats.map(function(st){
    return '<div class="sw-q"><i>'+st.n+'</i><div>'+st.l+'</div></div>';
   }).join('')+'</div>');
  }
  if(d.B.precos){
-  s.push('<div class="sw-sec"><div class="sw-h"><i>03</i><h2>Valores</h2></div><table class="sw-tab">'+d.seg.prices.map(function(it,i){
+  s.push('<div class="sw-sec"><div class="sw-h"><i>03</i><h2>Valores</h2></div><table class="sw-tab">'+g.prices.map(function(it,i){
    return '<tr><td>0'+(i+1)+'</td><td><b>'+it.t+'</b><small>'+it.s+'</small></td><td>'+it.e+'</td></tr>';
   }).join('')+'</table></div>');
  }
  if(d.B.galeria){
-  s.push('<div class="sw-sec"><div class="sw-h"><i>04</i><h2>Galeria</h2></div><div style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px">'+d.seg.cards.map(function(c){
-   return '<div class="pv-img" style="height:90px"><b>'+c.e+'</b></div>';
+  s.push('<div class="sw-sec"><div class="sw-h"><i>04</i><h2>Galeria</h2></div><div class="sw-gal">'+g.cards.map(function(c,i){
+   return '<div class="sw-gitem">'+ph(g.id)+'<span><i>fig. 0'+(i+2)+'</i> '+c.t+'</span></div>';
   }).join('')+'</div></div>');
  }
  if(d.B.depoimentos){
-  s.push('<div class="sw-sec"><div class="sw-h"><i>05</i><h2>Vozes</h2></div>'+d.seg.quotes.map(function(q){
-   return '<div class="sw-q"><i>“</i><div>'+q.q+'<b>— '+q.by+'</b></div></div>';
+  s.push('<div class="sw-sec"><div class="sw-h"><i>05</i><h2>Vozes</h2></div>'+g.quotes.map(function(q){
+   return '<div class="sw-q"><i>'+av(q.by)+'</i><div>'+q.q+'<b>'+q.by+'</b>'+stars()+'</div></div>';
   }).join('')+'</div>');
  }
  if(d.B.agenda){
-  s.push('<div class="sw-band"><h3>'+d.seg.band+'</h3><span class="sw-btn">'+d.seg.cta+'</span></div>');
+  s.push('<div class="sw-band"><h3>'+g.band+'</h3><span class="sw-btn">'+g.cta+'</span></div>');
  }
- s.push('<div class="sw-foot"><span>'+d.nm+'</span><span>'+d.seg.foot+'</span><span>'+d.dm+'</span></div>');
+ s.push(siteFoot('sw-foot',d));
  return s.join('');
 };
 
 PV.feira=function(d){
- var s=[];
- s.push('<div class="fr-top">'+d.seg.kicker+' · '+d.dm+'</div>');
- s.push('<div class="fr-nav"><b>'+d.nm+'</b><button>'+d.seg.cta+'</button></div>');
- s.push('<div class="fr-hero"><div class="fr-burst">'+d.seg.burst+'</div><h1>'+d.seg.heroA+'<br>'+d.seg.heroB+'</h1><p class="fr-sub">'+d.tg+'</p><span class="fr-btn">'+d.seg.cta+'</span></div>');
+ var s=[],g=d.seg;
+ s.push('<div class="fr-top">'+g.kicker+' · '+d.dm+' · '+g.hours+'</div>');
+ s.push('<div class="fr-nav"><b>'+d.nm+'</b><span class="fr-nav-l">'+g.nav.join(' · ')+'</span><button>'+g.cta+'</button></div>');
+ s.push('<div class="fr-hero"><div class="fr-burst">'+g.burst+'</div><div class="fr-hero-t"><h1>'+g.heroA+'<br>'+g.heroB+'</h1><p class="fr-sub">'+d.tg+'</p><span class="fr-btn">'+g.cta+'</span><div class="fr-trust">'+rt(g)+'</div></div><div class="fr-shot">'+ph(g.id)+'<span>'+d.nm+' · '+g.label+'</span></div></div>');
  if(d.B.servicos){
-  s.push('<div class="fr-sec"><h2>'+cap(d.seg.label)+'</h2><div class="fr-tags">'+d.seg.items.map(function(it){
-   return '<div class="fr-tag"><i></i><b>'+it.t+'</b><small>'+it.s+'</small><em>'+it.p+'</em></div>';
+  s.push('<div class="fr-sec"><h2>'+cap(g.label)+'</h2><div class="fr-tags">'+g.items.map(function(it){
+   return '<div class="fr-tag"><b>'+it.t+'</b><small>'+it.s+'</small><em>'+it.p+'</em></div>';
   }).join('')+'</div></div>');
  }
  if(d.B.sobre){
-  s.push('<div class="fr-sec"><h2>A casa</h2><div class="fr-stamp"><b>'+d.seg.kicker+'</b>'+d.seg.band+'</div>'+d.seg.stats.map(function(st){
+  s.push('<div class="fr-sec"><h2>A casa</h2><div class="fr-stamp"><b>'+g.kicker+'</b>'+g.band+'</div>'+g.stats.map(function(st){
    return '<div class="fr-line"><span>'+st.l+'</span><span class="lead"></span><em>'+st.n+'</em></div>';
   }).join('')+'</div>');
  }
  if(d.B.precos){
-  s.push('<div class="fr-sec"><h2>Tabela do dia</h2>'+d.seg.prices.map(function(it){
+  s.push('<div class="fr-sec"><h2>Tabela do dia</h2>'+g.prices.map(function(it){
    return '<div class="fr-line"><span>'+it.t+' · '+it.s+'</span><span class="lead"></span><em>'+it.e+'</em></div>';
   }).join('')+'</div>');
  }
  if(d.B.galeria){
-  s.push('<div class="fr-sec"><h2>Mural</h2><div class="fr-tags">'+d.seg.cards.map(function(c){
-   return '<div class="fr-tag"><i></i><b>'+c.t+'</b><small>'+c.d+'</small></div>';
+  s.push('<div class="fr-sec"><h2>Mural</h2><div class="fr-tags">'+g.cards.map(function(c){
+   return '<div class="fr-tag fr-gcard">'+ph(g.id)+'<b>'+c.t+'</b><small>'+c.d+'</small></div>';
   }).join('')+'</div></div>');
  }
  if(d.B.depoimentos){
-  s.push('<div class="fr-sec"><h2>Quem passa aqui</h2>'+d.seg.quotes.map(function(q){
-   return '<div class="fr-stamp"><b>'+q.by+'</b>“'+q.q+'”</div>';
-  }).join('')+'</div>');
+  s.push('<div class="fr-sec"><h2>Quem passa aqui</h2><div class="fr-quotes">'+g.quotes.map(function(q){
+   return '<div class="fr-stamp"><div class="fr-stamp-h">'+av(q.by)+'<b>'+q.by+'</b></div>'+stars()+'“'+q.q+'”</div>';
+  }).join('')+'</div></div>');
  }
  if(d.B.agenda){
-  s.push('<div class="fr-band"><h3>'+d.seg.band+'</h3><span class="fr-btn">'+d.seg.cta+'</span></div>');
+  s.push('<div class="fr-band"><h3>'+g.band+'</h3><span class="fr-btn">'+g.cta+'</span></div>');
  }
- s.push('<div class="fr-foot">'+d.nm+' · '+d.seg.foot+' · '+d.dm+'</div>');
+ s.push(siteFoot('fr-foot',d));
  return s.join('');
 };
 
 PV.revista=function(d){
- var s=[];
- s.push('<div class="rv-mast"><b>'+d.nm+'</b><span>'+d.seg.kicker+' · edição '+d.seg.burst+'</span></div>');
- s.push('<div class="rv-hero"><div><h1>'+d.seg.heroA+'<br>'+d.seg.heroB+'</h1><p class="rv-drop">'+d.tg+' '+d.seg.items[0].s+'. '+d.seg.cards[0].d+'</p><span class="rv-btn">'+d.seg.cta+'</span><span class="rv-btn ghost">'+d.seg.cta2+'</span></div><div class="rv-cut pv-img"><div class="rv-tape"></div><b>'+d.ini+'</b><small>'+d.seg.label+'</small></div></div>');
+ var s=[],g=d.seg;
+ s.push('<div class="rv-mast"><b>'+d.nm+'</b><span>'+g.kicker+' · edição '+g.burst+' · '+g.social+'</span></div>');
+ s.push('<div class="rv-hero"><div><h1>'+g.heroA+'<br>'+g.heroB+'</h1><p class="rv-drop">'+d.tg+' '+g.items[0].s+'. '+g.cards[0].d+'</p><div class="rv-cta"><span class="rv-btn">'+g.cta+'</span><span class="rv-btn ghost">'+g.cta2+'</span></div><div class="rv-trust">'+rt(g)+'</div></div><div class="ph rv-cut"><div class="rv-tape"></div>'+sc(g.id)+'</div></div>');
  if(d.B.servicos){
-  s.push('<div class="rv-sec"><span class="rv-k">'+d.seg.label+'</span><h2>O que entra na edição</h2><div class="rv-collage">'+d.seg.cards.map(function(c){
-   return '<div class="rv-clip"><div class="rv-ph pv-img"><b>'+c.e+'</b></div><b>'+c.t+'</b><small>'+c.d+'</small><em>'+c.e+'</em></div>';
+  s.push('<div class="rv-sec"><span class="rv-k">'+g.label+'</span><h2>O que entra na edição</h2><div class="rv-collage">'+g.cards.map(function(c){
+   return '<div class="rv-clip">'+ph(g.id,'rv-ph')+'<b>'+c.t+'</b><small>'+c.d+'</small><em>'+c.e+'</em></div>';
   }).join('')+'</div></div>');
  }
  if(d.B.sobre){
-  s.push('<div class="rv-sec"><span class="rv-k">sobre</span><h2>'+d.nm+' em poucas linhas</h2><p class="rv-pull">'+d.seg.band+'</p><p class="rv-by">'+d.seg.stats.map(function(st){return st.n+' '+st.l}).join(' · ')+'</p></div>');
+  s.push('<div class="rv-sec"><span class="rv-k">sobre</span><h2>'+d.nm+' em poucas linhas</h2><p class="rv-pull">'+g.band+'</p><p class="rv-by">'+g.stats.map(function(st){return st.n+' '+st.l}).join(' · ')+'</p></div>');
  }
  if(d.B.precos){
-  s.push('<div class="rv-sec"><span class="rv-k">valores</span><h2>Tabela da redação</h2><div class="rv-collage">'+d.seg.prices.map(function(it){
+  s.push('<div class="rv-sec"><span class="rv-k">valores</span><h2>Tabela da redação</h2><div class="rv-collage">'+g.prices.map(function(it){
    return '<div class="rv-clip"><b>'+it.t+'</b><small>'+it.s+'</small><em>'+it.e+'</em></div>';
   }).join('')+'</div></div>');
  }
  if(d.B.galeria){
-  s.push('<div class="rv-sec"><span class="rv-k">galeria</span><h2>Recortes</h2><div class="rv-collage">'+d.seg.cards.map(function(c){
-   return '<div class="rv-clip"><div class="rv-ph pv-img"><b>'+c.e+'</b></div><b>'+c.t+'</b><small>'+c.d+'</small></div>';
+  s.push('<div class="rv-sec"><span class="rv-k">galeria</span><h2>Recortes</h2><div class="rv-collage">'+g.cards.map(function(c){
+   return '<div class="rv-clip">'+ph(g.id,'rv-ph')+'<b>'+c.t+'</b><small>'+c.d+'</small></div>';
   }).join('')+'</div></div>');
  }
  if(d.B.depoimentos){
-  s.push('<div class="rv-sec">'+d.seg.quotes.map(function(q){
-   return '<p class="rv-pull">“'+q.q+'”</p><p class="rv-by">— '+q.by+'</p>';
+  s.push('<div class="rv-sec">'+g.quotes.map(function(q){
+   return '<div class="rv-quote"><p class="rv-pull">“'+q.q+'”</p><p class="rv-by">'+av(q.by)+' '+q.by+'</p></div>';
   }).join('')+'</div>');
  }
  if(d.B.agenda){
-  s.push('<div class="rv-band"><h3>'+d.seg.band+'</h3><span class="rv-btn">'+d.seg.cta+'</span></div>');
+  s.push('<div class="rv-band"><h3>'+g.band+'</h3><span class="rv-btn">'+g.cta+'</span></div>');
  }
- s.push('<div class="rv-foot"><span>'+d.nm+'</span><span>'+d.seg.foot+'</span><span>'+d.dm+'</span></div>');
+ s.push(siteFoot('rv-foot',d));
  return s.join('');
 };
 
 PV.vidro=function(d){
- var s=[];
- s.push('<div class="vd-nav"><i>'+d.ini+'</i><b>'+d.nm+'</b><button>'+d.seg.cta+'</button></div>');
- s.push('<div class="vd-hero"><span class="vd-k">'+d.seg.kicker+'</span><h1>'+d.seg.heroA+'<br>'+d.seg.heroB+'</h1><p class="vd-sub">'+d.tg+'</p><div class="vd-cta"><span class="vd-btn">'+d.seg.cta+'</span><span class="vd-btn ghost">'+d.seg.cta2+'</span></div><div class="vd-pills">'+d.seg.stats.map(function(st){
+ var s=[],g=d.seg;
+ s.push('<div class="vd-nav"><i>'+d.ini+'</i><b>'+d.nm+'</b><span class="vd-nav-l">'+g.nav.join(' · ')+'</span><button>'+g.cta+'</button></div>');
+ s.push('<div class="vd-hero"><div class="vd-hero-t"><span class="vd-k">'+g.kicker+'</span><h1>'+g.heroA+'<br>'+g.heroB+'</h1><p class="vd-sub">'+d.tg+'</p><div class="vd-cta"><span class="vd-btn">'+g.cta+'</span><span class="vd-btn ghost">'+g.cta2+'</span></div><div class="vd-pills">'+g.stats.map(function(st){
    return '<span class="vd-pill"><b>'+st.n+'</b> '+st.l+'</span>';
-  }).join('')+'</div></div>');
+  }).join('')+'</div></div><div class="vd-shot">'+ph(g.id)+'<div class="vd-shotbar">'+av(d.nm)+'<div><b>'+d.nm+'</b><small>'+rt(g)+'</small></div><em>aberto</em></div></div></div>');
  if(d.B.servicos){
-  s.push('<div class="vd-sec"><h2>'+cap(d.seg.label)+'</h2><div class="vd-grid">'+d.seg.cards.map(function(c){
+  s.push('<div class="vd-sec"><h2>'+cap(g.label)+'</h2><div class="vd-grid">'+g.cards.map(function(c){
    return '<div class="vd-card"><i>'+c.e+'</i><b>'+c.t+'</b><p>'+c.d+'</p></div>';
   }).join('')+'</div></div>');
  }
  if(d.B.precos){
-  s.push('<div class="vd-sec"><h2>Planos</h2><div class="vd-grid">'+d.seg.prices.map(function(it){
+  s.push('<div class="vd-sec"><h2>Planos</h2><div class="vd-grid">'+g.prices.map(function(it){
    return '<div class="vd-card"><b>'+it.t+'</b><p>'+it.s+'</p><em>'+it.e+'</em></div>';
   }).join('')+'</div></div>');
  }
  if(d.B.galeria){
-  s.push('<div class="vd-sec"><h2>Galeria</h2><div class="vd-grid">'+d.seg.cards.map(function(c){
-   return '<div class="pv-img" style="height:100px;border-radius:12px"><b>'+c.e+'</b></div>';
+  s.push('<div class="vd-sec"><h2>Galeria</h2><div class="vd-grid">'+g.cards.map(function(c){
+   return '<div class="vd-gitem">'+ph(g.id)+'<span>'+c.e+' · '+c.t+'</span></div>';
   }).join('')+'</div></div>');
  }
  if(d.B.depoimentos){
-  s.push('<div class="vd-sec"><h2>Vozes</h2>'+d.seg.quotes.map(function(q){
-   return '<div class="vd-q"><p>“'+q.q+'”</p><b>— '+q.by+'</b></div>';
+  s.push('<div class="vd-sec"><h2>Vozes</h2>'+g.quotes.map(function(q){
+   return '<div class="vd-q"><div class="vd-qh">'+av(q.by)+'<b>'+q.by+'</b>'+stars()+'</div><p>“'+q.q+'”</p></div>';
   }).join('')+'</div>');
  }
  if(d.B.agenda){
-  s.push('<div class="vd-band"><h3>'+d.seg.band+'</h3><span class="vd-btn">'+d.seg.cta+'</span></div>');
+  s.push('<div class="vd-band"><h3>'+g.band+'</h3><span class="vd-btn">'+g.cta+'</span></div>');
  }
- s.push('<div class="vd-foot"><span>'+d.nm+'</span><span>'+d.seg.foot+'</span><span>'+d.dm+'</span></div>');
+ s.push(siteFoot('vd-foot',d));
+ return s.join('');
+};
+
+PV.vitrine=function(d){
+ var s=[],g=d.seg;
+ s.push('<div class="vt-top"><span>frete grátis acima de R$ 199</span><span>troca em 7 dias</span><span>até 5x sem juros</span></div>');
+ s.push('<div class="vt-nav"><b>'+d.nm+'</b><span class="vt-search">buscar produto…</span><span class="vt-nav-l">'+g.nav.join(' · ')+'</span><button>'+g.cta+'</button></div>');
+ s.push('<div class="vt-hero"><div class="vt-hero-t"><span class="vt-k">'+g.kicker+'</span><h1>'+g.heroA+'<br>'+g.heroB+'</h1><p class="vt-sub">'+d.tg+'</p><div class="vt-cta"><span class="vt-btn">'+g.cta+'</span><span class="vt-btn ghost">'+g.cta2+'</span></div><div class="vt-trust">'+rt(g)+'</div></div><div class="vt-shot">'+ph(g.id)+'<span class="vt-tag">'+g.burst+'</span><span class="vt-price">'+g.prices[0].e+'</span></div></div>');
+ if(d.B.servicos){
+  s.push('<div class="vt-sec"><div class="vt-sech"><h2>Mais vendidos</h2><span>ver todos →</span></div><div class="vt-grid">'+g.prices.map(function(it){
+   return '<div class="vt-card">'+ph(g.id)+'<div class="vt-cb"><b>'+it.t+'</b><small>'+it.s+'</small><em>'+it.e+'</em><span class="vt-buy">comprar</span></div></div>';
+  }).join('')+'</div></div>');
+ }
+ if(d.B.sobre){
+  s.push('<div class="vt-sec plain"><div class="vt-stats">'+g.stats.map(function(st){return '<div><b>'+st.n+'</b><span>'+st.l+'</span></div>'}).join('')+'</div></div>');
+ }
+ if(d.B.precos){
+  s.push('<div class="vt-sec plain"><div class="vt-sech"><h2>Tabela de preços</h2><span>'+g.hours+'</span></div>'+g.items.map(function(it){
+   return '<div class="vt-row"><div><b>'+it.t+'</b><small>'+it.s+'</small></div><em>'+it.p+'</em></div>';
+  }).join('')+'</div>');
+ }
+ if(d.B.galeria){
+  s.push('<div class="vt-sec"><div class="vt-sech"><h2>Novidades</h2><span>'+g.social+'</span></div><div class="vt-grid">'+g.cards.map(function(c){
+   return '<div class="vt-card">'+ph(g.id)+'<div class="vt-cb"><b>'+c.t+'</b><small>'+c.d+'</small></div></div>';
+  }).join('')+'</div></div>');
+ }
+ if(d.B.depoimentos){
+  s.push('<div class="vt-sec plain"><h2>Avaliações de quem comprou</h2>'+g.quotes.map(function(q){
+   return '<div class="vt-q"><div class="vt-qh">'+av(q.by)+'<div><b>'+q.by+'</b>'+stars()+'</div></div><p>“'+q.q+'”</p></div>';
+  }).join('')+'</div>');
+ }
+ if(d.B.agenda){
+  s.push('<div class="vt-band"><div><h3>'+g.band+'</h3><span>'+g.addr+'</span></div><span class="vt-btn">'+g.cta+'</span></div>');
+ }
+ s.push(siteFoot('vt-foot',d));
+ return s.join('');
+};
+
+PV.clinica=function(d){
+ var s=[],g=d.seg;
+ s.push('<div class="cl-nav"><i>+</i><b>'+d.nm+'</b><span class="cl-nav-l">'+g.nav.join(' · ')+'</span><button>'+g.cta+'</button></div>');
+ s.push('<div class="cl-hero"><div class="cl-hero-t"><span class="cl-k">'+g.kicker+'</span><h1>'+g.heroA+'<br>'+g.heroB+'</h1><p class="cl-sub">'+d.tg+'</p><div class="cl-cta"><span class="cl-btn">'+g.cta+'</span><span class="cl-btn ghost">'+g.cta2+'</span></div><div class="cl-trust">'+rt(g)+'<span>· convênios e parcelamento</span></div></div><div class="cl-shot">'+ph(g.id)+'<div class="cl-card"><b>'+g.hours+'</b><span>'+g.addr+'</span></div></div></div>');
+ s.push('<div class="cl-strip">'+g.stats.map(function(st){return '<div><b>'+st.n+'</b><span>'+st.l+'</span></div>'}).join('')+'</div>');
+ if(d.B.servicos){
+  s.push('<div class="cl-sec"><span class="cl-k">'+g.label+'</span><h2>Como podemos cuidar de você</h2><div class="cl-grid">'+g.items.map(function(it){
+   return '<div class="cl-item"><b>'+it.t+'</b><p>'+it.s+'</p><em>'+it.p+'</em></div>';
+  }).join('')+'</div></div>');
+ }
+ if(d.B.sobre){
+  s.push('<div class="cl-sec tint"><span class="cl-k">a clínica</span><h2>'+g.band+'</h2><div class="cl-grid">'+g.cards.map(function(c){
+   return '<div class="cl-item"><i>'+c.e+'</i><b>'+c.t+'</b><p>'+c.d+'</p></div>';
+  }).join('')+'</div></div>');
+ }
+ if(d.B.precos){
+  s.push('<div class="cl-sec"><span class="cl-k">valores</span><h2>Tratamentos e investimento</h2>'+g.prices.map(function(it){
+   return '<div class="cl-row"><div><b>'+it.t+'</b><small>'+it.s+'</small></div><em>'+it.e+'</em></div>';
+  }).join('')+'</div>');
+ }
+ if(d.B.galeria){
+  s.push('<div class="cl-sec tint"><span class="cl-k">por dentro</span><h2>Nossa estrutura</h2><div class="cl-grid">'+g.cards.map(function(c){
+   return '<div class="cl-gitem">'+ph(g.id)+'<span>'+c.t+'</span></div>';
+  }).join('')+'</div></div>');
+ }
+ if(d.B.depoimentos){
+  s.push('<div class="cl-sec"><span class="cl-k">depoimentos</span><h2>Quem já passou por aqui</h2>'+g.quotes.map(function(q){
+   return '<div class="cl-q">'+stars()+'<p>“'+q.q+'”</p><div class="cl-qby">'+av(q.by)+'<span>'+q.by+'</span></div></div>';
+  }).join('')+'</div>');
+ }
+ if(d.B.agenda){
+  s.push('<div class="cl-band"><div><h3>'+g.band+'</h3><span>'+g.hours+' · '+g.social+'</span></div><span class="cl-btn">'+g.cta+'</span></div>');
+ }
+ s.push(siteFoot('cl-foot',d));
+ return s.join('');
+};
+
+PV.link=function(d){
+ var s=[],g=d.seg;
+ s.push('<div class="lk-wrap"><div class="lk-card"><span class="lk-ava">'+inits(d.rawNm)+'</span><h1>'+d.nm+'</h1><span class="lk-user">'+g.social+'</span><p class="lk-tag">'+d.tg+'</p><div class="lk-chips">'+g.tags.map(function(t){return '<span>'+t+'</span>'}).join('')+'</div><div class="lk-links"><span class="lk-link main">'+g.cta+'</span><span class="lk-link">'+g.cta2+'</span>'+g.nav.map(function(n){return '<span class="lk-link">'+n+'</span>'}).join('')+'</div><div class="lk-trust">'+rt(g)+'</div></div>');
+ if(d.B.servicos){
+  s.push('<div class="lk-sec"><h2>O que eu faço</h2>'+g.items.map(function(it){
+   return '<div class="lk-item"><div><b>'+it.t+'</b><small>'+it.s+'</small></div><em>'+it.p+'</em></div>';
+  }).join('')+'</div>');
+ }
+ if(d.B.precos){
+  s.push('<div class="lk-sec"><h2>Valores</h2>'+g.prices.map(function(it){
+   return '<div class="lk-item"><div><b>'+it.t+'</b><small>'+it.s+'</small></div><em>'+it.e+'</em></div>';
+  }).join('')+'</div>');
+ }
+ if(d.B.sobre){
+  s.push('<div class="lk-sec"><div class="lk-stats">'+g.stats.map(function(st){return '<div><b>'+st.n+'</b><span>'+st.l+'</span></div>'}).join('')+'</div></div>');
+ }
+ if(d.B.galeria){
+  s.push('<div class="lk-sec"><h2>Destaques</h2><div class="lk-gal">'+g.cards.map(function(c){
+   return '<div class="lk-gitem">'+ph(g.id)+'<b>'+c.t+'</b><small>'+c.d+'</small></div>';
+  }).join('')+'</div></div>');
+ }
+ if(d.B.depoimentos){
+  s.push('<div class="lk-sec"><h2>Quem recomenda</h2>'+g.quotes.map(function(q){
+   return '<div class="lk-q">'+stars()+'<p>“'+q.q+'”</p><span>'+av(q.by)+' '+q.by+'</span></div>';
+  }).join('')+'</div>');
+ }
+ if(d.B.agenda){
+  s.push('<div class="lk-band"><h3>'+g.band+'</h3><span class="lk-link main">'+g.cta+'</span></div>');
+ }
+ s.push(siteFoot('lk-foot',d));
+ s.push('</div>');
+ return s.join('');
+};
+
+PV.zine=function(d){
+ var s=[],g=d.seg;
+ s.push('<div class="zn-top"><span>'+d.nm+'</span><span>edição única</span><span>'+g.social+'</span><span>'+g.hours+'</span></div>');
+ s.push('<div class="zn-hero"><span class="zn-k">'+g.kicker+'</span><h1>'+g.heroA+'<br><em>'+g.heroB+'</em></h1><div class="zn-row"><p class="zn-sub">'+d.tg+'</p><div class="zn-cta"><span class="zn-btn">'+g.cta+'</span><span class="zn-btn ghost">'+g.cta2+'</span></div></div><div class="zn-trust">'+rt(g)+'</div><div class="zn-shot">'+ph(g.id)+'<span class="zn-stamp">'+g.burst+'</span></div></div>');
+ if(d.B.servicos){
+  s.push('<div class="zn-sec"><h2><i>01</i>'+cap(g.label)+'</h2>'+g.items.map(function(it,i){
+   return '<div class="zn-line"><b>0'+(i+1)+'</b><div><b>'+it.t+'</b><small>'+it.s+'</small></div><em>'+it.p+'</em></div>';
+  }).join('')+'</div>');
+ }
+ if(d.B.sobre){
+  s.push('<div class="zn-sec"><h2><i>02</i>Sobre</h2><div class="zn-boxes">'+g.stats.map(function(st){
+   return '<div class="zn-box"><b>'+st.n+'</b><span>'+st.l+'</span></div>';
+  }).join('')+'</div></div>');
+ }
+ if(d.B.precos){
+  s.push('<div class="zn-sec"><h2><i>03</i>Preços</h2>'+g.prices.map(function(it,i){
+   return '<div class="zn-line"><b>0'+(i+1)+'</b><div><b>'+it.t+'</b><small>'+it.s+'</small></div><em>'+it.e+'</em></div>';
+  }).join('')+'</div>');
+ }
+ if(d.B.galeria){
+  s.push('<div class="zn-sec"><h2><i>04</i>Recortes</h2><div class="zn-gal">'+g.cards.map(function(c){
+   return '<div class="zn-clip">'+ph(g.id)+'<b>'+c.t+'</b><small>'+c.d+'</small></div>';
+  }).join('')+'</div></div>');
+ }
+ if(d.B.depoimentos){
+  s.push('<div class="zn-sec"><h2><i>05</i>Vozes</h2>'+g.quotes.map(function(q){
+   return '<div class="zn-quote"><div class="zn-qh">'+av(q.by)+'<b>'+q.by+'</b>'+stars()+'</div><p>“'+q.q+'”</p></div>';
+  }).join('')+'</div>');
+ }
+ if(d.B.agenda){
+  s.push('<div class="zn-band"><h3>'+g.band+'</h3><span class="zn-btn">'+g.cta+'</span></div>');
+ }
+ s.push(siteFoot('zn-foot',d));
+ return s.join('');
+};
+
+PV.vapor=function(d){
+ var s=[],g=d.seg;
+ s.push('<div class="vp-win"><div class="vp-bar"><i></i><b>'+d.dm+'</b><span>_ □ ×</span></div><div class="vp-hero"><span class="vp-k">'+g.kicker+'</span><h1><em>'+g.heroA+'</em> <span>'+g.heroB+'</span></h1><p class="vp-sub">'+d.tg+'</p><div class="vp-cta"><span class="vp-btn">'+g.cta+'</span><span class="vp-btn ghost">'+g.cta2+'</span></div><div class="vp-trust">'+rt(g)+'</div></div><div class="vp-shot">'+ph(g.id)+'<span class="vp-tag">'+g.burst+'</span></div></div>');
+ s.push('<div class="vp-task"><span>▸ '+d.nm+'</span><span>'+g.nav.join(' · ')+'</span><span>'+g.social+'</span></div>');
+ if(d.B.servicos){
+  s.push('<div class="vp-sec"><h2>'+cap(g.label)+'</h2><div class="vp-grid">'+g.cards.map(function(c){
+   return '<div class="vp-card"><div class="vp-cbar"><i></i><b>'+c.e+'</b></div><div class="vp-cb"><strong>'+c.t+'</strong><p>'+c.d+'</p></div></div>';
+  }).join('')+'</div></div>');
+ }
+ if(d.B.sobre){
+  s.push('<div class="vp-sec"><h2>Sobre</h2><div class="vp-grid">'+g.stats.map(function(st){
+   return '<div class="vp-card"><div class="vp-cbar"><i></i><b>info</b></div><div class="vp-cb"><strong>'+st.n+'</strong><p>'+st.l+'</p></div></div>';
+  }).join('')+'</div></div>');
+ }
+ if(d.B.precos){
+  s.push('<div class="vp-sec"><h2>Planos</h2><div class="vp-grid">'+g.prices.map(function(it){
+   return '<div class="vp-card"><div class="vp-cbar"><i></i><b>preço</b></div><div class="vp-cb"><strong>'+it.t+'</strong><p>'+it.s+'</p><em>'+it.e+'</em></div></div>';
+  }).join('')+'</div></div>');
+ }
+ if(d.B.galeria){
+  s.push('<div class="vp-sec"><h2>Galeria</h2><div class="vp-grid">'+g.cards.map(function(c){
+   return '<div class="vp-gitem">'+ph(g.id)+'<span>'+c.t+'</span></div>';
+  }).join('')+'</div></div>');
+ }
+ if(d.B.depoimentos){
+  s.push('<div class="vp-sec"><h2>Depoimentos</h2>'+g.quotes.map(function(q){
+   return '<div class="vp-q"><div class="vp-qh">'+av(q.by)+'<b>'+q.by+'</b>'+stars()+'</div><p>“'+q.q+'”</p></div>';
+  }).join('')+'</div>');
+ }
+ if(d.B.agenda){
+  s.push('<div class="vp-band"><h3>'+g.band+'</h3><span class="vp-btn">'+g.cta+'</span></div>');
+ }
+ s.push(siteFoot('vp-foot',d));
+ return s.join('');
+};
+
+PV.tinta=function(d){
+ var s=[],g=d.seg;
+ s.push('<div class="tn-nav"><span class="tn-badge">'+inits(d.rawNm)+'</span><b>'+d.nm+'</b><span class="tn-nav-l">'+g.nav.join(' ✦ ')+'</span><span class="tn-hours">'+g.hours+'</span></div>');
+ s.push('<div class="tn-hero"><div class="tn-hero-t"><span class="tn-k">✦ '+g.kicker+' ✦</span><h1>'+g.heroA+'<br><em>'+g.heroB+'</em></h1><div class="tn-rule"><i>✦</i></div><p class="tn-sub">'+d.tg+'</p><div class="tn-cta"><span class="tn-btn">'+g.cta+'</span><span class="tn-btn ghost">'+g.cta2+'</span></div><div class="tn-trust">'+rt(g)+'</div></div><div class="tn-shot">'+ph(g.id)+'<span class="tn-burst">'+g.burst+'</span></div></div>');
+ if(d.B.servicos){
+  s.push('<div class="tn-sec"><h2>'+cap(g.label)+'</h2><div class="tn-grid">'+g.items.map(function(it,i){
+   return '<div class="tn-card"><i>0'+(i+1)+'</i><b>'+it.t+'</b><p>'+it.s+'</p><em>'+it.p+'</em></div>';
+  }).join('')+'</div></div>');
+ }
+ if(d.B.sobre){
+  s.push('<div class="tn-sec"><h2>Sobre</h2><div class="tn-stats">'+g.stats.map(function(st){
+   return '<div><b>'+st.n+'</b><span>'+st.l+'</span></div>';
+  }).join('')+'</div></div>');
+ }
+ if(d.B.precos){
+  s.push('<div class="tn-sec"><h2>Valores</h2><div class="tn-table">'+g.prices.map(function(it){
+   return '<div class="tn-line"><div><b>'+it.t+'</b><small>'+it.s+'</small></div><em>'+it.e+'</em></div>';
+  }).join('')+'</div></div>');
+ }
+ if(d.B.galeria){
+  s.push('<div class="tn-sec"><h2>Galeria</h2><div class="tn-grid">'+g.cards.map(function(c){
+   return '<div class="tn-card tn-gcard">'+ph(g.id)+'<b>'+c.t+'</b><p>'+c.d+'</p></div>';
+  }).join('')+'</div></div>');
+ }
+ if(d.B.depoimentos){
+  s.push('<div class="tn-sec"><h2>Vozes</h2>'+g.quotes.map(function(q){
+   return '<div class="tn-quote"><div class="tn-qh">'+av(q.by)+'<b>'+q.by+'</b>'+stars()+'</div><p>“'+q.q+'”</p></div>';
+  }).join('')+'</div>');
+ }
+ if(d.B.agenda){
+  s.push('<div class="tn-band"><h3>'+g.band+'</h3><span class="tn-btn">'+g.cta+'</span></div>');
+ }
+ s.push(siteFoot('tn-foot',d));
  return s.join('');
 };
 
@@ -719,7 +1036,9 @@ var infoModal=$('#infoModal'),infoBody=$('#infoBody'),reqModal=$('#reqModal'),re
 
 /* ---------- catalog ---------- */
 var MOODS=[{id:'todos',label:'Todos'},{id:'ousado',label:'Ousado'},{id:'sobrio',label:'Sóbrio'},{id:'playful',label:'Playful'},{id:'tecnico',label:'Técnico'},{id:'popular',label:'Popular'}];
-var catFilter={q:'',mood:'todos',sort:'rel'};
+var KINDS=[{id:'todos',label:'Populares + alternativos'},{id:'popular',label:'Populares'},{id:'alternativo',label:'Alternativos'}];
+var KIND_LABEL={popular:'popular',alternativo:'alternativo'};
+var catFilter={q:'',mood:'todos',kind:'todos',sort:'rel'};
 function catStateFor(st){
  var ov=CATALOG_BIZ[st.id]||{};
  return {style:st.id,seg:ov.seg||STYLE_SEG[st.id],name:ov.name||'',tag:ov.tag||'',domain:'',p:st.p,s:st.s,theme:st.theme,exp:50,den:100,ts:100,grain:true,blocks:clone(DEFAULT_BLOCKS),integ:0,copy:false,train:false};
@@ -730,6 +1049,8 @@ function renderFilters(){
  if(!filterRow)return;
  filterRow.innerHTML=MOODS.map(function(m){
   return '<button class="fchip'+(catFilter.mood===m.id?' on':'')+'" type="button" data-mood="'+m.id+'">'+m.label+'</button>';
+ }).join('')+'<span class="fsep" aria-hidden="true"></span>'+KINDS.map(function(k){
+  return '<button class="fchip kind'+(catFilter.kind===k.id?' on':'')+'" type="button" data-kind="'+k.id+'">'+k.label+'</button>';
  }).join('');
 }
 function renderCatalog(){
@@ -738,8 +1059,9 @@ function renderCatalog(){
  var list=STYLES.filter(function(st){
   var seg=getSeg((CATALOG_BIZ[st.id]&&CATALOG_BIZ[st.id].seg)||STYLE_SEG[st.id]);
   if(catFilter.mood!=='todos'&&st.mood!==catFilter.mood)return false;
+  if(catFilter.kind!=='todos'&&st.kind!==catFilter.kind)return false;
   if(!q)return true;
-  var hay=[st.name,st.desc,st.long,st.fit,st.moodLabel,st.tags.join(' '),seg.name,seg.business,seg.label,seg.tagline].join(' ').toLowerCase();
+  var hay=[st.name,st.desc,st.long,st.fit,st.moodLabel,st.kind,KIND_LABEL[st.kind]||'',st.tags.join(' '),seg.name,seg.business,seg.label,seg.tagline].join(' ').toLowerCase();
   return hay.indexOf(q)>-1;
  });
  var idx={};STYLES.forEach(function(s,i){idx[s.id]=i});
@@ -758,7 +1080,7 @@ function renderCatalog(){
    return '<article class="mcard'+(st.id===state.style?' active':'')+'" data-style="'+st.id+'" style="--ca:'+st.p+'">'+
     '<div class="mini"><span class="mini-badge">'+esc(seg.business)+' · '+esc(seg.name)+'</span>'+buildPV(st,cs)+'</div>'+
     '<div class="mc-body">'+
-     '<div class="mc-top"><h3>'+st.name+'</h3><span class="mc-num">'+st.num+' / 10</span></div>'+
+     '<div class="mc-top"><h3><span class="mc-kind k-'+st.kind+'">'+KIND_LABEL[st.kind]+'</span>'+st.name+'</h3><span class="mc-num">'+st.num+' / '+STYLES.length+'</span></div>'+
      '<div class="mc-seg">vista em: '+esc(seg.business)+' · '+esc(seg.label)+'</div>'+
      '<p class="mc-desc">'+st.desc+'</p>'+
      '<div class="mc-tags"><i>'+st.moodLabel+'</i>'+st.tags.map(function(t){return '<i>'+t+'</i>'}).join('')+'</div>'+
@@ -928,10 +1250,10 @@ function openInfo(id){
  var st=getStyle(id),cs=catStateFor(st),seg=getSeg(cs.seg);
  if(!infoBody||!infoModal)return;
  infoBody.innerHTML=
-  '<p class="m-kicker"><svg class="on-paper" aria-hidden="true"><use href="#brandMark"/></svg>Ficha do molde · '+st.num+' / 10</p>'+
+  '<p class="m-kicker"><svg class="on-paper" aria-hidden="true"><use href="#brandMark"/></svg>Ficha do molde · '+st.num+' / '+STYLES.length+'</p>'+
   '<h3>'+st.name+'</h3>'+
   '<p>'+st.desc+'</p>'+
-  '<div class="m-chips"><span class="chip hot">'+st.moodLabel+'</span>'+st.tags.map(function(t){return '<span class="chip">'+t+'</span>'}).join('')+'</div>'+
+  '<div class="m-chips"><span class="chip hot">'+st.moodLabel+'</span><span class="chip">'+KIND_LABEL[st.kind]+'</span>'+st.tags.map(function(t){return '<span class="chip">'+t+'</span>'}).join('')+'</div>'+
   '<div class="m-preview">'+buildPV(st,cs)+'</div>'+
   '<h4>Personalidade</h4><p>'+st.long+'</p>'+
   '<h4>Combina com</h4><p>'+st.fit+'</p>'+
@@ -1032,11 +1354,13 @@ function bindEvents(){
    var lab=document.getElementById('lab');if(lab)lab.scrollIntoView({behavior:reduced?'auto':'smooth',block:'start'});
    return;
   }
-  if(clear){catFilter={q:'',mood:'todos',sort:'rel'};if(qInput)qInput.value='';if(sortSel)sortSel.value='rel';renderFilters();renderCatalog()}
+  if(clear){catFilter={q:'',mood:'todos',kind:'todos',sort:'rel'};if(qInput)qInput.value='';if(sortSel)sortSel.value='rel';renderFilters();renderCatalog()}
  });
  if(qInput)qInput.addEventListener('input',function(){catFilter.q=qInput.value;renderCatalog()});
  if(sortSel)sortSel.addEventListener('change',function(){catFilter.sort=sortSel.value;renderCatalog()});
  if(filterRow)filterRow.addEventListener('click',function(e){
+  var k=e.target.closest('[data-kind]');
+  if(k){catFilter.kind=k.getAttribute('data-kind');renderFilters();renderCatalog();return}
   var b=e.target.closest('[data-mood]');if(!b)return;
   catFilter.mood=b.getAttribute('data-mood');renderFilters();renderCatalog();
  });
@@ -1223,6 +1547,16 @@ function bindEvents(){
   a.addEventListener('click',function(){
    var mood=a.getAttribute('data-jump');
    catFilter.mood=MOODS.some(function(m){return m.id===mood})?mood:'todos';
+   catFilter.kind='todos';
+   catFilter.q='';if(qInput)qInput.value='';
+   renderFilters();renderCatalog();
+  });
+ });
+ $$('[data-kind-jump]').forEach(function(a){
+  a.addEventListener('click',function(){
+   var kind=a.getAttribute('data-kind-jump');
+   catFilter.kind=KINDS.some(function(k){return k.id===kind})?kind:'todos';
+   catFilter.mood='todos';
    catFilter.q='';if(qInput)qInput.value='';
    renderFilters();renderCatalog();
   });

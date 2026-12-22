@@ -26,9 +26,9 @@ Este repositório contém o site institucional e interativo da **TRAMA — Ateli
 
 ### TRAMA · Moldes (`moldes.html`)
 
-Página separada com a biblioteca interativa de **10 estilos visuais × 8 tipos de negócio** (80 combinações), usando os mesmos tokens suavizados do site:
+Página separada com a biblioteca interativa de **16 estilos visuais × 14 tipos de negócio** (224 combinações), usando os mesmos tokens suavizados do site:
 
-- **Catálogo de moldes**: prévias ao vivo de cada estilo já vestidas com um negócio diferente, filtro por personalidade, busca textual e ordenação (relevância, mais pedidos, menor preço, mais rápido), além da ficha completa em modal.
+- **Catálogo de moldes**: prévias ao vivo de cada estilo já vestidas com um negócio diferente, filtro por tipo (populares ou alternativos) e por personalidade, busca textual e ordenação (relevância, mais pedidos, menor preço, mais rápido), além da ficha completa em modal.
 - **Laboratório de adaptação**: troque estilo, ramo, nome, frase, domínio, cores, tema (claro/escuro), expressão, respiro, escala tipográfica, textura, blocos de conteúdo, integrações, textos e aula gravada — com prévia ao vivo em desktop/tablet/celular, modo **desfile** (tour automático pelos estilos), ficha de investimento e prazo em tempo real, desfazer/restaurar e versões salvas em `localStorage`.
 - **Prova lado a lado**: o mesmo negócio em três estilos diferentes (Bruto, Ateliê e Terminal).
 - **Brief e pedido**: brief copiável, download em `.json`, link direto para WhatsApp e modal de pedido com validação, protocolo e mensagem pronta.
@@ -44,7 +44,7 @@ my-web-site/
 ├── moldes.html         # TRAMA · Moldes: biblioteca de estilos, laboratório e pedido
 ├── styles/
 │   ├── main.css        # Design system, tokens, layout responsivo e animações
-│   └── moldes.css      # Estilos da página de moldes e prévias dos 10 estilos
+│   └── moldes.css      # Estilos da página de moldes e prévias dos 16 estilos
 ├── scripts/
 │   ├── main.js         # Canvas interativo, configurador, Brand Lab e UI
 │   └── moldes.js       # Catálogo, laboratório ao vivo, brief, versões e canvas
