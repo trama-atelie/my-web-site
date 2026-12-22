@@ -442,11 +442,11 @@ $('#ctAgain').addEventListener('click',function(){
 /* ---------- BRAND LAB ---------- */
 var WORD_D='M0 0H42V10H26V48H16V10H0Z M52 0H62V48H52Z M62 0H84V10H62Z M84 0L94 10V30H84Z M62 20H84V30H62Z M74 30H84L96 48H83Z M120 0H130L118 48H106Z M126 0H136L150 48H138Z M112 28H144V38H112Z M160 0H170V48H160Z M206 0H216V48H206Z M170 0H180L193 30H183Z M196 0H206L193 30H183Z M240 0H250L238 48H226Z M246 0H256L270 48H258Z M232 28H264V38H232Z';
 var BGS={
- ink:{bg:'#0D0F0A',warp:'#CCFF00',weft:'#EDE8DC',thread:'#FF4D00',word:'#EDE8DC',desc:'#A6A496',mono:'#EDE8DC',guide:'#CCFF00'},
- paper:{bg:'#EDE8DC',warp:'#0D0F0A',weft:'#3D5BFF',thread:'#FF4D00',word:'#0D0F0A',desc:'#5D5B4F',mono:'#0D0F0A',guide:'#FF4D00'},
- acid:{bg:'#CCFF00',warp:'#0D0F0A',weft:'#0D0F0A',thread:'#FF4D00',word:'#0D0F0A',desc:'#3A4408',mono:'#0D0F0A',guide:'#0D0F0A'},
- blue:{bg:'#3D5BFF',warp:'#CCFF00',weft:'#EDE8DC',thread:'#FFB300',word:'#EDE8DC',desc:'#C9D0FF',mono:'#EDE8DC',guide:'#CCFF00'},
- signal:{bg:'#FF4D00',warp:'#0D0F0A',weft:'#EDE8DC',thread:'#CCFF00',word:'#0D0F0A',desc:'#4A1600',mono:'#0D0F0A',guide:'#0D0F0A'}
+ ink:{bg:'#141612',warp:'#A3B86C',weft:'#EFECE4',thread:'#D96B43',word:'#EFECE4',desc:'#A8A69A',mono:'#EFECE4',guide:'#A3B86C'},
+ paper:{bg:'#EFECE4',warp:'#141612',weft:'#4E67C8',thread:'#D96B43',word:'#141612',desc:'#5F5D52',mono:'#141612',guide:'#D96B43'},
+ acid:{bg:'#A3B86C',warp:'#141612',weft:'#141612',thread:'#D96B43',word:'#141612',desc:'#2E381B',mono:'#141612',guide:'#141612'},
+ blue:{bg:'#4E67C8',warp:'#A3B86C',weft:'#EFECE4',thread:'#D99B38',word:'#EFECE4',desc:'#C9D0FF',mono:'#EFECE4',guide:'#A3B86C'},
+ signal:{bg:'#D96B43',warp:'#141612',weft:'#EFECE4',thread:'#A3B86C',word:'#141612',desc:'#4A1F10',mono:'#141612',guide:'#141612'}
 };
 var LOCKNAMES={horizontal:'assinatura horizontal',stacked:'assinatura empilhada',symbol:'símbolo',word:'wordmark'};
 var LAB_DEFAULT={lockup:'horizontal',bg:'ink',scale:100,weight:10,mono:false,desc:true,grid:false,space:false,anim:true,tex:true,bgFile:false};
@@ -610,10 +610,10 @@ function buildThreads(){
  for(j=0;j<nh;j++){threadsH.push({p:j*spacing,idx:j})}
 }
 function threadStyle(idx){
- if(idx%9===4)return{c:'204,255,0',a:.15};
- if(idx%13===7)return{c:'255,77,0',a:.12};
- if(idx%11===6)return{c:'124,144,255',a:.13};
- return{c:'237,232,220',a:.075};
+ if(idx%9===4)return{c:'163,184,108',a:.15};
+ if(idx%13===7)return{c:'217,107,67',a:.12};
+ if(idx%11===6)return{c:'133,153,224',a:.13};
+ return{c:'239,236,228',a:.075};
 }
 function displace(px,py,axis,t,idx,now){
  var d=Math.sin(t*.8+(axis==='v'?py:px)*.012+idx*.7)*2.2;
