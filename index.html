@@ -1,0 +1,787 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TRAMA — Ateliê de Software · linha popular</title>
+<meta name="description" content="TRAMA, ateliê de software: sites, sistemas e automações sob medida a partir de R$ 490, em 12x sem juros. Preço fechado, código seu, 7 dias de garantia.">
+<meta name="theme-color" content="#0D0F0A">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230D0F0A'/%3E%3Cg fill='%23EDE8DC'%3E%3Crect x='8' y='8' width='48' height='10'/%3E%3Crect x='8' y='27' width='48' height='10'/%3E%3Crect x='8' y='46' width='48' height='10'/%3E%3C/g%3E%3Cg fill='%23CCFF00'%3E%3Crect x='8' y='8' width='10' height='19'/%3E%3Crect x='8' y='37' width='10' height='19'/%3E%3Crect x='27' y='18' width='10' height='28'/%3E%3Crect x='46' y='8' width='10' height='19'/%3E%3Crect x='46' y='37' width='10' height='19'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="https://cdn.jsdelivr.net/fontsource/fonts/syne@latest/latin-800-normal.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="https://cdn.jsdelivr.net/fontsource/fonts/space-grotesk@latest/latin-400-normal.woff2">
+<link rel="stylesheet" href="./styles/main.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<symbol id="brandMark" viewBox="0 0 64 64">
+<rect class="bm-weft" x="8" y="8" width="48" height="10"/><rect class="bm-weft" x="8" y="27" width="48" height="10"/><rect class="bm-weft" x="8" y="46" width="48" height="10"/>
+<rect class="bm-warp" x="8" y="8" width="10" height="19"/><rect class="bm-warp" x="8" y="37" width="10" height="19"/>
+<rect class="bm-warp" x="27" y="18" width="10" height="28"/>
+<rect class="bm-warp" x="46" y="8" width="10" height="19"/><rect class="bm-warp" x="46" y="37" width="10" height="19"/>
+<path class="bm-thread" d="M53 32C58 32 60 26 59 18" stroke-width="5" stroke-linecap="round"/>
+<circle class="bm-eye" cx="59" cy="13.4" r="3.4" stroke-width="2.4"/>
+</symbol>
+<symbol id="brandWord" viewBox="0 0 270 48"><path fill="currentColor" d="M0 0H42V10H26V48H16V10H0Z M52 0H62V48H52Z M62 0H84V10H62Z M84 0L94 10V30H84Z M62 20H84V30H62Z M74 30H84L96 48H83Z M120 0H130L118 48H106Z M126 0H136L150 48H138Z M112 28H144V38H112Z M160 0H170V48H160Z M206 0H216V48H206Z M170 0H180L193 30H183Z M196 0H206L193 30H183Z M240 0H250L238 48H226Z M246 0H256L270 48H258Z M232 28H264V38H232Z"/></symbol>
+<symbol id="i-spark" viewBox="0 0 16 16"><path fill="currentColor" d="M8 0l1.7 6.3L16 8l-6.3 1.7L8 16l-1.7-6.3L0 8l6.3-1.7z"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 16 16"><path fill="none" stroke="currentColor" stroke-width="2" d="M2 8h11M9 3.5L13.5 8 9 12.5"/></symbol>
+<symbol id="i-up" viewBox="0 0 16 16"><path fill="none" stroke="currentColor" stroke-width="2" d="M3.5 12.5l9-9M5 3h7.5v7.5"/></symbol>
+<symbol id="i-plus" viewBox="0 0 16 16"><path fill="none" stroke="currentColor" stroke-width="2" d="M8 2v12M2 8h12"/></symbol>
+<symbol id="i-x" viewBox="0 0 16 16"><path fill="none" stroke="currentColor" stroke-width="2" d="M3 3l10 10M13 3L3 13"/></symbol>
+<symbol id="i-copy" viewBox="0 0 16 16"><rect x="5" y="5" width="9" height="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" d="M11 5V2H2v9h3"/></symbol>
+<symbol id="i-chat" viewBox="0 0 16 16"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M2 2h12v9H7l-3.5 3v-3H2z"/></symbol>
+<symbol id="i-mail" viewBox="0 0 16 16"><rect x="1.5" y="3" width="13" height="10" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" d="M2 4l6 5 6-5"/></symbol>
+<symbol id="i-scissors" viewBox="0 0 16 16"><circle cx="3.2" cy="4" r="2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="3.2" cy="12" r="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path fill="none" stroke="currentColor" stroke-width="1.6" d="M5 5.2L14.5 12M5 10.8L14.5 4"/></symbol>
+<symbol id="i-reset" viewBox="0 0 16 16"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M13.5 8a5.5 5.5 0 11-1.6-3.9M13.5 1.5v3h-3"/></symbol>
+<symbol id="i-dice" viewBox="0 0 16 16"><rect x="1.5" y="1.5" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="5.3" cy="5.3" r="1.2" fill="currentColor"/><circle cx="10.7" cy="10.7" r="1.2" fill="currentColor"/><circle cx="10.7" cy="5.3" r="1.2" fill="currentColor"/><circle cx="5.3" cy="10.7" r="1.2" fill="currentColor"/></symbol>
+<symbol id="i-monitor" viewBox="0 0 20 20"><rect x="2" y="3" width="16" height="11" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" d="M7 17h6M10 14v3"/></symbol>
+<symbol id="i-phone" viewBox="0 0 20 20"><rect x="6" y="2" width="8" height="16" fill="none" stroke="currentColor" stroke-width="1.8"/><path stroke="currentColor" stroke-width="1.8" d="M8.5 15.5h3"/></symbol>
+<symbol id="i-plug" viewBox="0 0 20 20"><circle cx="4.5" cy="10" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="15.5" cy="10" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path stroke="currentColor" stroke-width="1.8" d="M7 10h6"/></symbol>
+<symbol id="i-bolt" viewBox="0 0 20 20"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M11 2L4 11h5l-1 7 8-10h-5z"/></symbol>
+<symbol id="i-shield" viewBox="0 0 20 20"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M10 2l7 2.5v5c0 4.5-3 7.5-7 8.5-4-1-7-4-7-8.5v-5z"/><path fill="none" stroke="currentColor" stroke-width="1.8" d="M6.5 10l2.5 2.5 4.5-5"/></symbol>
+<symbol id="i-lock" viewBox="0 0 20 20"><rect x="4" y="9" width="12" height="8" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" d="M6.5 9V6.5a3.5 3.5 0 017 0V9"/></symbol>
+<symbol id="i-tag" viewBox="0 0 20 20"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M2 2h7l9 9-7 7-9-9z"/><circle cx="6.5" cy="6.5" r="1.6" fill="currentColor"/></symbol>
+</defs>
+</svg>
+
+<div class="grain" aria-hidden="true"></div>
+<div class="chx" aria-hidden="true"></div><div class="chy" aria-hidden="true"></div><div class="chlab mono" aria-hidden="true">x:0000 y:0000</div>
+
+<header id="siteHeader">
+ <div class="head-in">
+  <a class="logo" href="#topo" aria-label="TRAMA, ateliê de software — voltar ao topo">
+   <svg class="logo-mark" aria-hidden="true"><use href="#brandMark"/></svg>
+   <svg class="logo-word" viewBox="0 0 270 48" role="img" aria-label="TRAMA"><use href="#brandWord"/></svg>
+   <b class="pop">POP</b>
+  </a>
+  <nav class="desk" aria-label="Navegação principal">
+   <a href="#precos" data-nav="precos"><b>01</b>Preços</a>
+   <a href="#como" data-nav="como"><b>02</b>Método</a>
+   <a href="#monte" data-nav="monte"><b>03</b>Monte</a>
+   <a href="#clientes" data-nav="clientes"><b>04</b>Clientes</a>
+   <a href="#marca" data-nav="marca"><b>05</b>Marca</a>
+   <a href="#contato" data-nav="contato"><b>06</b>Contato</a>
+  </nav>
+  <a class="btn sm head-cta" href="#precos">Ver preços<svg class="ic"><use href="#i-arrow"/></svg></a>
+  <button class="burger" id="burgerBtn" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span></button>
+ </div>
+ <div class="tape" aria-hidden="true"><div class="tape-fill" id="tapeFill"></div><span class="tape-pct" id="tapePct">0%</span></div>
+</header>
+
+<div class="mmenu" id="mobileMenu" aria-hidden="true">
+ <a class="big" href="#precos" style="transition-delay:.05s"><b>01</b>Preços</a>
+ <a class="big" href="#como" style="transition-delay:.1s"><b>02</b>Método</a>
+ <a class="big" href="#monte" style="transition-delay:.15s"><b>03</b>Monte</a>
+ <a class="big" href="#clientes" style="transition-delay:.2s"><b>04</b>Clientes</a>
+ <a class="big" href="#marca" style="transition-delay:.25s"><b>05</b>Marca</a>
+ <a class="big" href="#contato" style="transition-delay:.3s"><b>06</b>Contato</a>
+ <div class="mmenu-foot"><svg aria-hidden="true"><use href="#brandMark"/></svg><span>SÃO PAULO — BR</span><span data-clock>--:--:--</span></div>
+</div>
+
+<main>
+<!-- ================= HERO ================= -->
+<section class="hero" id="topo">
+ <canvas id="heroCanvas" aria-hidden="true"></canvas>
+ <div class="wrap">
+  <div class="hero-meta fade-up">
+   <span>Trama · ateliê de software — linha popular — desde 2019</span>
+   <span><i class="dot"></i>Oficina aberta · <span data-clock>--:--:--</span> BRT</span>
+  </div>
+  <div class="hl-wrap">
+   <div class="measure-x fade-up d1"><i>LARGURA = 100% DO SEU SONHO</i></div>
+   <h1>
+    <span class="hline"><span class="h-outline">SOB MEDIDA,</span></span>
+    <span class="hline"><span>SEM SUSTO<svg class="ic h-spark" aria-hidden="true"><use href="#i-spark"/></svg></span></span>
+   </h1>
+   <div class="measure-y fade-up d2" aria-hidden="true"><i>ALTURA = CABE NO BOLSO</i></div>
+  </div>
+  <div class="hero-grid">
+   <div class="fade-up d2">
+    <p class="hero-sub">A mesma oficina, a mesma agulha — agora com uma <b>linha popular</b>: site pro seu corre, agenda online, robô de planilha. A partir de <b class="pr">R$ 490</b>, em <b class="pr">12x sem juros</b>. Tecnologia boa não pode ser luxo.</p>
+    <div class="hero-ctas">
+     <a class="btn" href="#precos">Ver os preços<svg class="ic"><use href="#i-arrow"/></svg></a>
+     <a class="btn ghost" href="#monte">Montar minha peça<svg class="ic"><use href="#i-up"/></svg></a>
+    </div>
+    <p class="hero-note"><em>→</em> preço fechado antes de começar · 7 dias de garantia · código 100% seu</p>
+   </div>
+   <div class="hero-right fade-up d3">
+    <div class="hero-tag">
+     <span class="hole" aria-hidden="true"></span>
+     <small>a partir de</small>
+     <b>R$ 490</b>
+     <span class="prc">12x de R$ 40,83</span>
+     <svg class="tag-mark on-paper" aria-hidden="true"><use href="#brandMark"/></svg>
+    </div>
+    <div class="stamp" aria-hidden="true">
+     <svg class="ring" viewBox="0 0 132 132">
+      <defs><path id="stampPath" d="M66 12a54 54 0 110 108 54 54 0 010-108"/></defs>
+      <text style="font-family:'Space Mono',monospace;font-size:10.5px;letter-spacing:2.6px" fill="#EDE8DC"><textPath href="#stampPath">ATELIÊ DE SOFTWARE • FEITO À MÃO • TRAMA •</textPath></text>
+     </svg>
+     <span class="core"><svg><use href="#brandMark"/></svg></span>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="scroll-hint fade-up d3">ROLE PARA VER O PREÇO</div>
+</section>
+
+<div class="ticker" aria-hidden="true">
+ <div class="tick-track">
+  <div class="tick-set">
+   <span>Preço fechado</span><svg class="ic"><use href="#i-spark"/></svg><span>12x sem juros</span><svg class="ic"><use href="#i-spark"/></svg><span>Sem mensalidade escondida</span><svg class="ic"><use href="#i-spark"/></svg><span>Código 100% seu</span><svg class="ic"><use href="#i-spark"/></svg><span>7 dias de garantia</span><svg class="ic"><use href="#i-spark"/></svg><span>Entrega em dias, não meses</span><svg class="ic"><use href="#i-spark"/></svg>
+  </div>
+  <div class="tick-set">
+   <span>Preço fechado</span><svg class="ic"><use href="#i-spark"/></svg><span>12x sem juros</span><svg class="ic"><use href="#i-spark"/></svg><span>Sem mensalidade escondida</span><svg class="ic"><use href="#i-spark"/></svg><span>Código 100% seu</span><svg class="ic"><use href="#i-spark"/></svg><span>7 dias de garantia</span><svg class="ic"><use href="#i-spark"/></svg><span>Entrega em dias, não meses</span><svg class="ic"><use href="#i-spark"/></svg>
+  </div>
+ </div>
+</div>
+
+<div class="stats">
+ <div class="wrap">
+  <div class="stat" data-reveal><b><em>R$</em><span data-count="490">0</span></b><span>a nossa menor peça</span></div>
+  <div class="stat" data-reveal style="--d:80ms"><b><span data-count="12">0</span><em>x</em></b><span>sem juros, de verdade</span></div>
+  <div class="stat zero" data-reveal style="--d:160ms"><b><em>R$</em><span data-count="0">0</span></b><span>de taxa escondida</span></div>
+  <div class="stat" data-reveal style="--d:240ms"><b><span data-count="7">0</span><em>dias</em></b><span>de garantia total</span></div>
+ </div>
+</div>
+
+<!-- ================= PREÇOS ================= -->
+<section class="sec paper" id="precos">
+ <div class="wrap">
+  <div class="sec-head" data-reveal><span class="l"><svg class="ic"><use href="#i-spark"/></svg>( 01 ) — Tabela honesta</span><span class="r">fl. 01 / quanto custa, tá na mesa</span></div>
+  <h2 data-reveal>Quanto custa?<br>Tá na etiqueta.</h2>
+  <p class="sec-intro" data-reveal>Nada de "solicite orçamento" e três reuniões pra saber o preço. Quatro peças com valor à vista, parcelado e prazo. Mexa no seu teto mensal e veja o que cabe no bolso.</p>
+
+  <div class="matcher" data-reveal>
+   <span class="m-label">Quanto cabe no seu bolso por mês?</span>
+   <input type="range" id="budgetRange" min="20" max="600" step="10" value="150" aria-label="Seu teto de pagamento por mês, em reais">
+   <output class="m-out" id="budgetOut" for="budgetRange">R$ 150/mês</output>
+   <span class="m-help" id="budgetHelp" aria-live="polite">Com esse teto, <b>3 de 5</b> peças cabem no bolso.</span>
+  </div>
+
+  <div class="tags-grid">
+   <div class="tag-wrap" data-reveal>
+    <svg class="tag-string" viewBox="0 0 40 30" aria-hidden="true"><path d="M10 28 C12 14 26 16 32 2" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="4 3"/></svg>
+    <article class="tag-card" data-price="24.17">
+     <span class="tag-hole" aria-hidden="true"></span>
+     <h3 class="tag-name">Retalho</h3>
+     <p class="tag-desc">Aquela planilha que rouba sua tarde, virando robô. Uma automação avulsa, direta ao ponto.</p>
+     <div class="tag-price"><b>R$ 290</b><small>à vista</small></div>
+     <span class="tag-parcel">ou 12x de R$ 24,17</span>
+     <div class="tag-time">pronto em ~3 dias</div>
+     <span class="tag-stamp" data-stamp>CABE NO BOLSO</span>
+     <ul class="tag-inc">
+      <li><svg class="ic"><use href="#i-spark"/></svg>1 rotina automatizada</li>
+      <li><svg class="ic"><use href="#i-spark"/></svg>Avisos no seu WhatsApp</li>
+      <li><svg class="ic"><use href="#i-spark"/></svg>30 dias de ajuste fino</li>
+     </ul>
+     <div class="tag-bar" aria-hidden="true"></div>
+     <div class="tag-sku"><svg class="on-paper" aria-hidden="true"><use href="#brandMark"/></svg>TRM-POP-001</div>
+     <button class="btn dark sm tag-cta" type="button" data-pick="retalho">Quero essa peça<svg class="ic"><use href="#i-arrow"/></svg></button>
+    </article>
+   </div>
+
+   <div class="tag-wrap" data-reveal style="--d:80ms">
+    <span class="tag-badge">A MAIS PEDIDA</span>
+    <svg class="tag-string" viewBox="0 0 40 30" aria-hidden="true"><path d="M10 28 C12 14 26 16 32 2" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="4 3"/></svg>
+    <article class="tag-card" data-price="40.83">
+     <span class="tag-hole" aria-hidden="true"></span>
+     <h3 class="tag-name">Primeiro Ponto</h3>
+     <p class="tag-desc">Seu negócio com endereço na internet: site profissional que abre rápido e chama no zap.</p>
+     <div class="tag-price"><b>R$ 490</b><small>à vista</small></div>
+     <span class="tag-parcel">ou 12x de R$ 40,83</span>
+     <div class="tag-time">pronto em ~7 dias</div>
+     <span class="tag-stamp" data-stamp>CABE NO BOLSO</span>
+     <ul class="tag-inc">
+      <li><svg class="ic"><use href="#i-spark"/></svg>Até 5 seções, no seu estilo</li>
+      <li><svg class="ic"><use href="#i-spark"/></svg>Botão WhatsApp + mapa + formulário</li>
+      <li><svg class="ic"><use href="#i-spark"/></svg>Hospedagem inclusa no 1º ano</li>
+     </ul>
+     <div class="tag-bar" aria-hidden="true"></div>
+     <div class="tag-sku"><svg class="on-paper" aria-hidden="true"><use href="#brandMark"/></svg>TRM-POP-002</div>
+     <button class="btn dark sm tag-cta" type="button" data-pick="primeiro">Quero essa peça<svg class="ic"><use href="#i-arrow"/></svg></button>
+    </article>
+   </div>
+
+   <div class="tag-wrap" data-reveal style="--d:160ms">
+    <svg class="tag-string" viewBox="0 0 40 30" aria-hidden="true"><path d="M10 28 C12 14 26 16 32 2" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="4 3"/></svg>
+    <article class="tag-card" data-price="158.33">
+     <span class="tag-hole" aria-hidden="true"></span>
+     <h3 class="tag-name">Ponto Firme</h3>
+     <p class="tag-desc">Agenda online, catálogo ou pedidos: o sistema que organiza o corre sem você virar refém do caderno.</p>
+     <div class="tag-price"><b>R$ 1.900</b><small>à vista</small></div>
+     <span class="tag-parcel">ou 12x de R$ 158,33</span>
+     <div class="tag-time">pronto em ~21 dias</div>
+     <span class="tag-stamp" data-stamp>CABE NO BOLSO</span>
+     <ul class="tag-inc">
+      <li><svg class="ic"><use href="#i-spark"/></svg>Agenda, catálogo ou pedidos</li>
+      <li><svg class="ic"><use href="#i-spark"/></svg>Painel simples + lembretes no zap</li>
+      <li><svg class="ic"><use href="#i-spark"/></svg>Aula gravada pra você usar</li>
+     </ul>
+     <div class="tag-bar" aria-hidden="true"></div>
+     <div class="tag-sku"><svg class="on-paper" aria-hidden="true"><use href="#brandMark"/></svg>TRM-POP-003</div>
+     <button class="btn dark sm tag-cta" type="button" data-pick="firme">Quero essa peça<svg class="ic"><use href="#i-arrow"/></svg></button>
+    </article>
+   </div>
+
+   <div class="tag-wrap" data-reveal style="--d:240ms">
+    <svg class="tag-string" viewBox="0 0 40 30" aria-hidden="true"><path d="M10 28 C12 14 26 16 32 2" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="4 3"/></svg>
+    <article class="tag-card" data-price="408.33">
+     <span class="tag-hole" aria-hidden="true"></span>
+     <h3 class="tag-name">Peça Inteira</h3>
+     <p class="tag-desc">Sistema sob medida pro seu negócio inteiro: equipe, relatórios e integrações — sem preço de agência.</p>
+     <div class="tag-price"><b>R$ 4.900</b><small>à vista</small></div>
+     <span class="tag-parcel">ou 12x de R$ 408,33</span>
+     <div class="tag-time">pronto em ~45 dias</div>
+     <span class="tag-stamp" data-stamp>CABE NO BOLSO</span>
+     <ul class="tag-inc">
+      <li><svg class="ic"><use href="#i-spark"/></svg>Multiusuário com permissões</li>
+      <li><svg class="ic"><use href="#i-spark"/></svg>2 integrações + relatórios</li>
+      <li><svg class="ic"><use href="#i-spark"/></svg>Treinamento ao vivo da equipe</li>
+     </ul>
+     <div class="tag-bar" aria-hidden="true"></div>
+     <div class="tag-sku"><svg class="on-paper" aria-hidden="true"><use href="#brandMark"/></svg>TRM-POP-004</div>
+     <button class="btn dark sm tag-cta" type="button" data-pick="inteira">Quero essa peça<svg class="ic"><use href="#i-arrow"/></svg></button>
+    </article>
+   </div>
+  </div>
+
+  <div class="clube" data-reveal>
+   <span class="clube-stamp">SEM FIDELIDADE · CANCELA QUANDO QUISER</span>
+   <span class="tag-stamp" data-stamp data-price="49">CABE NO BOLSO</span>
+   <div class="clube-price"><small>clube da trama</small><b>R$ 49<span style="font-size:.4em">/mês</span></b></div>
+   <div>
+    <h3>Prefere assinar? Tem isso também.</h3>
+    <p>Seu site no ar, sempre atualizado, com alguém de verdade pra chamar quando algo quebrar. Sem entrada, sem multa, sem letra miúda.</p>
+    <div class="clube-feats"><i>site no ar incluso</i><i>2 alterações por mês</i><i>suporte no WhatsApp</i><i>backup todo dia</i></div>
+   </div>
+   <button class="btn" type="button" data-pick="clube">Entrar no clube<svg class="ic"><use href="#i-arrow"/></svg></button>
+  </div>
+ </div>
+</section>
+
+<!-- ================= COMO ================= -->
+<section class="sec ink" id="como">
+ <div class="wrap">
+  <div class="sec-head" data-reveal><span class="l"><svg class="ic"><use href="#i-spark"/></svg>( 02 ) — Sem mágica, com método</span><span class="r">fl. 02 / por que é barato</span></div>
+  <h2 data-reveal>Barato assim,<br>é confiável?</h2>
+  <p class="sec-intro" data-reveal>Pergunta justa. A resposta não é "cortamos qualidade" — é método. Cinco decisões que derrubam o preço sem derrubar o capricho. Toque pra abrir cada uma.</p>
+
+  <div class="why-list" data-reveal>
+   <article class="why open">
+    <button class="why-head" aria-expanded="true"><span class="why-num">/01</span><span class="why-title">A oficina tem moldes próprios</span><span class="why-plus"><svg class="ic"><use href="#i-plus"/></svg></span></button>
+    <div class="acc"><div><p class="why-body">Agenda, catálogo, pedidos, pagamentos: a gente já costurou isso dezenas de vezes e guardou os moldes. Sua peça é <b>adaptada, não reinventada</b> — você paga o ajuste ao seu corpo, não a tecelagem do zero.</p></div></div>
+   </article>
+   <article class="why">
+    <button class="why-head" aria-expanded="false"><span class="why-num">/02</span><span class="why-title">Escopo enxuto e fechado</span><span class="why-plus"><svg class="ic"><use href="#i-plus"/></svg></span></button>
+    <div class="acc"><div><p class="why-body">Peça popular tem começo, meio e fim no papel — uma página de contrato, não um projeto de 40 slides. <b>Sem reunião infinita</b>, sem "vamos alinhar". Esse tempo custa caro em agência; aqui, você não paga por ele.</p></div></div>
+   </article>
+   <article class="why">
+    <button class="why-head" aria-expanded="false"><span class="why-num">/03</span><span class="why-title">Fila organizada, máquina quente</span><span class="why-plus"><svg class="ic"><use href="#i-plus"/></svg></span></button>
+    <div class="acc"><div><p class="why-body">Produzimos em lote: sua peça entra numa fila com data marcada e a oficina não para entre um cliente e outro. <b>Prazo curto é fábrica cheia</b> — e fábrica cheia aceita margem menor.</p></div></div>
+   </article>
+   <article class="why">
+    <button class="why-head" aria-expanded="false"><span class="why-num">/04</span><span class="why-title">Direto com quem costura</span><span class="why-plus"><svg class="ic"><use href="#i-plus"/></svg></span></button>
+    <div class="acc"><div><p class="why-body">Sem comercial, sem gerente de conta, sem sala de reunião com café caro. Você fala <b>no WhatsApp, com a oficina</b>. Cada intermediário que não existe é desconto que existe.</p></div></div>
+   </article>
+   <article class="why">
+    <button class="why-head" aria-expanded="false"><span class="why-num">/05</span><span class="why-title">Ganhamos no volume, não na peça</span><span class="why-plus"><svg class="ic"><use href="#i-plus"/></svg></span></button>
+    <div class="acc"><div><p class="why-body">Margem pequena por peça, muitas peças por mês. É estratégia, não esmola: <b>preço baixo com conta fechada</b> — do nosso lado e do seu. Por isso o valor é público e não muda conforme a cara do cliente.</p></div></div>
+   </article>
+  </div>
+
+  <div class="cmp-scroll" data-reveal>
+   <table class="cmp">
+    <thead><tr><th>Na prática</th><th class="us">TRAMA POP</th><th>Agência tradicional</th><th>"O sobrinho que mexe"</th></tr></thead>
+    <tbody>
+     <tr><td>Peça pronta a partir de</td><td class="us"><b>R$ 490</b> · preço público</td><td>R$ 15.000+ · "depende"</td><td>Um favor que vira dívida</td></tr>
+     <tr><td>Prazo de entrega</td><td class="us"><b>3 a 45 dias</b> · com data</td><td>3 a 6 meses</td><td>"Semana que vem eu vejo"</td></tr>
+     <tr><td>Preço fechado antes</td><td class="us"><b>Sim</b> · contrato de 1 página</td><td>Aditivos no meio do caminho</td><td>Nem combinado foi</td></tr>
+     <tr><td>Código no seu nome</td><td class="us"><b>Sim</b> · desde o dia 1</td><td>Contrato à parte</td><td>"Tá no notebook dele"</td></tr>
+     <tr><td>Depois da entrega</td><td class="us"><b>Garantia 7 dias</b> + clube opcional</td><td>Contrato de suporte mensal</td><td>Vizualizou e não respondeu</td></tr>
+    </tbody>
+   </table>
+  </div>
+  <p class="cmp-note" data-reveal>* comparação com médias que vimos em 7 anos de oficina. sem citar nomes — a caridade agradece.</p>
+ </div>
+</section>
+
+<!-- ================= MONTE ================= -->
+<section class="sec paper cfg" id="monte">
+ <div class="wrap">
+  <div class="sec-head" data-reveal><span class="l"><svg class="ic"><use href="#i-spark"/></svg>( 03 ) — Ficha técnica ao vivo</span><span class="r">fl. 03 / monte sua peça</span></div>
+  <h2 data-reveal>Sua peça,<br>seu preço.</h2>
+  <p class="sec-intro" data-reveal>Mexa nas medidas e veja o preço recalcular na hora — à vista, em 12x ou com entrada. O valor que aparecer aqui é o ponto de partida do contrato, não uma isca.</p>
+  <div class="cfg-grid">
+   <div class="cfg-panel" data-reveal>
+    <div>
+     <div class="ctl-label"><span>01 / Tipo de peça</span></div>
+     <div class="type-grid" id="typeGrid">
+      <button class="type-btn on" data-type="site" type="button"><svg class="ic"><use href="#i-monitor"/></svg><b>Site</b><span>base R$ 490</span></button>
+      <button class="type-btn" data-type="sistema" type="button"><svg class="ic"><use href="#i-plug"/></svg><b>Sistema</b><span>base R$ 1.900</span></button>
+      <button class="type-btn" data-type="app" type="button"><svg class="ic"><use href="#i-phone"/></svg><b>App simples</b><span>base R$ 3.900</span></button>
+      <button class="type-btn" data-type="auto" type="button"><svg class="ic"><use href="#i-bolt"/></svg><b>Automação</b><span>base R$ 290</span></button>
+     </div>
+    </div>
+    <div>
+     <div class="ctl-label"><span>02 / <span id="modulesLabel">Seções &amp; páginas</span></span><output id="modulesOut">5</output></div>
+     <input type="range" id="cfgModules" min="1" max="20" step="1" value="5" aria-label="Quantidade de seções, telas ou rotinas">
+    </div>
+    <div>
+     <div class="ctl-label"><span>03 / Integrações (zap, pagamento, planilha…)</span><output id="integOut">1</output></div>
+     <input type="range" id="cfgInteg" min="0" max="6" step="1" value="1" aria-label="Integrações externas">
+    </div>
+    <div>
+     <div class="ctl-label"><span>04 / Ritmo de entrega</span></div>
+     <div class="seg3">
+      <input type="radio" name="ritmo" id="urg0" value="0" checked><label for="urg0">Padrão<small>preço normal</small></label>
+      <input type="radio" name="ritmo" id="urg1" value="1"><label for="urg1">Com pressa<small>+25% · ~40% mais rápido</small></label>
+      <input type="radio" name="ritmo" id="urg2" value="2"><label for="urg2">Pra ontem<small>+50% · ~70% mais rápido</small></label>
+     </div>
+    </div>
+    <div>
+     <div class="ctl-label"><span>05 / Acabamentos</span></div>
+     <div class="tgl-list">
+      <label class="tgl"><input type="checkbox" id="tglLogo"><span class="tgl-box"></span><span class="tgl-txt">Logo &amp; identidade<small>+ R$ 190 · sua cara, do zero</small></span></label>
+      <label class="tgl"><input type="checkbox" id="tglTextos"><span class="tgl-box"></span><span class="tgl-txt">Textos prontos<small>+ R$ 120 · a gente escreve</small></span></label>
+      <label class="tgl"><input type="checkbox" id="tglDominio" checked><span class="tgl-box"></span><span class="tgl-txt">Domínio + e-mail 1 ano<small>+ R$ 90 · .com.br seu</small></span></label>
+      <label class="tgl"><input type="checkbox" id="tglAula"><span class="tgl-box"></span><span class="tgl-txt">Aula em vídeo<small>+ R$ 80 · gravada, sua pra sempre</small></span></label>
+     </div>
+    </div>
+    <div>
+     <div class="ctl-label"><span>06 / Como você prefere pagar</span></div>
+     <div class="seg3">
+      <input type="radio" name="pagamento" id="pay0" value="0"><label for="pay0">À vista<small>5% de desconto</small></label>
+      <input type="radio" name="pagamento" id="pay1" value="1" checked><label for="pay1">12x sem juros<small>no cartão</small></label>
+      <input type="radio" name="pagamento" id="pay2" value="2"><label for="pay2">Entrada + 10x<small>30% pra começar</small></label>
+     </div>
+    </div>
+    <div class="cfg-aux">
+     <button class="txt-btn" id="cfgReset" type="button"><svg class="ic"><use href="#i-reset"/></svg>Zerar medidas</button>
+     <button class="txt-btn" id="cfgRandom" type="button"><svg class="ic"><use href="#i-dice"/></svg>Sortear uma peça</button>
+    </div>
+   </div>
+
+   <aside class="ticket" data-reveal style="--d:120ms" aria-live="polite">
+    <div class="tk-head"><b><svg class="on-paper" aria-hidden="true"><use href="#brandMark"/></svg>Ficha técnica</b><span id="tkProto">Nº POP-26-0000</span></div>
+    <div class="tk-type">peça: <b id="tkType">Site</b> · ritmo: <b id="tkRitmo">Padrão</b></div>
+    <div class="tk-lines" id="tkLines"></div>
+    <div class="tk-sum"><span>total da peça</span><span id="tkTotal">R$ 1.120</span></div>
+    <div class="tk-pay">
+     <small id="tkPayLabel">no cartão, sem juros</small>
+     <div class="tk-pay-big" id="tkPayBig">12x de R$ 93,33</div>
+     <div class="tk-pay-sub" id="tkPaySub">total R$ 1.120 · sem entrada</div>
+    </div>
+    <div class="tk-chips">
+     <span class="chip hot" id="tkDays">pronto em ~11 dias</span>
+     <span class="chip">fila: entra em até 3 dias</span>
+    </div>
+    <p class="tk-disc">* preço fechado por escrito antes de começar. <b>7 dias de garantia:</b> não gostou, devolvemos o sinal. se o escopo crescer, avisamos antes — nunca depois.</p>
+    <div class="tk-actions">
+     <button class="btn dark" id="cfgCopy" type="button"><svg class="ic"><use href="#i-copy"/></svg>Copiar ficha</button>
+     <a class="btn dark" id="cfgWhats" href="https://wa.me/5511999999999" target="_blank" rel="noopener"><svg class="ic"><use href="#i-chat"/></svg>WhatsApp</a>
+    </div>
+    <button class="btn wide tk-send" id="cfgToContact" type="button">Levar para o contato<svg class="ic"><use href="#i-arrow"/></svg></button>
+   </aside>
+  </div>
+ </div>
+</section>
+
+<!-- ================= PROCESSO ================= -->
+<section class="sec ink proc" id="processo">
+ <div class="wrap">
+  <div class="sec-head" data-reveal><span class="l"><svg class="ic"><use href="#i-spark"/></svg>( 04 ) — Como funciona</span><span class="r">fl. 04 / do oi ao no-ar</span></div>
+  <h2 data-reveal>Quatro passos.<br>Zero enrolação.</h2>
+  <p class="sec-intro" data-reveal>Sem cadastro em plataforma, sem proposta de 30 páginas. Do primeiro "oi" à peça no ar, tudo pelo WhatsApp e um link de demonstração.</p>
+  <div class="proc-grid">
+   <div class="proc-sticky" data-reveal>
+    <div class="proc-idx" id="procIdx">01</div>
+    <div class="proc-total">/ 04 PASSOS</div>
+    <div class="proc-label" id="procLabel">Escolher</div>
+    <div class="proc-stitches" id="procStitches"><i class="on"></i><i></i><i></i><i></i></div>
+    <p class="proc-note">conversa de 10 minutos, não 3 reuniões<br>contrato de 1 página, em português<br>link de demo atualizado toda semana</p>
+   </div>
+   <div class="proc-steps">
+    <div class="step active" data-step="0" data-reveal>
+     <span class="step-code">Passo 01<br>hoje</span>
+     <div><h3>Escolher</h3><p>Manda um oi no WhatsApp ou monta a peça aqui no site. A gente responde em até 1 dia útil com uma conversa de 10 minutos pra entender o seu corre.</p><span class="step-out"><svg class="ic"><use href="#i-arrow"/></svg>conversa rápida, sem compromisso</span></div>
+    </div>
+    <div class="step" data-step="1" data-reveal>
+     <span class="step-code">Passo 02<br>dia 1–3</span>
+     <div><h3>Sinal</h3><p>Preço fechado por escrito: o que entra, o que não entra, quando fica pronto. Você paga 30% de sinal pra entrar na fila — ou parcela tudo em 12x sem juros no cartão.</p><span class="step-out"><svg class="ic"><use href="#i-arrow"/></svg>contrato de 1 página + data marcada</span></div>
+    </div>
+    <div class="step" data-step="2" data-reveal>
+     <span class="step-code">Passo 03<br>produção</span>
+     <div><h3>Acompanhar</h3><p>Você recebe um link de demonstração que atualiza toda semana. Comenta pelo zap, a gente ajusta. Nada de sumir e aparecer só no final com surpresa.</p><span class="step-out"><svg class="ic"><use href="#i-arrow"/></svg>link de demo + ajustes semanais</span></div>
+    </div>
+    <div class="step" data-step="3" data-reveal>
+     <span class="step-code">Passo 04<br>entrega</span>
+     <div><h3>Receber</h3><p>Peça no ar, código no seu nome, aula gravada de como usar. Você tem 7 dias pra pedir qualquer ajuste — ou devolver e receber o sinal de volta, sem pergunta torta.</p><span class="step-out"><svg class="ic"><use href="#i-arrow"/></svg>no ar + garantia de 7 dias</span></div>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- ================= CLIENTES ================= -->
+<section class="sec paper" id="clientes">
+ <div class="wrap">
+  <div class="sec-head" data-reveal><span class="l"><svg class="ic"><use href="#i-spark"/></svg>( 05 ) — Gente de verdade</span><span class="r">fl. 05 / peças em uso</span></div>
+  <h2 data-reveal>Quem já<br>vestiu</h2>
+  <p class="sec-intro" data-reveal>Nada de logo de multinacional: gente de bairro, corre de verdade, resultado contado em tempo e dinheiro. Toque pra ler a história completa.</p>
+  <div class="cases-grid">
+   <button class="case" data-case="marli" data-reveal style="--ca:#CCFF00" type="button">
+    <div class="case-cover">
+     <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <defs><pattern id="pw1" width="46" height="46" patternUnits="userSpaceOnUse"><rect x="6" y="6" width="34" height="34" fill="none" stroke="#CCFF00" stroke-width="1.4" opacity=".5"/><rect x="12" y="14" width="22" height="4" fill="#CCFF00" opacity=".8"/></pattern></defs>
+      <rect width="640" height="360" fill="#151810"/><rect width="640" height="360" fill="url(#pw1)"/>
+      <circle cx="500" cy="150" r="70" fill="none" stroke="#EDE8DC" stroke-width="2.5"/>
+      <path d="M500 105v45l30 22" stroke="#FF4D00" stroke-width="3" fill="none"/>
+     </svg>
+     <span class="case-idx">PEÇA Nº 058 — SALÃO</span>
+    </div>
+    <div class="case-info">
+     <h3>Salão da Marli<svg class="ic"><use href="#i-up"/></svg></h3>
+     <p class="case-sector">Beleza · agenda online + lembretes</p>
+     <span class="case-price">pagou R$ 1.900 · 12x</span>
+     <div class="case-metrics"><i><b>-6h</b>/semana no zap</i><i><b>+38</b> clientes/mês</i><i><b>21</b> dias</i></div>
+    </div>
+   </button>
+   <button class="case" data-case="ze" data-reveal style="--ca:#FF4D00;--d:100ms" type="button">
+    <div class="case-cover">
+     <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <defs><pattern id="pw2" width="52" height="30" patternUnits="userSpaceOnUse"><path d="M0 15l26 -10 26 10" stroke="#FF4D00" stroke-width="2" fill="none" opacity=".7"/><path d="M0 30l26 -10 26 10" stroke="#EDE8DC" stroke-width="1.1" fill="none" opacity=".3"/></pattern></defs>
+      <rect width="640" height="360" fill="#151810"/><rect width="640" height="360" fill="url(#pw2)"/>
+      <path d="M60 300 L180 220 L300 250 L430 140 L560 170" stroke="#CCFF00" stroke-width="3" fill="none"/>
+      <circle cx="560" cy="170" r="9" fill="#CCFF00"/>
+     </svg>
+     <span class="case-idx">PEÇA Nº 062 — HORTIFRUTI</span>
+    </div>
+    <div class="case-info">
+     <h3>Hortifruti do Zé<svg class="ic"><use href="#i-up"/></svg></h3>
+     <p class="case-sector">Comércio · catálogo + pedidos no zap</p>
+     <span class="case-price">pagou R$ 790 · à vista</span>
+     <div class="case-metrics"><i><b>+31%</b> vendas no bairro</i><i><b>9</b> dias no ar</i></div>
+    </div>
+   </button>
+   <button class="case" data-case="ana" data-reveal style="--ca:#7C90FF;--d:200ms" type="button">
+    <div class="case-cover">
+     <svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <defs><pattern id="pw3" width="60" height="60" patternUnits="userSpaceOnUse"><circle cx="30" cy="30" r="22" fill="none" stroke="#7C90FF" stroke-width="1.4" opacity=".55"/><circle cx="30" cy="30" r="4" fill="#EDE8DC" opacity=".6"/></pattern></defs>
+      <rect width="640" height="360" fill="#151810"/><rect width="640" height="360" fill="url(#pw3)"/>
+      <rect x="420" y="70" width="120" height="220" rx="14" fill="none" stroke="#CCFF00" stroke-width="3"/>
+      <path d="M445 130h70M445 165h70M445 200h45" stroke="#EDE8DC" stroke-width="3" opacity=".7"/>
+     </svg>
+     <span class="case-idx">PEÇA Nº 067 — PERSONAL</span>
+    </div>
+    <div class="case-info">
+     <h3>Studio Ana Personal<svg class="ic"><use href="#i-up"/></svg></h3>
+     <p class="case-sector">Saúde · app de treinos dos alunos</p>
+     <span class="case-price">pagou R$ 3.900 · 12x</span>
+     <div class="case-metrics"><i><b>62</b> alunos no app</i><i><b>0</b> falta sem aviso</i><i><b>35</b> dias</i></div>
+    </div>
+   </button>
+  </div>
+ </div>
+</section>
+
+<!-- ================= MANIFESTO ================= -->
+<section class="mani" id="manifesto">
+ <svg class="spark-bg" viewBox="0 0 64 64" aria-hidden="true"><use href="#brandMark"/></svg>
+ <div class="wrap">
+  <div class="mani-k"><svg class="ic"><use href="#i-spark"/></svg>( 06 ) — Manifesto popular · fl. 06</div>
+  <p class="mani-text" id="maniText">Tecnologia boa não pode ser luxo. Quem trabalha duro merece sistema que trabalha junto — sem sócio investidor, sem projeto mínimo de trinta mil. A gente baixou o preço, não o capricho.</p>
+  <p class="mani-sig"><svg class="on-acid" aria-hidden="true"><use href="#brandMark"/></svg>a oficina Trama, linha popular</p>
+ </div>
+</section>
+
+<!-- ================= GARANTIA ================= -->
+<div class="guar">
+ <div class="wrap">
+  <div class="g-item g-ok" data-reveal>
+   <span class="g-ic"><svg class="ic"><use href="#i-shield"/></svg></span>
+   <h3>7 dias de garantia</h3>
+   <p>Não gostou da peça pronta? Devolvemos o sinal integral em até 7 dias. Sem formulário de cancelamento, sem pergunta torta, sem ressentimento.</p>
+  </div>
+  <div class="g-item g-acid" data-reveal style="--d:100ms">
+   <span class="g-ic"><svg class="ic"><use href="#i-tag"/></svg></span>
+   <h3>Preço fechado</h3>
+   <p>O combinado não sai caro: escopo e valor assinados antes do primeiro ponto. Se o pedido crescer, a gente avisa antes — nunca na fatura.</p>
+  </div>
+  <div class="g-item g-blue" data-reveal style="--d:200ms">
+   <span class="g-ic"><svg class="ic"><use href="#i-lock"/></svg></span>
+   <h3>Código 100% seu</h3>
+   <p>Repositório e domínio no seu nome desde o dia 1. Se um dia quiser sair, leva tudo: código, dados e manual. Refém, nunca.</p>
+  </div>
+ </div>
+</div>
+
+<!-- ================= MARCA ================= -->
+<section class="sec paper cfg" id="marca">
+ <div class="wrap">
+  <div class="sec-head" data-reveal><span class="l"><svg class="ic"><use href="#i-spark"/></svg>( 07 ) — Manual da marca</span><span class="r">fl. 07 / a marca da oficina</span></div>
+  <h2 data-reveal>A marca,<br>fio a fio.</h2>
+  <p class="sec-intro" data-reveal>Três fios verticais, três horizontais, cruzados como tecido — e um fio laranja que escapa da grade com o olho da agulha na ponta. As letras nascem da mesma espessura de fio. Mexa à vontade e leve o arquivo.</p>
+
+  <div class="lab">
+   <div class="lab-stage-wrap" data-reveal>
+    <div class="lab-stage tex" id="labStage"><div class="lab-svg" id="labSvg"></div></div>
+    <div class="lab-meta"><span id="labSize">287 × 94</span><span id="labName">assinatura horizontal</span></div>
+   </div>
+   <div class="lab-panel" data-reveal style="--d:100ms">
+    <div>
+     <div class="ctl-label"><span>01 / Versão</span></div>
+     <div class="seg4">
+      <input type="radio" name="lockup" id="lk0" value="horizontal" checked><label for="lk0">Horizontal</label>
+      <input type="radio" name="lockup" id="lk1" value="stacked"><label for="lk1">Empilhada</label>
+      <input type="radio" name="lockup" id="lk2" value="symbol"><label for="lk2">Símbolo</label>
+      <input type="radio" name="lockup" id="lk3" value="word"><label for="lk3">Wordmark</label>
+     </div>
+    </div>
+    <div>
+     <div class="ctl-label"><span>02 / Fundo &amp; cor</span></div>
+     <div class="sw-row" id="swRow">
+      <button class="sw on" type="button" data-bg="ink" style="--sw:#0D0F0A" aria-label="Fundo tinta"></button>
+      <button class="sw" type="button" data-bg="paper" style="--sw:#EDE8DC" aria-label="Fundo papel"></button>
+      <button class="sw" type="button" data-bg="acid" style="--sw:#CCFF00" aria-label="Fundo ácido"></button>
+      <button class="sw" type="button" data-bg="blue" style="--sw:#3D5BFF" aria-label="Fundo azul"></button>
+      <button class="sw" type="button" data-bg="signal" style="--sw:#FF4D00" aria-label="Fundo sinal"></button>
+     </div>
+    </div>
+    <div>
+     <div class="ctl-label"><span>03 / Escala</span><output id="scaleOut">100%</output></div>
+     <input type="range" id="labScale" min="50" max="150" step="5" value="100" aria-label="Escala da marca na prancheta">
+    </div>
+    <div>
+     <div class="ctl-label"><span>04 / Peso do fio</span><output id="weightOut">10</output></div>
+     <input type="range" id="labWeight" min="7" max="13" step="1" value="10" aria-label="Espessura do fio da trama">
+    </div>
+    <div class="tgl-list">
+     <label class="tgl"><input type="checkbox" id="labMono"><span class="tgl-box"></span><span class="tgl-txt">Monocromático<small>uma cor só</small></span></label>
+     <label class="tgl"><input type="checkbox" id="labDesc" checked><span class="tgl-box"></span><span class="tgl-txt">Descritor<small>ateliê de software</small></span></label>
+     <label class="tgl"><input type="checkbox" id="labGrid"><span class="tgl-box"></span><span class="tgl-txt">Grade<small>construção</small></span></label>
+     <label class="tgl"><input type="checkbox" id="labSpace"><span class="tgl-box"></span><span class="tgl-txt">Respiro<small>área mínima</small></span></label>
+     <label class="tgl"><input type="checkbox" id="labAnim" checked><span class="tgl-box"></span><span class="tgl-txt">Fio vivo<small>animação</small></span></label>
+     <label class="tgl"><input type="checkbox" id="labTex" checked><span class="tgl-box"></span><span class="tgl-txt">Textura<small>grão no fundo</small></span></label>
+     <label class="tgl"><input type="checkbox" id="labBg"><span class="tgl-box"></span><span class="tgl-txt">Fundo no arquivo<small>senão, transparente</small></span></label>
+    </div>
+    <div class="cfg-aux">
+     <button class="txt-btn" id="labReset" type="button"><svg class="ic"><use href="#i-reset"/></svg>Padrão da casa</button>
+    </div>
+    <div class="tk-actions">
+     <button class="btn dark" id="labCopy" type="button"><svg class="ic"><use href="#i-copy"/></svg>Copiar SVG</button>
+     <button class="btn dark" id="labSvgDl" type="button"><svg class="ic"><use href="#i-arrow"/></svg>Baixar SVG</button>
+    </div>
+    <button class="btn wide" id="labPngDl" type="button">Baixar PNG 1600px<svg class="ic"><use href="#i-arrow"/></svg></button>
+   </div>
+  </div>
+
+  <div class="code-wrap" data-reveal>
+   <div class="code-head"><span>svg atual · pronto pra colar</span><span id="codeBytes">0 bytes</span></div>
+   <pre class="code-box" id="codeBox" tabindex="0"></pre>
+  </div>
+
+  <div class="ana-grid">
+   <div class="ana" data-reveal>
+    <svg viewBox="0 0 64 64" style="--bm-thread:rgba(237,232,220,.14)" aria-hidden="true"><use href="#brandMark"/></svg>
+    <h3>A trama</h3>
+    <p>Fios que se cruzam: tecido e código na mesma figura. Cada letra da palavra nasce da mesma espessura de fio.</p>
+   </div>
+   <div class="ana" data-reveal style="--d:90ms">
+    <svg viewBox="0 0 64 64" style="--bm-warp:rgba(237,232,220,.13);--bm-weft:rgba(237,232,220,.13)" aria-hidden="true"><use href="#brandMark"/></svg>
+    <h3>O fio que escapa</h3>
+    <p>Um fio sai da grade e não volta. É o que a gente faz todo dia: software que não cabe no molde de prateleira.</p>
+   </div>
+   <div class="ana" data-reveal style="--d:180ms">
+    <svg viewBox="42 0 24 24" style="--bm-warp:rgba(237,232,220,.13);--bm-weft:rgba(237,232,220,.13)" aria-hidden="true"><use href="#brandMark"/></svg>
+    <h3>O olho da agulha</h3>
+    <p>Na ponta do fio, o olho da agulha. A assinatura de que tem mão humana do outro lado — não esteira.</p>
+   </div>
+  </div>
+
+  <div class="spec-grid">
+   <div class="spec" data-reveal>
+    <h4>Paleta</h4>
+    <ul class="spec-colors">
+     <li><i style="background:#0D0F0A"></i>Tinta<b>#0D0F0A</b></li>
+     <li><i style="background:#EDE8DC"></i>Papel<b>#EDE8DC</b></li>
+     <li><i style="background:#CCFF00"></i>Ácido<b>#CCFF00</b></li>
+     <li><i style="background:#FF4D00"></i>Sinal<b>#FF4D00</b></li>
+     <li><i style="background:#3D5BFF"></i>Azul<b>#3D5BFF</b></li>
+     <li><i style="background:#FFB300"></i>Âmbar<b>#FFB300</b></li>
+    </ul>
+   </div>
+   <div class="spec" data-reveal style="--d:90ms">
+    <h4>Tipografia</h4>
+    <p class="sp-line"><b style="font-family:var(--fd);font-weight:800">Syne 800</b> — títulos</p>
+    <p class="sp-line"><b style="font-family:var(--fm)">Space Mono</b> — etiquetas e descritor</p>
+    <p class="sp-line"><b style="font-family:var(--fb)">Space Grotesk</b> — texto corrido</p>
+    <p class="sp-note">o wordmark é desenho vetorial próprio: não depende de fonte instalada em lugar nenhum.</p>
+   </div>
+   <div class="spec" data-reveal style="--d:180ms">
+    <h4>Regras de uso</h4>
+    <p class="sp-line">respiro mínimo = <b>1 fio</b> em volta</p>
+    <p class="sp-line">símbolo mínimo <b>24 px</b> · assinatura <b>120 px</b></p>
+    <p class="sp-line">abaixo de 32 px, use <b>só o símbolo</b></p>
+    <p class="sp-note">nunca esticar, nunca sombrear, nunca trocar a ordem dos fios. o arquivo sai no estado que você montar aqui.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<div class="ticker inv" aria-hidden="true">
+ <div class="tick-track">
+  <div class="tick-set">
+   <span>Bora tirar seu projeto do papel?</span><svg class="ic"><use href="#i-spark"/></svg><span>Resposta em 1 dia útil</span><svg class="ic"><use href="#i-spark"/></svg><span>Primeira conversa gratuita</span><svg class="ic"><use href="#i-spark"/></svg><span>12x sem juros</span><svg class="ic"><use href="#i-spark"/></svg>
+  </div>
+  <div class="tick-set">
+   <span>Bora tirar seu projeto do papel?</span><svg class="ic"><use href="#i-spark"/></svg><span>Resposta em 1 dia útil</span><svg class="ic"><use href="#i-spark"/></svg><span>Primeira conversa gratuita</span><svg class="ic"><use href="#i-spark"/></svg><span>12x sem juros</span><svg class="ic"><use href="#i-spark"/></svg>
+  </div>
+ </div>
+</div>
+
+<!-- ================= CONTATO ================= -->
+<section class="sec ink" id="contato">
+ <div class="wrap">
+  <div class="sec-head" data-reveal><span class="l"><svg class="ic"><use href="#i-spark"/></svg>( 08 ) — Chama a oficina</span><span class="r">fl. 08 / pedido de peça</span></div>
+  <h2 data-reveal>Bora costurar<br>a sua?</h2>
+  <p class="sec-intro" data-reveal>Conte seu corre em duas frases — ou traga a ficha que você montou lá em cima. Respondemos em até 1 dia útil, gente respondendo gente.</p>
+  <div class="ct-grid">
+   <div data-reveal>
+    <form class="ct-form" id="ctForm" novalidate>
+     <div class="frow">
+      <div class="field" data-field="name">
+       <label for="fName"><b>01 /</b> Nome *</label>
+       <input id="fName" type="text" autocomplete="name" placeholder="Como te chamamos?">
+       <span class="err">Escreve seu nome — nem que seja o primeiro.</span>
+      </div>
+      <div class="field" data-field="contact">
+       <label for="fContact"><b>02 /</b> WhatsApp ou e-mail *</label>
+       <input id="fContact" type="text" autocomplete="email" placeholder="(11) 9xxxx-xxxx">
+       <span class="err">Precisamos de um e-mail válido ou telefone com DDD.</span>
+      </div>
+     </div>
+     <div class="field">
+      <label for="fPeca"><b>03 /</b> Qual peça te interessou?</label>
+      <select id="fPeca">
+       <option value="nao-sei">Ainda não sei — me ajuda</option>
+       <option value="retalho">Retalho · automação · R$ 290</option>
+       <option value="primeiro">Primeiro Ponto · site · R$ 490</option>
+       <option value="firme">Ponto Firme · sistema · R$ 1.900</option>
+       <option value="inteira">Peça Inteira · sistema completo · R$ 4.900</option>
+       <option value="clube">Clube da Trama · R$ 49/mês</option>
+      </select>
+     </div>
+     <div class="field" data-field="message">
+      <label for="fMessage"><b>04 /</b> Conta seu corre *</label>
+      <textarea id="fMessage" rows="4" placeholder="Ex: tenho um salão e perco cliente porque esqueço de confirmar horário…"></textarea>
+      <span class="err">Conta um pouco mais — pelo menos umas duas frases.</span>
+     </div>
+     <button class="btn wide" id="ctSubmit" type="submit">Enviar pedido<svg class="ic"><use href="#i-arrow"/></svg></button>
+     <p class="hero-note" style="margin-top:0"><em>→</em> seus dados ficam entre nós. LGPD levada a sério, sempre.</p>
+    </form>
+    <div class="ct-success" id="ctSuccess" role="status">
+     <span class="resp-chip"><i></i>pedido recebido</span>
+     <div class="big">Pedido na agulha!</div>
+     <p>Protocolo gerado. A oficina responde em até <b style="color:var(--paper)">1 dia útil</b> — normalmente bem antes.</p>
+     <div class="mono-line" id="ctSummary">—</div>
+     <div class="tk-actions" style="grid-template-columns:1fr 1fr">
+      <a class="btn ghost sm" id="ctMail" href="mailto:ola@trama.dev"><svg class="ic"><use href="#i-mail"/></svg>Abrir no e-mail</a>
+      <button class="btn sm" id="ctAgain" type="button">Novo pedido</button>
+     </div>
+    </div>
+   </div>
+   <div class="ct-side" data-reveal style="--d:120ms">
+    <div class="zap-cta">
+     <a class="btn wide" href="https://wa.me/5511999999999?text=Oi%21%20Quero%20uma%20pe%C3%A7a%20da%20linha%20popular%20da%20Trama." target="_blank" rel="noopener"><svg class="ic"><use href="#i-chat"/></svg>Resolver pelo WhatsApp</a>
+     <small>o jeito mais rápido: gente de verdade, das 9h às 18h</small>
+    </div>
+    <div>
+     <span class="resp-chip"><i></i>oficina aberta · resposta em 1 dia útil</span>
+     <div class="chan" style="margin-top:20px">
+      <a href="mailto:ola@trama.dev"><span class="k">e-mail</span><span class="v">ola@trama.dev<svg class="ic"><use href="#i-up"/></svg></span></a>
+      <a href="https://wa.me/5511999999999" target="_blank" rel="noopener"><span class="k">whatsapp</span><span class="v">+55 11 99999-9999<svg class="ic"><use href="#i-up"/></svg></span></a>
+      <a href="#marca"><span class="k">marca</span><span class="v">baixar logo e manual<svg class="ic"><use href="#i-up"/></svg></span></a>
+     </div>
+    </div>
+    <div class="faq" id="faqList">
+     <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">Por que tão barato? Tem pegadinha?<svg class="ic"><use href="#i-plus"/></svg></button>
+      <div class="acc"><div><p class="faq-a">Não tem. Moldes próprios, escopo fechado, fila cheia e zero intermediários. A conta fecha no volume — e o preço é o mesmo pra todo mundo, público na tabela.</p></div></div>
+     </div>
+     <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">Tem mensalidade escondida?<svg class="ic"><use href="#i-plus"/></svg></button>
+      <div class="acc"><div><p class="faq-a">Não. Você paga a peça e ela é sua. Custos de terceiros (domínio, servidor) são mostrados antes, no seu nome. O Clube de R$ 49/mês é opcional e cancela quando quiser.</p></div></div>
+     </div>
+     <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">Como funciona o parcelamento?<svg class="ic"><use href="#i-plus"/></svg></button>
+      <div class="acc"><div><p class="faq-a">12x sem juros no cartão, ou 30% de entrada + 10x. À vista tem 5% de desconto. Pix, cartão ou boleto — o combinado vai no contrato de uma página.</p></div></div>
+     </div>
+     <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">E se eu não gostar do resultado?<svg class="ic"><use href="#i-plus"/></svg></button>
+      <div class="acc"><div><p class="faq-a">Você acompanha a demo toda semana, então surpresa quase não existe. Mesmo assim: 7 dias após a entrega, devolvemos o sinal. Simples assim.</p></div></div>
+     </div>
+     <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">Atendem minha cidade?<svg class="ic"><use href="#i-plus"/></svg></button>
+      <div class="acc"><div><p class="faq-a">Sim — Brasil inteiro, tudo remoto pelo WhatsApp e link de demonstração. Fuso e CEP não mudam o preço nem o prazo.</p></div></div>
+     </div>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="foot-logo">
+   <svg class="fm" viewBox="0 0 64 64" aria-hidden="true"><use href="#brandMark"/></svg>
+   <svg class="fw" viewBox="0 0 270 48" role="img" aria-label="TRAMA"><use href="#brandWord"/></svg>
+   <small>POP</small>
+  </div>
+  <div class="foot-grid">
+   <div class="foot-col">
+    <h5>Índice</h5>
+    <a href="#precos">01 · Preços</a><a href="#como">02 · Método</a><a href="#monte">03 · Monte sua peça</a><a href="#clientes">04 · Clientes</a><a href="#marca">05 · Marca</a><a href="#contato">06 · Contato</a>
+   </div>
+   <div class="foot-col">
+    <h5>Peças</h5>
+    <a href="#precos">Retalho · R$ 290</a><a href="#precos">Primeiro Ponto · R$ 490</a><a href="#precos">Ponto Firme · R$ 1.900</a><a href="#precos">Peça Inteira · R$ 4.900</a><a href="#precos">Clube · R$ 49/mês</a>
+   </div>
+   <div class="foot-col">
+    <h5>Fora da oficina</h5>
+    <a href="https://github.com/trama-atelier" target="_blank" rel="noopener">GitHub <svg class="ic"><use href="#i-up"/></svg></a>
+    <a href="https://www.linkedin.com/company/trama-atelier" target="_blank" rel="noopener">LinkedIn <svg class="ic"><use href="#i-up"/></svg></a>
+    <a href="https://www.instagram.com/trama.atelier" target="_blank" rel="noopener">Instagram <svg class="ic"><use href="#i-up"/></svg></a>
+   </div>
+   <div class="foot-col">
+    <h5>A oficina</h5>
+    <p>Rua dos Tecelões, 128<br>São Paulo — BR</p>
+    <p>-23.5505, -46.6333</p>
+    <p><b data-clock>--:--:--</b> BRT · oficina aberta</p>
+   </div>
+  </div>
+  <div class="cutline" style="margin-bottom:26px"><svg class="ic"><use href="#i-scissors"/></svg></div>
+  <div class="foot-bar">
+   <span>© 2026 Trama — ateliê de software · linha popular</span>
+   <span>Feito à mão. Preço de gente.</span>
+  </div>
+ </div>
+</footer>
+
+<button class="totop" id="toTop" type="button" aria-label="Voltar ao topo"><svg class="ic"><use href="#i-arrow"/></svg>TOPO</button>
+<div class="toasts" id="toasts" aria-live="polite"></div>
+
+<div class="modal" id="caseModal" role="dialog" aria-modal="true" aria-label="História do cliente">
+ <div class="modal-scrim" id="modalScrim"></div>
+ <div class="modal-panel">
+  <button class="m-close" id="modalClose" type="button">FECHAR<svg class="ic"><use href="#i-x"/></svg></button>
+  <div class="m-cover" id="mCover"></div>
+  <div class="m-body" id="mBody"></div>
+ </div>
+</div>
+
+<script src="./scripts/main.js" defer></script>
+</body>
+</html>
