@@ -6,8 +6,10 @@ var $$=function(s,c){return Array.prototype.slice.call((c||document).querySelect
 var reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 var BRL0=new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL',maximumFractionDigits:0});
 var BRL2=new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL',minimumFractionDigits:2,maximumFractionDigits:2});
-var STORE_KEY='trama-moldes-v2';
-var SAVED_KEY='trama-moldes-v2-saved';
+var STORE_KEY='urdume-moldes-v2';
+var SAVED_KEY='urdume-moldes-v2-saved';
+var LEGACY_STORE_KEY='trama-moldes-v2';
+var LEGACY_SAVED_KEY='trama-moldes-v2-saved';
 var PROTO='MLD-26-'+String(Math.floor(1000+Math.random()*9000));
 var WPP='https://wa.me/5511999999999';
 
@@ -153,7 +155,7 @@ var SEGS=[
   kicker:'produção autoral',heroA:'Feito à mão',heroB:'em série curta',cta:'Ver catálogo',cta2:'Falar no zap',burst:'NOVO',
   nav:['catálogo','oficina','contato'],tags:['manual','série curta','presente'],
   items:[{t:'Cerâmica',s:'vasos e canecas esmaltadas',p:'R$ 90–340'},{t:'Tecelagem',s:'tapetes e almofadas em tear',p:'R$ 140–580'},{t:'Madeira',s:'utensílios e bandejas',p:'R$ 70–290'},{t:'Kits presente',s:'caixa com peça e cartão',p:'a partir de R$ 160'}],
-  cards:[{t:'Barro',d:'Peças torneadas e queimadas em forno próprio.',e:'01'},{t:'Fio',d:'Tear manual, tingimento natural e trama aberta.',e:'02'},{t:'Encomenda',d:'Séries personalizadas para lojas e presentes.',e:'03'}],
+  cards:[{t:'Barro',d:'Peças torneadas e queimadas em forno próprio.',e:'01'},{t:'Fio',d:'Tear manual, tingimento natural e urdume aberto.',e:'02'},{t:'Encomenda',d:'Séries personalizadas para lojas e presentes.',e:'03'}],
   quotes:[{q:'Comprei um kit e chegou embalado como presente de verdade.',by:'Joana · Pinheiros'},{q:'A qualidade da cerâmica é de loja grande, com cheiro de oficina.',by:'Rafael · Vila Madalena'}],
   stats:[{n:'100%',l:'feito à mão'},{n:'48h',l:'para despachar'},{n:'0',l:'plástico na embalagem'}],
   prices:[{t:'Caneca',s:'esmalte fosco, 300ml',e:'R$ 90'},{t:'Vaso médio',s:'20cm, queima alta',e:'R$ 190'},{t:'Tapete 1,20m',s:'algodão e lã',e:'R$ 420'},{t:'Kit presente',s:'peça + cartão + sacola',e:'R$ 160'}],
@@ -323,8 +325,20 @@ function clampNum(v,min,max,def){
  if(isNaN(v))return def;
  return Math.min(max,Math.max(min,v));
 }
+function legacyGet(key,oldKey){
+ try{
+  var cur=localStorage.getItem(key);
+  if(cur!=null)return cur;
+  var old=localStorage.getItem(oldKey);
+  if(old!=null){localStorage.setItem(key,old);localStorage.removeItem(oldKey)}
+  return old;
+ }catch(e){return null}
+}
 function loadState(){
- try{var raw=JSON.parse(localStorage.getItem(STORE_KEY)||'null');if(raw)return normalizeState(raw)}catch(e){}
+ try{
+  var stored=legacyGet(STORE_KEY,LEGACY_STORE_KEY);
+  var raw=JSON.parse(stored||'null');if(raw)return normalizeState(raw);
+ }catch(e){}
  return styleDefaults('bruto');
 }
 function saveState(){
@@ -999,7 +1013,7 @@ function buildBrief(){
  var tag=(state.tag||'').trim()||c.sg.tagline;
  var dm=(state.domain||'').trim()||(slug(name)+'.com.br');
  return [
-  'TRAMA · MOLDES — brief de adaptação',
+  'URDUME · MOLDES — brief de adaptação',
   'protocolo: '+PROTO,
   'estilo: '+c.st.name+' ('+c.st.moodLabel+') · tema: '+(state.theme==='dark'?'escuro':'claro'),
   'ramo: '+c.sg.name,
@@ -1016,7 +1030,7 @@ function buildBrief(){
 }
 function briefMessage(){
  var c=compute();
- return 'Oi! Quero uma adaptação da TRAMA.\n\n'+buildBrief()+'\n\nPode me chamar pra conversar?';
+ return 'Oi! Quero uma adaptação da URDUME.\n\n'+buildBrief()+'\n\nPode me chamar pra conversar?';
 }
 
 /* ---------- elements ---------- */
@@ -1214,7 +1228,7 @@ function setRunway(on){
 
 /* ---------- saved versions ---------- */
 function getSaved(){
- try{var a=JSON.parse(localStorage.getItem(SAVED_KEY)||'[]');return Array.isArray(a)?a:[]}catch(e){return []}
+ try{var a=JSON.parse(legacyGet(SAVED_KEY,LEGACY_SAVED_KEY)||'[]');return Array.isArray(a)?a:[]}catch(e){return []}
 }
 function setSaved(a){try{localStorage.setItem(SAVED_KEY,JSON.stringify(a))}catch(e){}}
 function renderSaved(){
@@ -1298,7 +1312,7 @@ function copyText(txt,msg){
 function downloadJson(){
  var c=compute();
  var payload={
-  app:'trama-moldes',version:2,protocol:PROTO,generatedAt:new Date().toISOString(),
+  app:'urdume-moldes',version:2,protocol:PROTO,generatedAt:new Date().toISOString(),
   brief:buildBrief(),
   estimate:{total:c.total,parcel12:c.parcel,days:c.days,currency:'BRL'},
   style:{id:c.st.id,name:c.st.name},segment:{id:c.sg.id,name:c.sg.name},
@@ -1307,7 +1321,7 @@ function downloadJson(){
  var blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});
  var a=document.createElement('a');
  a.href=URL.createObjectURL(blob);
- a.download='trama-molde-'+state.style+'-'+state.seg+'.json';
+ a.download='urdume-molde-'+state.style+'-'+state.seg+'.json';
  document.body.appendChild(a);a.click();
  setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},500);
  toast('Arquivo .json baixado');
@@ -1632,7 +1646,7 @@ function initChrome(){
  }
 }
 
-/* ---------- hero canvas: trama viva ---------- */
+/* ---------- hero canvas: urdume vivo ---------- */
 function initHeroCanvas(){
  var cv=$('#heroCanvas');if(!cv)return;
  var ctx=cv.getContext&&cv.getContext('2d');if(!ctx)return;

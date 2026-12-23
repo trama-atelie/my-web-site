@@ -185,7 +185,7 @@ var TYPES={
 };
 var URG=[{label:'Padrão',mult:1,speed:1},{label:'Com pressa',mult:1.25,speed:1.4},{label:'Pra ontem',mult:1.5,speed:1.7}];
 var state={type:'site',modules:5,integ:1,urg:0,pay:1,logo:false,textos:false,dominio:true,aula:false};
-var proto='POP-26-'+String(Math.floor(1000+Math.random()*9000));
+var proto='URD-26-'+String(Math.floor(1000+Math.random()*9000));
 var elModules=$('#cfgModules'),elInteg=$('#cfgInteg');
 var outModules=$('#modulesOut'),outInteg=$('#integOut'),lblModules=$('#modulesLabel');
 var tkLines=$('#tkLines'),tkTotal=$('#tkTotal'),tkType=$('#tkType'),tkRitmo=$('#tkRitmo'),tkProto=$('#tkProto'),tkDays=$('#tkDays');
@@ -232,7 +232,7 @@ function payLines(c){
 }
 function specText(c){
  var t=TYPES[state.type],u=URG[state.urg],p=payLines(c);
- var lines=['FICHA '+proto+' — TRAMA · ateliê de software (linha popular)','Peça: '+t.label+' · Ritmo: '+u.label];
+ var lines=['FICHA '+proto+' — URDUME · ateliê de software','Peça: '+t.label+' · Ritmo: '+u.label];
  c.rows.forEach(function(r){lines.push('· '+r.k+' — '+BRL0.format(r.v))});
  if(c.mult!==1)lines.push('· Ritmo '+u.label+' — × '+String(c.mult).replace('.',','));
  lines.push('Total da peça: '+BRL0.format(c.total));
@@ -281,7 +281,7 @@ function syncControls(){
 }
 $('#cfgReset').addEventListener('click',function(){
  state={type:'site',modules:5,integ:1,urg:0,pay:1,logo:false,textos:false,dominio:true,aula:false};
- proto='POP-26-'+String(Math.floor(1000+Math.random()*9000));
+ proto='URD-26-'+String(Math.floor(1000+Math.random()*9000));
  syncControls();toast('Ficha zerada. Medidas de volta ao padrão.');
 });
 $('#cfgRandom').addEventListener('click',function(){
@@ -326,7 +326,7 @@ $$('[data-pick]').forEach(function(btn){
   var k=btn.getAttribute('data-pick');
   if(k==='clube'){
    $('#fPeca').value='clube';
-   $('#fMessage').value='Quero entrar no Clube da Trama (R$ 49/mês). Meu negócio: ';
+   $('#fMessage').value='Quero entrar no Clube Urdume (R$ 49/mês). Meu negócio: ';
    document.getElementById('contato').scrollIntoView({behavior:reduced?'auto':'smooth'});
    toast('Clube selecionado. Conta pra gente do seu negócio.');
    setTimeout(function(){$('#fName').focus({preventScroll:true})},reduced?0:700);
@@ -347,19 +347,19 @@ var CASES={
   contexto:'A Marli cortava cabelo e, ao mesmo tempo, respondia 80 mensagens por dia pra marcar horário. Cliente esquecia, cadeira ficava vazia, e o domingo dela virava plantão de agenda no caderno.',
   costura:'Uma agenda online com o molde que a oficina já tinha: cliente marca sozinho pelo link, recebe lembrete no WhatsApp um dia antes e confirma com um toque. Painel simples pro salão ver o dia, com bloqueio de horário e lista de espera automática.',
   resultado:'Seis horas por semana de volta pra Marli — que viraram mais cortes. As faltas caíram pela metade com os lembretes, e a lista de espera preenche cancelamento sozinha. Ela diz que o sistema "se pagou no primeiro mês".',
-  stack:['Agenda Trama','Node.js','WhatsApp API','PostgreSQL'],prazo:'21 dias',equipe:'2 pessoas'},
+  stack:['Agenda Urdume','Node.js','WhatsApp API','PostgreSQL'],prazo:'21 dias',equipe:'2 pessoas'},
  ze:{name:'Hortifruti do Zé',kicker:'Peça nº 062 · Primeiro Ponto+ · R$ 790 à vista',type:'site',modules:6,
   metrics:[['+31%','vendas no bairro'],['9 dias','do oi ao site no ar'],['R$ 0','gasto com panfleto depois']],
   contexto:'O Zé tinha o melhor preço do bairro e ninguém sabia. Fazia panfleto, grupo de zap bagunçado e perdia pedido anotado em papel de pão. Queria "um site, mas coisa simples, que eu não tenho dinheiro de agência".',
   costura:'Site Primeiro Ponto com catálogo do dia: ele atualiza os preços pelo celular em 2 minutos, e o pedido chega pronto e formatado no WhatsApp dele — nome, itens, endereço, troco. Botão de pedir de novo pro cliente fiel.',
   resultado:'Em três meses, +31% de vendas no bairro e fim do panfleto. O pedido formatado acabou com erro de entrega. O Zé virou o "hortifruti que tem site" da rua — e isso, no bairro, é propaganda que não se compra.',
-  stack:['Site Trama','Catálogo rápido','WhatsApp API','Hospedagem inclusa'],prazo:'9 dias',equipe:'1 pessoa + oficina'},
+  stack:['Site Urdume','Catálogo rápido','WhatsApp API','Hospedagem inclusa'],prazo:'9 dias',equipe:'1 pessoa + oficina'},
  ana:{name:'Studio Ana Personal',kicker:'Peça nº 067 · App simples · R$ 3.900 em 12x',type:'app',modules:6,
   metrics:[['62','alunos ativos no app'],['0','falta sem aviso'],['35 dias','do oi ao app nas lojas']],
   contexto:'A Ana mandava treino por PDF no zap de 62 alunos. Versão errada, treino velho, aluno fazendo exercício que ela já tinha trocado. E cada falta sem aviso era um horário jogado fora.',
   costura:'App simples com o molde de treinos da oficina: cada aluno abre e vê o treino da semana, marca feito, e a Ana vê quem treinou. Confirmação de sessão com um toque e aviso automático pra quem some dois dias.',
   resultado:'62 alunos no app, zero falta sem aviso desde o segundo mês, e a Ana parou de montar PDF de madrugada. Ela reajustou a mensalidade em R$ 20 com o app como argumento — e ninguém saiu.',
-  stack:['React Native','Painel Trama','Notificações push','Firebase'],prazo:'35 dias',equipe:'3 pessoas'}
+  stack:['React Native','Painel Urdume','Notificações push','Firebase'],prazo:'35 dias',equipe:'3 pessoas'}
 };
 var modal=$('#caseModal'),mCover=$('#mCover'),mBody=$('#mBody'),modalClose=$('#modalClose'),lastFocus=null,modalIsOpen=false;
 function metricHtml(m){return '<div class="m-metric"><b>'+m[0]+'</b><span>'+m[1]+'</span></div>'}
@@ -425,11 +425,11 @@ ctForm.addEventListener('submit',function(e){
   var firstBad=$('.field.bad input, .field.bad textarea');if(firstBad)firstBad.focus();return}
  ctSubmit.disabled=true;ctSubmit.textContent='COSTURANDO O PEDIDO…';
  setTimeout(function(){
-  var ctProto='POP-26-P'+String(Math.floor(1000+Math.random()*9000));
+  var ctProto='URD-26-P'+String(Math.floor(1000+Math.random()*9000));
   var pecaSel=$('#fPeca'),pecaTxt=pecaSel.options[pecaSel.selectedIndex].text;
   $('#ctSummary').innerHTML='PROTOCOLO: <b style="color:var(--ok)">'+ctProto+'</b><br>'+
    'CLIENTE: '+name.replace(/</g,'&lt;')+' · CONTATO: '+contact.replace(/</g,'&lt;')+'<br>PEÇA: '+pecaTxt;
-  $('#ctMail').href='mailto:ola@trama.dev?subject='+encodeURIComponent('Pedido '+ctProto+' — '+name)+'&body='+encodeURIComponent(msg+'\n\n—\n'+name+' · '+contact+' · peça: '+pecaTxt);
+  $('#ctMail').href='mailto:ola@urdume.dev?subject='+encodeURIComponent('Pedido '+ctProto+' — '+name)+'&body='+encodeURIComponent(msg+'\n\n—\n'+name+' · '+contact+' · peça: '+pecaTxt);
   ctForm.style.display='none';ctSuccess.classList.add('show');
   toast('Pedido enviado. Protocolo '+ctProto+'.');
   ctSubmit.disabled=false;ctSubmit.innerHTML='Enviar pedido<svg class="ic"><use href="#i-arrow"/></svg>';
@@ -487,7 +487,7 @@ function buildLogo(st,guides){
  }
  var pad=guides?Math.max(26,t*2.6):t;
  var VW=nz(w+pad*2),VH=nz(h+pad*2);
- var out='<svg xmlns="http://www.w3.org/2000/svg" viewBox="'+nz(-pad)+' '+nz(-pad)+' '+VW+' '+VH+'" role="img" aria-label="Trama — ateliê de software">';
+ var out='<svg xmlns="http://www.w3.org/2000/svg" viewBox="'+nz(-pad)+' '+nz(-pad)+' '+VW+' '+VH+'" role="img" aria-label="Urdume — ateliê de software">';
  if(st.bgFile)out+='<rect x="'+nz(-pad)+'" y="'+nz(-pad)+'" width="'+VW+'" height="'+VH+'" fill="'+c.bg+'"/>';
  if(guides&&st.grid){
   var pitch=nz((48-t)/2+t),g='<g stroke="'+c.guide+'" stroke-width="0.5" opacity="0.32" fill="none">',v;
@@ -548,7 +548,7 @@ function dl(name,blob){
  a.href=u;a.download=name;document.body.appendChild(a);a.click();document.body.removeChild(a);
  setTimeout(function(){URL.revokeObjectURL(u)},2000);
 }
-function fname(ext){return 'trama-'+lab.lockup+'-'+lab.bg+(lab.mono?'-mono':'')+'.'+ext}
+function fname(ext){return 'urdume-'+lab.lockup+'-'+lab.bg+(lab.mono?'-mono':'')+'.'+ext}
 $('#labSvgDl').addEventListener('click',function(){
  dl(fname('svg'),new Blob([sizedLogo()],{type:'image/svg+xml;charset=utf-8'}));
  toast('SVG baixado no estado atual.');
