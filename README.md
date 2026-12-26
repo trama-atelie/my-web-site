@@ -97,7 +97,7 @@ Depois, acesse `http://localhost:3000`.
    npx vercel
    ```
 2. Não há etapa de build (`Build Command` vazio, `Output Directory` = `.`).
-3. O arquivo `vercel.json` já configura `cleanUrls`, cache imutável para `/styles/*` e `/scripts/*` e headers de segurança básicos.
+3. O arquivo `vercel.json` já configura `cleanUrls`, revalidação de cache para `/styles/*` e `/scripts/*` e headers de segurança básicos.
 
 ---
 
