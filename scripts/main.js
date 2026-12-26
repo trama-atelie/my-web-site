@@ -6,6 +6,7 @@ var reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 var finePointer=window.matchMedia('(pointer: fine)').matches;
 var BRL0=new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL',maximumFractionDigits:0});
 var BRL2=new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL',minimumFractionDigits:2,maximumFractionDigits:2});
+function escHtml(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
 
 /* ---------- toasts ---------- */
 var toastsEl=$('#toasts');
@@ -366,8 +367,8 @@ function metricHtml(m){return '<div class="m-metric"><b>'+m[0]+'</b><span>'+m[1]
 function chipHtml(s){return '<span class="chip">'+s+'</span>'}
 function openCase(id){
  var c=CASES[id];if(!c)return;
- var card=$('.case[data-case="'+id+'"]');
- mCover.innerHTML=card?$('.case-cover svg',card).outerHTML:'';
+ var card=$('.case[data-case="'+id+'"]'),coverSvg=card?$('.case-cover svg',card):null;
+ mCover.innerHTML=coverSvg?coverSvg.outerHTML.replace(/\bid="(pw\d+)"/g,'id="m$1"').replace(/url\(#(pw\d+)\)/g,'url(#m$1)'):'';
  mBody.innerHTML=
   '<p class="m-kicker"><svg class="on-paper" aria-hidden="true"><use href="#brandMark"/></svg>'+c.kicker+'</p><h3>'+c.name+'</h3>'+
   '<div class="m-metrics">'+c.metrics.map(metricHtml).join('')+'</div>'+
@@ -427,8 +428,8 @@ ctForm.addEventListener('submit',function(e){
  setTimeout(function(){
   var ctProto='URD-26-P'+String(Math.floor(1000+Math.random()*9000));
   var pecaSel=$('#fPeca'),pecaTxt=pecaSel.options[pecaSel.selectedIndex].text;
-  $('#ctSummary').innerHTML='PROTOCOLO: <b style="color:var(--ok)">'+ctProto+'</b><br>'+
-   'CLIENTE: '+name.replace(/</g,'&lt;')+' · CONTATO: '+contact.replace(/</g,'&lt;')+'<br>PEÇA: '+pecaTxt;
+  $('#ctSummary').innerHTML='PROTOCOLO: <b style="color:var(--ok)">'+escHtml(ctProto)+'</b><br>'+
+   'CLIENTE: '+escHtml(name)+' · CONTATO: '+escHtml(contact)+'<br>PEÇA: '+escHtml(pecaTxt);
   $('#ctMail').href='mailto:ola@urdume.dev?subject='+encodeURIComponent('Pedido '+ctProto+' — '+name)+'&body='+encodeURIComponent(msg+'\n\n—\n'+name+' · '+contact+' · peça: '+pecaTxt);
   ctForm.style.display='none';ctSuccess.classList.add('show');
   toast('Pedido enviado. Protocolo '+ctProto+'.');
@@ -440,7 +441,8 @@ $('#ctAgain').addEventListener('click',function(){
 });
 
 /* ---------- BRAND LAB ---------- */
-var WORD_D='M0 0H42V10H26V48H16V10H0Z M52 0H62V48H52Z M62 0H84V10H62Z M84 0L94 10V30H84Z M62 20H84V30H62Z M74 30H84L96 48H83Z M120 0H130L118 48H106Z M126 0H136L150 48H138Z M112 28H144V38H112Z M160 0H170V48H160Z M206 0H216V48H206Z M170 0H180L193 30H183Z M196 0H206L193 30H183Z M240 0H250L238 48H226Z M246 0H256L270 48H258Z M232 28H264V38H232Z';
+var WORD_D='M0 0h10v48H0zM26 0h10v48H26zM0 38h36v10H0zM44 0h10v48H44zM44 0h34v10H44zM68 10h10v18H68zM44 19h34v10H44zM57 29h11l12 19H68zM88 0h10v48H88zM88 0h40v10H88zM118 0h10v48h-10zM88 38h40v10H88zM136 0h10v48h-10zM162 0h10v48h-10zM136 38h36v10h-36zM180 0h10v48h-10zM220 0h10v48h-10zM190 0h10l9 32h-10zM220 0h10l-9 32h-10zM238 0h10v48h-10zM238 0h36v10h-36zM238 19h28v10h-28zM238 38h36v10h-36z';
+var WORD_W=274;
 var BGS={
  ink:{bg:'#141612',warp:'#A3B86C',weft:'#EFECE4',thread:'#D96B43',word:'#EFECE4',desc:'#A8A69A',mono:'#EFECE4',guide:'#A3B86C'},
  paper:{bg:'#EFECE4',warp:'#141612',weft:'#4E67C8',thread:'#D96B43',word:'#141612',desc:'#5F5D52',mono:'#141612',guide:'#D96B43'},
@@ -475,9 +477,9 @@ function buildLogo(st,guides){
  var wd='<path fill="'+col.word+'" d="'+WORD_D+'"/>';
  var body,w,h;
  if(st.lockup==='symbol'){body=mk;w=64;h=64}
- else if(st.lockup==='word'){body=wd;w=270;h=48}
- else if(st.lockup==='horizontal'){body=mk+'<g transform="translate(84 14) scale(0.75)">'+wd+'</g>';w=286.5;h=64}
- else{body='<g transform="translate(76 0)">'+mk+'</g><g transform="translate(0 82) scale(0.8)">'+wd+'</g>';w=216;h=120.4}
+ else if(st.lockup==='word'){body=wd;w=WORD_W;h=48}
+ else if(st.lockup==='horizontal'){body=mk+'<g transform="translate(84 14) scale(0.75)">'+wd+'</g>';w=84+WORD_W*0.75;h=64}
+ else{var sw=WORD_W*0.8;body='<g transform="translate('+nz((sw-64)/2)+' 0)">'+mk+'</g><g transform="translate(0 82) scale(0.8)">'+wd+'</g>';w=sw;h=120.4}
  var dx=0;
  if(st.desc){
   if(w<178){dx=nz((178-w)/2);w=178}
