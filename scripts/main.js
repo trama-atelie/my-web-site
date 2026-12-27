@@ -343,6 +343,12 @@ $$('[data-pick]').forEach(function(btn){
 
 /* ---------- cases modal ---------- */
 var CASES={
+ urdu:{name:'Urdu ID',kicker:'Projeto da casa · ponto eletrônico · em validação',type:'sistema',modules:8,
+  metrics:[['68','pontos no mapa facial'],['0','foto sai do celular'],['100%','hora do servidor']],
+  contexto:'Pequena e média empresa ainda fecha ponto em papel, planilha ou app que manda a foto do rosto do funcionário pra nuvem. É caro, frágil e desconfortável pra quem bate o cartão todo dia.',
+  costura:'Sistema multiempresa que roda no navegador do celular (ou PWA instalado): o rosto é mapeado no próprio aparelho, com 68 pontos e assinatura de aparência; o GPS confere a cerca virtual da sede e a hora é sempre a do servidor. Nenhuma foto ou vídeo sai do celular. O gestor acompanha a equipe, revisa alertas e exporta os registros em CSV.',
+  resultado:'Em validação com empresas parceiras. O que já está de pé: registro em segundos, espelho de ponto por mês em PDF, consentimento LGPD e exclusão dos dados faciais pelo próprio funcionário. Não substitui, sozinho, a homologação exigida pela Portaria MTP 671/2021.',
+  stack:['Next.js 16','React 19','PostgreSQL + Drizzle','face-api no navegador','PWA'],prazo:'validação em campo',equipe:'ateliê Urdume'},
  marli:{name:'Salão da Marli',kicker:'Peça nº 058 · Ponto Firme · R$ 1.900 em 12x',type:'sistema',modules:8,
   metrics:[['-6h','por semana respondendo zap'],['+38','clientes novos por mês'],['21 dias','do oi ao sistema no ar']],
   contexto:'A Marli cortava cabelo e, ao mesmo tempo, respondia 80 mensagens por dia pra marcar horário. Cliente esquecia, cadeira ficava vazia, e o domingo dela virava plantão de agenda no caderno.',
