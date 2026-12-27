@@ -348,25 +348,7 @@ var CASES={
   contexto:'Pequena e média empresa ainda fecha ponto em papel, planilha ou app que manda a foto do rosto do funcionário pra nuvem. É caro, frágil e desconfortável pra quem bate o cartão todo dia.',
   costura:'Sistema multiempresa que roda no navegador do celular (ou PWA instalado): o rosto é mapeado no próprio aparelho, com 68 pontos e assinatura de aparência; o GPS confere a cerca virtual da sede e a hora é sempre a do servidor. Nenhuma foto ou vídeo sai do celular. O gestor acompanha a equipe, revisa alertas e exporta os registros em CSV.',
   resultado:'Em validação com empresas parceiras. O que já está de pé: registro em segundos, espelho de ponto por mês em PDF, consentimento LGPD e exclusão dos dados faciais pelo próprio funcionário. Não substitui, sozinho, a homologação exigida pela Portaria MTP 671/2021.',
-  stack:['Next.js 16','React 19','PostgreSQL + Drizzle','face-api no navegador','PWA'],prazo:'validação em campo',equipe:'ateliê Urdume'},
- marli:{name:'Salão da Marli',kicker:'Peça nº 058 · Ponto Firme · R$ 1.900 em 12x',type:'sistema',modules:8,
-  metrics:[['-6h','por semana respondendo zap'],['+38','clientes novos por mês'],['21 dias','do oi ao sistema no ar']],
-  contexto:'A Marli cortava cabelo e, ao mesmo tempo, respondia 80 mensagens por dia pra marcar horário. Cliente esquecia, cadeira ficava vazia, e o domingo dela virava plantão de agenda no caderno.',
-  costura:'Uma agenda online com o molde que a oficina já tinha: cliente marca sozinho pelo link, recebe lembrete no WhatsApp um dia antes e confirma com um toque. Painel simples pro salão ver o dia, com bloqueio de horário e lista de espera automática.',
-  resultado:'Seis horas por semana de volta pra Marli — que viraram mais cortes. As faltas caíram pela metade com os lembretes, e a lista de espera preenche cancelamento sozinha. Ela diz que o sistema "se pagou no primeiro mês".',
-  stack:['Agenda Urdume','Node.js','WhatsApp API','PostgreSQL'],prazo:'21 dias',equipe:'2 pessoas'},
- ze:{name:'Hortifruti do Zé',kicker:'Peça nº 062 · Primeiro Ponto+ · R$ 790 à vista',type:'site',modules:6,
-  metrics:[['+31%','vendas no bairro'],['9 dias','do oi ao site no ar'],['R$ 0','gasto com panfleto depois']],
-  contexto:'O Zé tinha o melhor preço do bairro e ninguém sabia. Fazia panfleto, grupo de zap bagunçado e perdia pedido anotado em papel de pão. Queria "um site, mas coisa simples, que eu não tenho dinheiro de agência".',
-  costura:'Site Primeiro Ponto com catálogo do dia: ele atualiza os preços pelo celular em 2 minutos, e o pedido chega pronto e formatado no WhatsApp dele — nome, itens, endereço, troco. Botão de pedir de novo pro cliente fiel.',
-  resultado:'Em três meses, +31% de vendas no bairro e fim do panfleto. O pedido formatado acabou com erro de entrega. O Zé virou o "hortifruti que tem site" da rua — e isso, no bairro, é propaganda que não se compra.',
-  stack:['Site Urdume','Catálogo rápido','WhatsApp API','Hospedagem inclusa'],prazo:'9 dias',equipe:'1 pessoa + oficina'},
- ana:{name:'Studio Ana Personal',kicker:'Peça nº 067 · App simples · R$ 3.900 em 12x',type:'app',modules:6,
-  metrics:[['62','alunos ativos no app'],['0','falta sem aviso'],['35 dias','do oi ao app nas lojas']],
-  contexto:'A Ana mandava treino por PDF no zap de 62 alunos. Versão errada, treino velho, aluno fazendo exercício que ela já tinha trocado. E cada falta sem aviso era um horário jogado fora.',
-  costura:'App simples com o molde de treinos da oficina: cada aluno abre e vê o treino da semana, marca feito, e a Ana vê quem treinou. Confirmação de sessão com um toque e aviso automático pra quem some dois dias.',
-  resultado:'62 alunos no app, zero falta sem aviso desde o segundo mês, e a Ana parou de montar PDF de madrugada. Ela reajustou a mensalidade em R$ 20 com o app como argumento — e ninguém saiu.',
-  stack:['React Native','Painel Urdume','Notificações push','Firebase'],prazo:'35 dias',equipe:'3 pessoas'}
+  stack:['Next.js 16','React 19','PostgreSQL + Drizzle','face-api no navegador','PWA'],prazo:'validação em campo',equipe:'ateliê Urdume'}
 };
 var modal=$('#caseModal'),mCover=$('#mCover'),mBody=$('#mBody'),modalClose=$('#modalClose'),lastFocus=null,modalIsOpen=false;
 function metricHtml(m){return '<div class="m-metric"><b>'+m[0]+'</b><span>'+m[1]+'</span></div>'}

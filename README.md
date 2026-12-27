@@ -20,7 +20,7 @@ Este repositório contém o site institucional e interativo da **URDUME — Atel
 - **Tabela de Preços & Simulador de Bolso**: controle deslizante de teto mensal que carimba em tempo real quais peças cabem no orçamento (`Retalho`, `Primeiro Ponto`, `Ponto Firme`, `Peça Inteira` e `Clube Urdume`).
 - **Configurador de Peça ao Vivo**: cálculo instantâneo de valor (à vista com 5% off, 12x sem juros ou entrada + 10x), prazo estimado, cópia da ficha técnica e envio direto para WhatsApp ou formulário.
 - **Método & Comparativo**: acordeão com os 5 pilares da oficina e tabela comparativa transparente.
-- **Histórias de Clientes (Cases)**: modal acessível com métricas reais e pré-carregamento de medidas no configurador. Inclui o **Urdu ID** (ponto eletrônico com mapa facial no aparelho, cerca virtual e hora do servidor) como projeto próprio da casa em destaque.
+- **Projeto da casa (Case)**: seção `#clientes` dedicada ao **Urdu ID** (ponto eletrônico com mapa facial no aparelho, cerca virtual e hora do servidor), com modal acessível, métricas e pré-carregamento de medidas no configurador. Os antigos cases fictícios foram removidos.
 - **Laboratório da Marca (Brand Lab)**: prancheta interativa para testar versões do logo (`Horizontal`, `Empilhada`, `Símbolo`, `Wordmark`), paletas, espessura do fio, grade de construção, respiro e exportação direta em **SVG** ou **PNG (1600px)**.
 - **Formulário de Pedido**: validação em tempo real, geração de protocolo e fallback para e-mail.
 
